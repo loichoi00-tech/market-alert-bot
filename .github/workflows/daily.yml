@@ -29,7 +29,7 @@ jobs:
           python-version: "3.12"
 
       - name: Cai thu vien
-        run: pip install requests feedparser vnstock
+        run: pip install requests feedparser
 
       - name: Chay bot
         env:
