@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797351920,
-  "c:EDEN-USDT-SWAP:down": 1797354616,
+  "c:EDEN-USDT-SWAP:down": 1797371853,
   "c:EDEN-USDT-SWAP:up": 1797351915,
   "c:HYPE-USDT-SWAP:up": 1797359174,
   "c:O-USDT-SWAP:down": 1797351918,
@@ -170,6 +170,8 @@
   "https://vnexpress.net/vong-lap-cang-dung-ai-cang-ban-ron-cua-dan-van-phong-5155014.html",
   "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
   "https://decrypt.co/?p=385211",
-  "https://decrypt.co/?p=385210"
+  "https://decrypt.co/?p=385210",
+  "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+  "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue"
  ]
 }
