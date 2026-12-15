@@ -92,8 +92,8 @@ def send(text):
     """Gửi Telegram (tự cắt tin dài). Không có token thì in ra màn hình."""
     if not TG_TOKEN or not TG_CHAT:
         print(text)
-        print("--- (chưa cấu hình Telegram, chỉ in ra màn hình)")
-        return
+        print("--- LỖI: thiếu TELEGRAM_BOT_TOKEN hoặc TELEGRAM_CHAT_ID (kiểm tra Secrets)")
+        return False
     chunks, cur = [], ""
     for line in text.split("\n"):
         if len(cur) + len(line) + 1 > 3900:
@@ -102,6 +102,7 @@ def send(text):
         cur += line + "\n"
     if cur.strip():
         chunks.append(cur)
+    ok = True
     for ch in chunks:
         r = requests.post(
             f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage",
@@ -109,8 +110,10 @@ def send(text):
             timeout=20,
         )
         if not r.ok:
-            print("Telegram lỗi:", r.status_code, r.text)
+            ok = False
+            print("LỖI Telegram:", r.status_code, r.text)
         time.sleep(0.5)
+    return ok
 
 
 def ai(prompt):
@@ -610,11 +613,14 @@ def main():
     }
     errors = 0
     if mode == "test":
-        send(
+        print(f"Token: {'có' if TG_TOKEN else 'THIẾU'} | Chat ID: {'có' if TG_CHAT else 'THIẾU'}")
+        ok = send(
             "✅ Bot hoạt động! Kết nối Telegram thành công.\n"
             f"Giờ máy chủ (VN): {now_ict():%H:%M %d/%m/%Y}\n"
             f"AI (Gemini): {'đã bật' if GEMINI_KEY else 'chưa bật (không bắt buộc)'}"
         )
+        if not ok:
+            errors += 1
     elif mode in jobs:
         for job in jobs[mode]:
             try:
