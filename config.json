@@ -1,0 +1,37 @@
+{
+  "cooldown_hours": 4,
+  "crypto": {
+    "top_n": 30,
+    "move_pct_1h": 3.5,
+    "volume_spike": 3.0,
+    "digest_picks": 5,
+    "exclude": ["USDC", "USDG", "TUSD", "FDUSD", "DAI"]
+  },
+  "stocks": {
+    "watchlist": [
+      "ACB", "BCM", "BID", "BVH", "CTG", "FPT", "GAS", "GVR", "HDB", "HPG",
+      "MBB", "MSN", "MWG", "PLX", "POW", "SAB", "SHB", "SSB", "SSI", "STB",
+      "TCB", "TPB", "VCB", "VHM", "VIB", "VIC", "VJC", "VNM", "VPB", "VRE"
+    ],
+    "sources": ["VCI", "TCBS"],
+    "sleep_sec": 3.5,
+    "picks": 5
+  },
+  "news": {
+    "max_alerts_per_run": 5,
+    "feeds": [
+      {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"},
+      {"name": "Cointelegraph", "url": "https://cointelegraph.com/rss"},
+      {"name": "CafeF", "url": "https://cafef.vn/thi-truong-chung-khoan.rss"},
+      {"name": "Vietstock", "url": "https://vietstock.vn/830/chung-khoan/co-phieu.rss"}
+    ],
+    "keywords": [
+      "hack", "hacked", "exploit", "stolen", "\\bsec\\b", "lawsuit", "\\bban\\b", "banned",
+      "bankrupt", "insolven", "liquidat", "delist", "trading halt", "emergency", "crash",
+      "plunge", "\\bfed\\b", "rate cut", "rate hike", "tariff", "sanction", "outage",
+      "đình chỉ", "hủy niêm yết", "khởi tố", "bắt tạm giam", "kiểm soát đặc biệt",
+      "lãi suất", "giải chấp", "phá sản", "thanh tra", "hạn chế giao dịch", "bán tháo",
+      "giảm sàn", "cảnh báo"
+    ]
+  }
+}
