@@ -72,6 +72,14 @@
       {
         "name": "Vietstock",
         "url": "https://vietstock.vn/830/chung-khoan/co-phieu.rss"
+      },
+      {
+        "name": "Decrypt",
+        "url": "https://decrypt.co/feed"
+      },
+      {
+        "name": "VnExpress KD",
+        "url": "https://vnexpress.net/rss/kinh-doanh.rss"
       }
     ],
     "keywords": [
@@ -110,6 +118,8 @@
       "bán tháo",
       "giảm sàn",
       "cảnh báo"
-    ]
+    ],
+    "min_impact": 4,
+    "ai_batch": 30
   }
 }
