@@ -480,26 +480,64 @@ def crypto_daily(state):
 
 
 # ----------------------------------------------------------------- cổ phiếu VN
-def vn_history(symbol, days=220):
-    from vnstock import Vnstock  # import muộn để các chế độ khác không cần cài vnstock
+def _ohlcv(c, h, l, v):
+    rows = [(x, y, z, w) for x, y, z, w in zip(c, h, l, v) if None not in (x, y, z, w)]
+    if len(rows) < 60:
+        return None
+    return {k: [float(r[i]) for r in rows] for i, k in enumerate(("c", "h", "l", "v"))}
 
-    end = now_ict().date()
-    start = end - timedelta(days=days)
+
+def _hist_vndirect(sym, days):
+    to = int(time.time())
+    r = requests.get(
+        "https://dchart-api.vndirect.com.vn/dchart/history",
+        params={"resolution": "D", "symbol": sym, "from": to - days * 86400, "to": to},
+        headers=UA, timeout=25,
+    )
+    j = r.json()
+    if j.get("s") != "ok":
+        return None
+    return _ohlcv(j["c"], j["h"], j["l"], j["v"])
+
+
+def _hist_tcbs(sym, days):
+    to = int(time.time())
+    r = requests.get(
+        "https://apipubaws.tcbs.com.vn/stock-insight/v1/stock/bars-long-term",
+        params={"ticker": sym, "type": "index" if sym == "VNINDEX" else "stock",
+                "resolution": "D", "from": to - days * 86400, "to": to},
+        headers=UA, timeout=25,
+    )
+    d = r.json().get("data") or []
+    return _ohlcv([x["close"] for x in d], [x["high"] for x in d],
+                  [x["low"] for x in d], [x["volume"] for x in d])
+
+
+def _hist_yahoo(sym, days):
+    ysym = "^VNINDEX" if sym == "VNINDEX" else sym + ".VN"
+    r = requests.get(
+        f"https://query1.finance.yahoo.com/v8/finance/chart/{ysym}",
+        params={"range": "1y", "interval": "1d"}, headers=UA, timeout=25,
+    )
+    q = r.json()["chart"]["result"][0]["indicators"]["quote"][0]
+    return _ohlcv(q["close"], q["high"], q["low"], q["volume"])
+
+
+HIST_SOURCES = {"VNDIRECT": _hist_vndirect, "TCBS": _hist_tcbs, "YAHOO": _hist_yahoo}
+
+
+def vn_history(symbol, days=330):
+    """Lấy giá ngày của cổ phiếu VN; thử lần lượt các nguồn trong config."""
     for src in CFG["stocks"]["sources"]:
+        fn = HIST_SOURCES.get(src.upper())
+        if not fn:
+            continue
         try:
-            df = Vnstock().stock(symbol=symbol, source=src).quote.history(
-                start=str(start), end=str(end), interval="1D"
-            )
-            if df is not None and len(df) >= 60:
-                return {
-                    "c": df["close"].astype(float).tolist(),
-                    "h": df["high"].astype(float).tolist(),
-                    "l": df["low"].astype(float).tolist(),
-                    "v": df["volume"].astype(float).tolist(),
-                }
-        except BaseException as e:  # noqa: BLE001  (vnstock có thể gọi SystemExit khi quá giới hạn)
+            d = fn(symbol, days)
+            if d:
+                return d
+        except Exception as e:  # noqa: BLE001
             print(f"{symbol}/{src} lỗi: {type(e).__name__}: {e}")
-            time.sleep(5)
     return None
 
 
@@ -546,7 +584,7 @@ def stock_daily(state):
     results, failed = [], []
     for sym in scfg["watchlist"]:
         d = vn_history(sym)
-        time.sleep(scfg["sleep_sec"])  # vnstock bản guest giới hạn ~20 request/phút
+        time.sleep(scfg["sleep_sec"])
         if not d:
             failed.append(sym)
             continue
@@ -562,7 +600,7 @@ def stock_daily(state):
                 f"VN-Index {p:,.2f} ({(p / idx['c'][-2] - 1) * 100:+.2f}%) | "
                 f"xu hướng {trend_text(p, m20, m50)} | RSI {rsi(idx['c']):.0f}"
             )
-    except BaseException as e:  # noqa: BLE001
+    except Exception as e:  # noqa: BLE001
         print("VN-Index lỗi:", e)
     if not results:
         out.append("Không lấy được dữ liệu cổ phiếu (nguồn có thể đang chặn hoặc lỗi).")
