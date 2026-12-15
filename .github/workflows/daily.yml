@@ -1,0 +1,61 @@
+name: Tong ket hang ngay
+
+on:
+  schedule:
+    - cron: "0 1 * * *"      # 08:00 gio VN - tong ket crypto futures
+    - cron: "30 8 * * 1-5"   # 15:30 gio VN (T2-T6) - tong ket chung khoan VN
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "crypto-daily | stock-daily"
+        default: "crypto-daily"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cai thu vien
+        run: pip install requests feedparser vnstock
+
+      - name: Chay bot
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_MODE: ${{ inputs.mode }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ "$SCHEDULE" = "0 1 * * *" ]; then
+            MODE=crypto-daily
+          elif [ "$SCHEDULE" = "30 8 * * 1-5" ]; then
+            MODE=stock-daily
+          else
+            MODE="$INPUT_MODE"
+          fi
+          python scanner.py "$MODE"
+
+      - name: Luu trang thai
+        if: always()
+        run: |
+          git config user.name "market-bot"
+          git config user.email "market-bot@users.noreply.github.com"
+          git add state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "cap nhat state [skip ci]"
+            git pull --rebase
+            git push
+          fi
