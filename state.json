@@ -6,6 +6,7 @@
   "c:HYPE-USDT-SWAP:up": 1797359174,
   "c:O-USDT-SWAP:down": 1797351918,
   "c:O-USDT-SWAP:up": 1797354619,
+  "c:RIVER-USDT-SWAP:up": 1797368168,
   "c:STRK-USDT-SWAP:down": 1797351913
  },
  "seen_news": [
@@ -166,6 +167,9 @@
   "https://decrypt.co/?p=385204",
   "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
   "https://vnexpress.net/rui-ro-kinh-te-tu-ai-lam-nong-g20-5156485.html",
-  "https://vnexpress.net/vong-lap-cang-dung-ai-cang-ban-ron-cua-dan-van-phong-5155014.html"
+  "https://vnexpress.net/vong-lap-cang-dung-ai-cang-ban-ron-cua-dan-van-phong-5155014.html",
+  "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
+  "https://decrypt.co/?p=385211",
+  "https://decrypt.co/?p=385210"
  ]
 }
