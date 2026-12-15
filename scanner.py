@@ -116,16 +116,19 @@ def send(text):
     return ok
 
 
-def ai(prompt):
+def ai(prompt, json_mode=False):
     """Gọi Gemini (free tier). Không có key hoặc lỗi thì trả về chuỗi rỗng."""
     if not GEMINI_KEY:
         return ""
+    body = {"contents": [{"parts": [{"text": prompt}]}]}
+    if json_mode:
+        body["generationConfig"] = {"responseMimeType": "application/json", "temperature": 0.2}
     try:
         r = requests.post(
             f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
             headers={"x-goog-api-key": GEMINI_KEY},
-            json={"contents": [{"parts": [{"text": prompt}]}]},
-            timeout=60,
+            json=body,
+            timeout=90,
         )
         return r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
     except Exception as e:  # noqa: BLE001
@@ -307,19 +310,16 @@ def crypto_alerts(state):
     print(f"crypto_alerts: {len(lines)} cảnh báo")
 
 
-# ----------------------------------------------------------------- tin tức nóng
-def news_alerts(state):
-    try:
-        import feedparser
-    except ImportError:
-        print("Thiếu feedparser, bỏ qua tin tức")
-        return
-    ncfg = CFG["news"]
-    pat = re.compile("|".join(ncfg["keywords"]), re.IGNORECASE)
+# ----------------------------------------------------------------- tin tức (AI chấm điểm)
+def fetch_new_items(state):
+    """Đọc các RSS, trả về danh sách tin CHƯA thấy và đánh dấu đã thấy."""
+    import feedparser
+
     first_run = "seen_news" not in state
     seen = set(state.get("seen_news", []))
-    hits = []
-    for feed in ncfg["feeds"]:
+    state.setdefault("seen_news", [])
+    items = []
+    for feed in CFG["news"]["feeds"]:
         try:
             resp = requests.get(feed["url"], headers=UA, timeout=20)
             parsed = feedparser.parse(resp.content)
@@ -331,28 +331,93 @@ def news_alerts(state):
             if not uid or uid in seen:
                 continue
             seen.add(uid)
-            state.setdefault("seen_news", []).append(uid)
-            title = e.get("title", "").strip()
-            blob = title + " " + e.get("summary", "")[:300]
-            if not first_run and pat.search(blob):
-                hits.append((feed["name"], title, e.get("link", "")))
-    state.setdefault("seen_news", [])
-    hits = hits[: ncfg["max_alerts_per_run"]]
-    if not hits:
-        print("news_alerts: 0 tin nóng")
-        return
-    body = "\n\n".join(f"📰 [{n}] {t}\n{l}" for n, t, l in hits)
-    comment = ai(
-        "Bạn là trợ lý tin tức tài chính. Với các tiêu đề dưới đây, viết bằng tiếng Việt, "
-        "mỗi tin 1 dòng: tài sản/thị trường có thể bị ảnh hưởng và mức độ chắc chắn "
-        "(thấp/vừa/cao). Không khuyên mua hay bán. Nếu không chắc, nói rõ là không chắc.\n\n"
-        + "\n".join(f"- {t}" for _n, t, _l in hits)
+            state["seen_news"].append(uid)
+            summ = re.sub(r"<[^>]+>", " ", e.get("summary", ""))
+            summ = re.sub(r"\s+", " ", summ).strip()[:350]
+            items.append(
+                {"src": feed["name"], "title": e.get("title", "").strip(),
+                 "summary": summ, "link": e.get("link", "")}
+            )
+    return [] if first_run else items  # lần đầu chỉ ghi nhớ, không báo
+
+
+def ai_rate_news(items):
+    """Nhờ AI chấm mức độ ảnh hưởng. Trả về list dict hoặc None nếu AI lỗi."""
+    listing = "\n".join(
+        f"[{i}] ({it['src']}) {it['title']} | {it['summary']}" for i, it in enumerate(items)
     )
-    msg = f"⏰ {now_ict():%H:%M %d/%m} | TIN NÓNG\n\n{body}"
-    if comment:
-        msg += f"\n\n🤖 Nhận định nhanh (AI, có thể sai):\n{comment}"
+    prompt = (
+        "Bạn là biên tập viên tin tài chính. Dưới đây là các tin mới (tiêu đề + tóm tắt RSS). "
+        "Đánh giá từng tin về khả năng tác động tới thị trường crypto hoặc chứng khoán Việt Nam.\n"
+        "QUY TẮC: chỉ dựa trên nội dung được cung cấp, TUYỆT ĐỐI không bịa thêm sự kiện hay số liệu; "
+        "tin quảng cáo, bình luận chung chung, hướng dẫn, tin cũ hoặc ít liên quan thì impact = 1. "
+        "Không khuyên mua hay bán.\n"
+        "Trả về JSON là một mảng, mỗi phần tử ứng với một tin:\n"
+        '{"i": <số thứ tự>, "impact": <1-5, 5 = rất lớn>, '
+        '"assets": [<mã coin hoặc mã cổ phiếu bị ảnh hưởng, vd "BTC","VCB"; để rỗng nếu là thị trường chung>], '
+        '"direction": "tăng"|"giảm"|"trung lập"|"không rõ", '
+        '"confidence": "thấp"|"vừa"|"cao", '
+        '"reason": "<1 câu tiếng Việt, nói vì sao>"}\n\nCác tin:\n' + listing
+    )
+    txt = ai(prompt, json_mode=True)
+    if not txt:
+        return None
+    try:
+        data = json.loads(txt)
+        return [d for d in data if isinstance(d, dict) and isinstance(d.get("i"), int)]
+    except Exception as e:  # noqa: BLE001
+        print("AI trả về JSON lỗi:", e)
+        return None
+
+
+def news_alerts(state):
+    try:
+        import feedparser  # noqa: F401
+    except ImportError:
+        print("Thiếu feedparser, bỏ qua tin tức")
+        return
+    ncfg = CFG["news"]
+    items = fetch_new_items(state)
+    if not items:
+        print("news_alerts: không có tin mới")
+        return
+    items = items[: ncfg.get("ai_batch", 30)]
+    min_impact = ncfg.get("min_impact", 4)
+    hits = []
+    rated = ai_rate_news(items) if GEMINI_KEY else None
+    if rated is not None:
+        for d in rated:
+            if 0 <= d["i"] < len(items) and int(d.get("impact", 1)) >= min_impact:
+                hits.append((items[d["i"]], d))
+        hits.sort(key=lambda x: -int(x[1].get("impact", 0)))
+        mode_txt = "AI chấm điểm"
+    else:  # không có AI hoặc AI lỗi: quay về lọc từ khóa
+        pat = re.compile("|".join(ncfg["keywords"]), re.IGNORECASE)
+        for it in items:
+            if pat.search(it["title"] + " " + it["summary"]):
+                hits.append((it, None))
+        mode_txt = "lọc từ khóa"
+    hits = hits[: ncfg["max_alerts_per_run"]]
+    print(f"news_alerts: {len(items)} tin mới, {len(hits)} tin báo ({mode_txt})")
+    if not hits:
+        return
+    blocks = []
+    for it, d in hits:
+        b = f"📰 [{it['src']}] {it['title']}"
+        if d:
+            imp = max(1, min(5, int(d.get("impact", 1))))
+            assets = ", ".join(d.get("assets") or []) or "thị trường chung"
+            b += (
+                f"\n   Mức ảnh hưởng: {'●' * imp}{'○' * (5 - imp)} ({imp}/5) | Liên quan: {assets}"
+                f"\n   Hướng có thể: {d.get('direction', 'không rõ')} | Độ chắc chắn: {d.get('confidence', '?')}"
+                f"\n   Lý do: {d.get('reason', '')}"
+            )
+        b += f"\n   {it['link']}"
+        blocks.append(b)
+    msg = f"⏰ {now_ict():%H:%M %d/%m} | TIN QUAN TRỌNG ({mode_txt})\n\n" + "\n\n".join(blocks)
+    if rated is not None:
+        msg += "\n\n🤖 Đánh giá do AI dựa trên tiêu đề/tóm tắt, có thể sai. Hãy đọc tin gốc trước khi hành động."
     send(msg)
-    print(f"news_alerts: {len(hits)} tin")
 
 
 # ----------------------------------------------------------------- tổng kết crypto futures
