@@ -1,8 +1,10 @@
 {
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797351920,
+  "c:EDEN-USDT-SWAP:down": 1797354616,
   "c:EDEN-USDT-SWAP:up": 1797351915,
   "c:O-USDT-SWAP:down": 1797351918,
+  "c:O-USDT-SWAP:up": 1797354619,
   "c:STRK-USDT-SWAP:down": 1797351913
  },
  "seen_news": [
@@ -145,6 +147,12 @@
   "https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html",
   "https://vnexpress.net/thu-hang-giai-ngan-dau-tu-cong-2026-cua-bo-nganh-5155896.html",
   "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-gap-loat-doanh-nghiep-logistics-hang-khong-my-5155816.html",
-  "https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chat-vat-chay-kpi-5154790.html"
+  "https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chat-vat-chay-kpi-5154790.html",
+  "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
+  "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
+  "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
+  "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
+  "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
+  "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn"
  ]
 }
