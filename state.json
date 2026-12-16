@@ -2,7 +2,7 @@
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797351920,
   "c:EDEN-USDT-SWAP:down": 1797387820,
-  "c:EDEN-USDT-SWAP:up": 1797351915,
+  "c:EDEN-USDT-SWAP:up": 1797395467,
   "c:HYPE-USDT-SWAP:up": 1797359174,
   "c:KORU-USDT-SWAP:down": 1797380390,
   "c:KORU-USDT-SWAP:up": 1797387822,
@@ -192,6 +192,8 @@
   "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
   "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe",
   "https://cafef.vn/mot-doanh-nghiep-chot-ngay-chia-co-tuc-tien-mat-khung-hon-24000-dong-cp-thuong-them-co-phieu-ty-le-183-188261216104037055.chn",
-  "https://cafef.vn/ca-si-khanh-phuong-duoc-toa-trieu-tap-trong-vu-an-chiem-doat-gan-5000-ty-dong-188261216095701579.chn"
+  "https://cafef.vn/ca-si-khanh-phuong-duoc-toa-trieu-tap-trong-vu-an-chiem-doat-gan-5000-ty-dong-188261216095701579.chn",
+  "https://cafef.vn/ty-phu-pham-nhat-vuong-khai-truong-benh-vien-co-loi-the-chua-lanh-doc-nhat-vo-nhi-tai-mot-trong-29-vinh-bien-dep-nhat-hanh-tinh-188261216110036832.chn",
+  "https://vnexpress.net/cac-nuoc-lam-gi-de-go-kho-cho-bat-dong-san-5153936.html"
  ]
 }
