@@ -1,6 +1,7 @@
 {
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797351920,
+  "c:BTW-USDT-SWAP:up": 1797398441,
   "c:EDEN-USDT-SWAP:down": 1797387820,
   "c:EDEN-USDT-SWAP:up": 1797395467,
   "c:HYPE-USDT-SWAP:up": 1797359174,
@@ -11,11 +12,13 @@
   "c:O-USDT-SWAP:up": 1797392849,
   "c:RIVER-USDT-SWAP:down": 1797380394,
   "c:RIVER-USDT-SWAP:up": 1797368168,
+  "c:SNXX-USDT-SWAP:up": 1797398444,
   "c:SOXL-USDT-SWAP:down": 1797380384,
   "c:SOXL-USDT-SWAP:up": 1797390108,
   "c:SOXS-USDT-SWAP:down": 1797390113,
   "c:SOXS-USDT-SWAP:up": 1797380390,
-  "c:STRK-USDT-SWAP:down": 1797351913
+  "c:STRK-USDT-SWAP:down": 1797351913,
+  "c:TRUMP-USDT-SWAP:up": 1797398440
  },
  "seen_news": [
   "https://cointelegraph.com/news/what-happened-in-crypto-today",
@@ -194,6 +197,9 @@
   "https://cafef.vn/mot-doanh-nghiep-chot-ngay-chia-co-tuc-tien-mat-khung-hon-24000-dong-cp-thuong-them-co-phieu-ty-le-183-188261216104037055.chn",
   "https://cafef.vn/ca-si-khanh-phuong-duoc-toa-trieu-tap-trong-vu-an-chiem-doat-gan-5000-ty-dong-188261216095701579.chn",
   "https://cafef.vn/ty-phu-pham-nhat-vuong-khai-truong-benh-vien-co-loi-the-chua-lanh-doc-nhat-vo-nhi-tai-mot-trong-29-vinh-bien-dep-nhat-hanh-tinh-188261216110036832.chn",
-  "https://vnexpress.net/cac-nuoc-lam-gi-de-go-kho-cho-bat-dong-san-5153936.html"
+  "https://vnexpress.net/cac-nuoc-lam-gi-de-go-kho-cho-bat-dong-san-5153936.html",
+  "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals",
+  "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-vic-dao-chieu-keo-vn-index-vuot-1661-diem-thanh-khoan-tang-toc-1636-1524270.htm"
  ]
 }
