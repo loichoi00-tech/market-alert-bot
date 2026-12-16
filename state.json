@@ -6,7 +6,7 @@
   "c:EDEN-USDT-SWAP:up": 1797410533,
   "c:HYPE-USDT-SWAP:up": 1797359174,
   "c:KORU-USDT-SWAP:down": 1797380390,
-  "c:KORU-USDT-SWAP:up": 1797387822,
+  "c:KORU-USDT-SWAP:up": 1797448300,
   "c:MEME-USDT-SWAP:down": 1797385011,
   "c:O-USDT-SWAP:down": 1797443761,
   "c:O-USDT-SWAP:up": 1797434570,
@@ -15,10 +15,10 @@
   "c:RIVER-USDT-SWAP:up": 1797419825,
   "c:SNDK-USDT-SWAP:up": 1797434564,
   "c:SNXX-USDT-SWAP:down": 1797436916,
-  "c:SNXX-USDT-SWAP:up": 1797431900,
+  "c:SNXX-USDT-SWAP:up": 1797448303,
   "c:SOXL-USDT-SWAP:down": 1797380384,
-  "c:SOXL-USDT-SWAP:up": 1797431889,
-  "c:SOXS-USDT-SWAP:down": 1797431895,
+  "c:SOXL-USDT-SWAP:up": 1797448294,
+  "c:SOXS-USDT-SWAP:down": 1797448298,
   "c:SOXS-USDT-SWAP:up": 1797436911,
   "c:STRK-USDT-SWAP:down": 1797351913,
   "c:TRUMP-USDT-SWAP:up": 1797398440,
@@ -258,6 +258,7 @@
   "https://cafef.vn/fpt-vua-don-tin-vui-tai-nen-kinh-te-lon-thu-tu-chau-a-188261217003157274.chn",
   "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-dung-dung-sap-don-thuong-vu-tang-von-ky-luc-188261217003021197.chn",
   "https://decrypt.co/?p=385250",
-  "https://vnexpress.net/quyt-trung-quoc-do-ve-viet-nam-re-chua-tung-co-5156428.html"
+  "https://vnexpress.net/quyt-trung-quoc-do-ve-viet-nam-re-chua-tung-co-5156428.html",
+  "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales"
  ]
 }
