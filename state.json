@@ -3,12 +3,12 @@
   "c:BTW-USDT-SWAP:down": 1797351920,
   "c:BTW-USDT-SWAP:up": 1797398441,
   "c:EDEN-USDT-SWAP:down": 1797407435,
-  "c:EDEN-USDT-SWAP:up": 1797395467,
+  "c:EDEN-USDT-SWAP:up": 1797410533,
   "c:HYPE-USDT-SWAP:up": 1797359174,
   "c:KORU-USDT-SWAP:down": 1797380390,
   "c:KORU-USDT-SWAP:up": 1797387822,
   "c:MEME-USDT-SWAP:down": 1797385011,
-  "c:O-USDT-SWAP:down": 1797387823,
+  "c:O-USDT-SWAP:down": 1797410538,
   "c:O-USDT-SWAP:up": 1797392849,
   "c:RIVER-USDT-SWAP:down": 1797380394,
   "c:RIVER-USDT-SWAP:up": 1797368168,
@@ -209,6 +209,14 @@
   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1612-tiep-tuc-giang-co-tai-day-cu-585-1524308.htm",
   "https://vnexpress.net/hue-ho-tro-toi-da-30-ty-dong-xay-dung-ha-tang-cum-cong-nghiep-5156405.html",
   "https://cafef.vn/ftse-russell-vua-bat-ngo-sua-so-lieu-chung-khoan-viet-nam-mot-chi-tieu-gap-hon-4-lan-188261216140950968.chn",
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-rung-lac-quanh-moc-tham-chieu-thi-truong-phan-hoa-ro-net-1636-1524270.htm"
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-rung-lac-quanh-moc-tham-chieu-thi-truong-phan-hoa-ro-net-1636-1524270.htm",
+  "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
+  "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+  "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+  "https://cafef.vn/vaneck-va-xtrackers-sap-co-cau-danh-muc-nvl-duoc-mua-manh-shb-va-vci-doi-mat-ap-luc-ban-trieu-co-phieu-188261216152809385.chn",
+  "https://cafef.vn/gia-vang-pnj-tiep-tuc-gay-soc-188261216151948058.chn",
+  "https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html",
+  "https://vnexpress.net/agribank-ho-tro-30-ty-dong-xay-nha-van-hoa-cho-dong-bao-co-tu-5156825.html",
+  "https://vnexpress.net/techcombank-duoc-tabinsights-xep-hang-ngan-hang-manh-nhat-viet-nam-5156796.html"
  ]
 }
