@@ -10,7 +10,7 @@
   "c:MEME-USDT-SWAP:down": 1797385011,
   "c:O-USDT-SWAP:down": 1797410538,
   "c:O-USDT-SWAP:up": 1797434570,
-  "c:PIEVERSE-USDT-SWAP:up": 1797422792,
+  "c:PIEVERSE-USDT-SWAP:up": 1797441895,
   "c:RIVER-USDT-SWAP:down": 1797380394,
   "c:RIVER-USDT-SWAP:up": 1797419825,
   "c:SNDK-USDT-SWAP:up": 1797434564,
@@ -21,7 +21,8 @@
   "c:SOXS-USDT-SWAP:down": 1797431895,
   "c:SOXS-USDT-SWAP:up": 1797436911,
   "c:STRK-USDT-SWAP:down": 1797351913,
-  "c:TRUMP-USDT-SWAP:up": 1797398440
+  "c:TRUMP-USDT-SWAP:up": 1797398440,
+  "c:WLD-USDT-SWAP:up": 1797441894
  },
  "seen_news": [
   "https://cointelegraph.com/news/what-happened-in-crypto-today",
@@ -244,6 +245,12 @@
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
   "https://decrypt.co/?p=385223",
   "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
-  "https://decrypt.co/?p=385229"
+  "https://decrypt.co/?p=385229",
+  "https://cafef.vn/gia-vang-con-du-dia-tang-vuot-ky-vong-hsbc-chi-ra-mot-chat-xuc-tac-quan-trong-188261216221354451.chn",
+  "https://cafef.vn/khi-nao-thi-truong-chung-khoan-buoc-vao-song-tang-moi-188261216221339046.chn",
+  "https://cafef.vn/tiec-cho-dai-gia-han-quoc-188261216230301504.chn",
+  "https://cafef.vn/duoc-pham-trung-uong-3-dp3-bi-phat-85-trieu-dong-do-cham-cong-bo-thong-tin-188261216214434844.chn",
+  "https://cafef.vn/cuoc-dua-mo-rong-chuoi-ban-le-nam-2027-mwg-frt-co-gi-dang-chu-y-188261216213622438.chn",
+  "https://decrypt.co/?p=385247"
  ]
 }
