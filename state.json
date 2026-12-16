@@ -1,6 +1,6 @@
 {
  "alerts": {
-  "c:BTW-USDT-SWAP:down": 1797351920,
+  "c:BTW-USDT-SWAP:down": 1797428786,
   "c:BTW-USDT-SWAP:up": 1797413606,
   "c:EDEN-USDT-SWAP:down": 1797422787,
   "c:EDEN-USDT-SWAP:up": 1797410533,
@@ -235,6 +235,11 @@
   "http://vietstock.vn/2026/12/duoc-trung-uong-3bi-xu-phat-cham-cong-bo-thong-tin-830-1524389.htm",
   "https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html",
   "http://vietstock.vn/2026/12/vietstock-daily-17122026-giang-co-keo-dai-1636-1524443.htm",
-  "https://vnexpress.net/nang-suat-lao-dong-nguoi-viet-tang-gap-doi-nhung-thu-nhap-khong-theo-kip-5156879.html"
+  "https://vnexpress.net/nang-suat-lao-dong-nguoi-viet-tang-gap-doi-nhung-thu-nhap-khong-theo-kip-5156879.html",
+  "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
+  "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+  "https://cafef.vn/cdh-investments-se-mua-toi-da-10-co-phan-chuoi-dien-may-tai-indonesia-cua-mwg-188261216195529041.chn",
+  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
+  "https://decrypt.co/?p=385223"
  ]
 }
