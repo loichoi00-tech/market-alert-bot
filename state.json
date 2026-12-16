@@ -2,7 +2,7 @@
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797428786,
   "c:BTW-USDT-SWAP:up": 1797413606,
-  "c:EDEN-USDT-SWAP:down": 1797439604,
+  "c:EDEN-USDT-SWAP:down": 1797457481,
   "c:EDEN-USDT-SWAP:up": 1797450345,
   "c:HYPE-USDT-SWAP:up": 1797359174,
   "c:KORU-USDT-SWAP:down": 1797380390,
@@ -264,6 +264,7 @@
   "https://decrypt.co/?p=385253",
   "https://decrypt.co/?p=385254",
   "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
-  "https://decrypt.co/?p=385258"
+  "https://decrypt.co/?p=385258",
+  "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground"
  ]
 }
