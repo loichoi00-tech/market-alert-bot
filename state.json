@@ -4,9 +4,13 @@
   "c:EDEN-USDT-SWAP:down": 1797371853,
   "c:EDEN-USDT-SWAP:up": 1797351915,
   "c:HYPE-USDT-SWAP:up": 1797359174,
+  "c:KORU-USDT-SWAP:down": 1797380390,
   "c:O-USDT-SWAP:down": 1797351918,
   "c:O-USDT-SWAP:up": 1797354619,
+  "c:RIVER-USDT-SWAP:down": 1797380394,
   "c:RIVER-USDT-SWAP:up": 1797368168,
+  "c:SOXL-USDT-SWAP:down": 1797380384,
+  "c:SOXS-USDT-SWAP:up": 1797380390,
   "c:STRK-USDT-SWAP:down": 1797351913
  },
  "seen_news": [
@@ -174,6 +178,8 @@
   "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
   "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue",
   "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy",
-  "https://decrypt.co/?p=385215"
+  "https://decrypt.co/?p=385215",
+  "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
+  "http://vietstock.vn/2026/12/1612-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524204.htm"
  ]
 }
