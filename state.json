@@ -2,7 +2,7 @@
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797351920,
   "c:BTW-USDT-SWAP:up": 1797413606,
-  "c:EDEN-USDT-SWAP:down": 1797407435,
+  "c:EDEN-USDT-SWAP:down": 1797422787,
   "c:EDEN-USDT-SWAP:up": 1797410533,
   "c:HYPE-USDT-SWAP:up": 1797359174,
   "c:KORU-USDT-SWAP:down": 1797380390,
@@ -10,6 +10,7 @@
   "c:MEME-USDT-SWAP:down": 1797385011,
   "c:O-USDT-SWAP:down": 1797410538,
   "c:O-USDT-SWAP:up": 1797419824,
+  "c:PIEVERSE-USDT-SWAP:up": 1797422792,
   "c:RIVER-USDT-SWAP:down": 1797380394,
   "c:RIVER-USDT-SWAP:up": 1797419825,
   "c:SNXX-USDT-SWAP:up": 1797398444,
@@ -232,6 +233,7 @@
   "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
   "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
   "http://vietstock.vn/2026/12/duoc-trung-uong-3bi-xu-phat-cham-cong-bo-thong-tin-830-1524389.htm",
-  "https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html"
+  "https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html",
+  "http://vietstock.vn/2026/12/vietstock-daily-17122026-giang-co-keo-dai-1636-1524443.htm"
  ]
 }
