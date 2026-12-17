@@ -20,14 +20,14 @@
   "c:RIVER-USDT-SWAP:up": 1797520258,
   "c:SNDK-USDT-SWAP:up": 1797434564,
   "c:SNXX-USDT-SWAP:down": 1797436916,
-  "c:SNXX-USDT-SWAP:up": 1797473508,
+  "c:SNXX-USDT-SWAP:up": 1797527382,
   "c:SOXL-USDT-SWAP:down": 1797380384,
   "c:SOXL-USDT-SWAP:up": 1797520249,
   "c:SOXS-USDT-SWAP:down": 1797520253,
   "c:SOXS-USDT-SWAP:up": 1797436911,
   "c:STRK-USDT-SWAP:up": 1797524891,
   "c:TRUMP-USDT-SWAP:up": 1797398440,
-  "c:WLD-USDT-SWAP:down": 1797450346,
+  "c:WLD-USDT-SWAP:down": 1797527378,
   "c:WLD-USDT-SWAP:up": 1797520254
  },
  "seen_news": [
@@ -324,6 +324,12 @@
   "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
   "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
   "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
-  "https://decrypt.co/?p=385273"
+  "https://decrypt.co/?p=385273",
+  "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+  "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+  "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+  "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+  "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+  "https://decrypt.co/?p=385298"
  ]
 }
