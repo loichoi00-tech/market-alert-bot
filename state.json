@@ -14,7 +14,7 @@
   "c:MEME-USDT-SWAP:down": 1797385011,
   "c:MRNA-USDT-SWAP:down": 1797544703,
   "c:MU-USDT-SWAP:down": 1797542750,
-  "c:NOT-USDT-SWAP:down": 1797517613,
+  "c:NOT-USDT-SWAP:down": 1797548146,
   "c:O-USDT-SWAP:down": 1797544699,
   "c:O-USDT-SWAP:up": 1797546382,
   "c:PEPE-USDT-SWAP:up": 1797508793,
@@ -346,6 +346,7 @@
   "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
   "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
   "https://decrypt.co/?p=385333",
-  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest"
+  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+  "https://decrypt.co/?p=385348"
  ]
 }
