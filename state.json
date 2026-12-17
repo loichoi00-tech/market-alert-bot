@@ -12,10 +12,10 @@
   "c:KORU-USDT-SWAP:down": 1797542753,
   "c:KORU-USDT-SWAP:up": 1797520255,
   "c:MEME-USDT-SWAP:down": 1797385011,
-  "c:MRNA-USDT-SWAP:down": 1797529285,
+  "c:MRNA-USDT-SWAP:down": 1797544703,
   "c:MU-USDT-SWAP:down": 1797542750,
   "c:NOT-USDT-SWAP:down": 1797517613,
-  "c:O-USDT-SWAP:down": 1797517614,
+  "c:O-USDT-SWAP:down": 1797544699,
   "c:O-USDT-SWAP:up": 1797529284,
   "c:PEPE-USDT-SWAP:up": 1797508793,
   "c:PIEVERSE-USDT-SWAP:up": 1797441895,
@@ -28,7 +28,7 @@
   "c:SOXL-USDT-SWAP:down": 1797542748,
   "c:SOXL-USDT-SWAP:up": 1797520249,
   "c:SOXS-USDT-SWAP:down": 1797520253,
-  "c:SOXS-USDT-SWAP:up": 1797436911,
+  "c:SOXS-USDT-SWAP:up": 1797544698,
   "c:STRK-USDT-SWAP:up": 1797524891,
   "c:TRUMP-USDT-SWAP:up": 1797398440,
   "c:WLD-USDT-SWAP:down": 1797527378,
@@ -343,6 +343,8 @@
   "https://decrypt.co/?p=385310",
   "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
   "https://decrypt.co/?p=385319",
-  "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report"
+  "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+  "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+  "https://decrypt.co/?p=385333"
  ]
 }
