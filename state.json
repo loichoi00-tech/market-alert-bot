@@ -1,6 +1,6 @@
 {
  "alerts": {
-  "c:BTW-USDT-SWAP:down": 1797428786,
+  "c:BTW-USDT-SWAP:down": 1797480512,
   "c:BTW-USDT-SWAP:up": 1797467186,
   "c:EDEN-USDT-SWAP:down": 1797478076,
   "c:EDEN-USDT-SWAP:up": 1797475952,
@@ -279,6 +279,10 @@
   "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
   "https://cafef.vn/cuoc-chuyen-dich-mo-hinh-kinh-doanh-cua-shs-tu-cong-ty-chung-khoan-truyen-thong-den-dinh-che-quan-ly-tai-san-toan-dien-188261217085309687.chn",
   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1712-830-1524494.htm",
-  "https://vnexpress.net/quyt-trung-quoc-ve-viet-nam-re-chua-tung-co-5156428.html"
+  "https://vnexpress.net/quyt-trung-quoc-ve-viet-nam-re-chua-tung-co-5156428.html",
+  "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
+  "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
+  "http://vietstock.vn/2026/12/ngay-17122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1524442.htm",
+  "https://vnexpress.net/eu-muon-tan-dung-rac-dien-tu-de-giam-phu-thuoc-trung-quoc-5157018.html"
  ]
 }
