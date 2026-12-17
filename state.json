@@ -5,6 +5,7 @@
   "c:EDEN-USDT-SWAP:down": 1797478076,
   "c:EDEN-USDT-SWAP:up": 1797475952,
   "c:HYPE-USDT-SWAP:up": 1797359174,
+  "c:INIT-USDT-SWAP:up": 1797503526,
   "c:KORU-USDT-SWAP:down": 1797380390,
   "c:KORU-USDT-SWAP:up": 1797448300,
   "c:MEME-USDT-SWAP:down": 1797385011,
@@ -24,7 +25,7 @@
   "c:STRK-USDT-SWAP:down": 1797351913,
   "c:TRUMP-USDT-SWAP:up": 1797398440,
   "c:WLD-USDT-SWAP:down": 1797450346,
-  "c:WLD-USDT-SWAP:up": 1797441894
+  "c:WLD-USDT-SWAP:up": 1797503523
  },
  "seen_news": [
   "https://cointelegraph.com/news/what-happened-in-crypto-today",
