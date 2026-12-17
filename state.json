@@ -1,14 +1,15 @@
 {
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797511249,
-  "c:BTW-USDT-SWAP:up": 1797467186,
+  "c:BTW-USDT-SWAP:up": 1797520254,
   "c:EDEN-USDT-SWAP:down": 1797478076,
   "c:EDEN-USDT-SWAP:up": 1797475952,
+  "c:ENA-USDT-SWAP:up": 1797520257,
   "c:HYPE-USDT-SWAP:up": 1797359174,
   "c:INIT-USDT-SWAP:down": 1797506222,
-  "c:INIT-USDT-SWAP:up": 1797503526,
+  "c:INIT-USDT-SWAP:up": 1797520257,
   "c:KORU-USDT-SWAP:down": 1797380390,
-  "c:KORU-USDT-SWAP:up": 1797448300,
+  "c:KORU-USDT-SWAP:up": 1797520255,
   "c:MEME-USDT-SWAP:down": 1797385011,
   "c:NOT-USDT-SWAP:down": 1797517613,
   "c:O-USDT-SWAP:down": 1797517614,
@@ -16,18 +17,18 @@
   "c:PEPE-USDT-SWAP:up": 1797508793,
   "c:PIEVERSE-USDT-SWAP:up": 1797441895,
   "c:RIVER-USDT-SWAP:down": 1797380394,
-  "c:RIVER-USDT-SWAP:up": 1797419825,
+  "c:RIVER-USDT-SWAP:up": 1797520258,
   "c:SNDK-USDT-SWAP:up": 1797434564,
   "c:SNXX-USDT-SWAP:down": 1797436916,
   "c:SNXX-USDT-SWAP:up": 1797473508,
   "c:SOXL-USDT-SWAP:down": 1797380384,
-  "c:SOXL-USDT-SWAP:up": 1797473499,
-  "c:SOXS-USDT-SWAP:down": 1797473503,
+  "c:SOXL-USDT-SWAP:up": 1797520249,
+  "c:SOXS-USDT-SWAP:down": 1797520253,
   "c:SOXS-USDT-SWAP:up": 1797436911,
   "c:STRK-USDT-SWAP:down": 1797351913,
   "c:TRUMP-USDT-SWAP:up": 1797398440,
   "c:WLD-USDT-SWAP:down": 1797450346,
-  "c:WLD-USDT-SWAP:up": 1797503523
+  "c:WLD-USDT-SWAP:up": 1797520254
  },
  "seen_news": [
   "https://cointelegraph.com/news/what-happened-in-crypto-today",
@@ -321,6 +322,7 @@
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm",
   "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
   "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
-  "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+  "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+  "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html"
  ]
 }
