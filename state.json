@@ -16,10 +16,10 @@
   "c:MU-USDT-SWAP:down": 1797542750,
   "c:NOT-USDT-SWAP:down": 1797517613,
   "c:O-USDT-SWAP:down": 1797544699,
-  "c:O-USDT-SWAP:up": 1797529284,
+  "c:O-USDT-SWAP:up": 1797546382,
   "c:PEPE-USDT-SWAP:up": 1797508793,
   "c:PIEVERSE-USDT-SWAP:up": 1797441895,
-  "c:RIVER-USDT-SWAP:down": 1797380394,
+  "c:RIVER-USDT-SWAP:down": 1797546384,
   "c:RIVER-USDT-SWAP:up": 1797535872,
   "c:SNDK-USDT-SWAP:down": 1797542749,
   "c:SNDK-USDT-SWAP:up": 1797434564,
@@ -345,6 +345,7 @@
   "https://decrypt.co/?p=385319",
   "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
   "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
-  "https://decrypt.co/?p=385333"
+  "https://decrypt.co/?p=385333",
+  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest"
  ]
 }
