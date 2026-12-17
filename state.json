@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797428786,
-  "c:BTW-USDT-SWAP:up": 1797413606,
+  "c:BTW-USDT-SWAP:up": 1797467186,
   "c:EDEN-USDT-SWAP:down": 1797457481,
   "c:EDEN-USDT-SWAP:up": 1797450345,
   "c:HYPE-USDT-SWAP:up": 1797359174,
@@ -269,6 +269,7 @@
   "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist",
   "https://decrypt.co/?p=385260",
   "https://cafef.vn/ceo-quy-ngoai-quy-mo-21000-ty-vi-chung-khoan-viet-nam-nhu-chai-tuong-ca-cho-bat-nap-188261216230431685.chn",
-  "http://vietstock.vn/2026/12/1712-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524559.htm"
+  "http://vietstock.vn/2026/12/1712-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524559.htm",
+  "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters"
  ]
 }
