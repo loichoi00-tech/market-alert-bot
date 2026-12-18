@@ -3,7 +3,7 @@
   "c:ANTHROPIC-USDT-SWAP:up": 1797628446,
   "c:BTW-USDT-SWAP:down": 1797511249,
   "c:BTW-USDT-SWAP:up": 1797570666,
-  "c:EDEN-USDT-SWAP:down": 1797613108,
+  "c:EDEN-USDT-SWAP:down": 1797630294,
   "c:EDEN-USDT-SWAP:up": 1797616574,
   "c:ENA-USDT-SWAP:up": 1797520257,
   "c:FIL-USDT-SWAP:down": 1797531155,
@@ -17,7 +17,7 @@
   "c:MRNA-USDT-SWAP:down": 1797544703,
   "c:MU-USDT-SWAP:down": 1797606515,
   "c:NOT-USDT-SWAP:down": 1797567973,
-  "c:O-USDT-SWAP:down": 1797595237,
+  "c:O-USDT-SWAP:down": 1797630295,
   "c:O-USDT-SWAP:up": 1797613107,
   "c:PEPE-USDT-SWAP:up": 1797508793,
   "c:PIEVERSE-USDT-SWAP:down": 1797608584,
@@ -430,6 +430,9 @@
   "https://vnexpress.net/a-hau-duong-truong-thien-ly-nam-bao-nhieu-co-phan-tai-nam-a-bank-5157783.html",
   "https://decrypt.co/?p=385392",
   "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
-  "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization"
+  "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+  "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
+  "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
+  "https://decrypt.co/?p=385400"
  ]
 }
