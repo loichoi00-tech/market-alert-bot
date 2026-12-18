@@ -1,5 +1,6 @@
 {
  "alerts": {
+  "c:ANTHROPIC-USDT-SWAP:up": 1797628446,
   "c:BTW-USDT-SWAP:down": 1797511249,
   "c:BTW-USDT-SWAP:up": 1797570666,
   "c:EDEN-USDT-SWAP:down": 1797613108,
@@ -427,6 +428,8 @@
   "https://decrypt.co/?p=385389",
   "https://vnexpress.net/sep-openai-doanh-nghiep-viet-loay-hoay-khai-thac-ai-5157540.html",
   "https://vnexpress.net/a-hau-duong-truong-thien-ly-nam-bao-nhieu-co-phan-tai-nam-a-bank-5157783.html",
-  "https://decrypt.co/?p=385392"
+  "https://decrypt.co/?p=385392",
+  "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
+  "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization"
  ]
 }
