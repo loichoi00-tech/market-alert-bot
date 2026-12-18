@@ -7,7 +7,7 @@
   "c:ENA-USDT-SWAP:up": 1797520257,
   "c:FIL-USDT-SWAP:down": 1797531155,
   "c:FIL-USDT-SWAP:up": 1797529285,
-  "c:INIT-USDT-SWAP:down": 1797506222,
+  "c:INIT-USDT-SWAP:down": 1797592630,
   "c:INIT-USDT-SWAP:up": 1797587758,
   "c:KORU-USDT-SWAP:down": 1797542753,
   "c:KORU-USDT-SWAP:up": 1797520255,
@@ -18,7 +18,7 @@
   "c:O-USDT-SWAP:up": 1797589834,
   "c:PEPE-USDT-SWAP:up": 1797508793,
   "c:PIEVERSE-USDT-SWAP:up": 1797441895,
-  "c:RIVER-USDT-SWAP:down": 1797546384,
+  "c:RIVER-USDT-SWAP:down": 1797592630,
   "c:RIVER-USDT-SWAP:up": 1797579582,
   "c:SNDK-USDT-SWAP:down": 1797542749,
   "c:SNDK-USDT-SWAP:up": 1797434564,
@@ -392,6 +392,12 @@
   "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
   "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
   "https://cafef.vn/mot-the-luc-bat-ngo-tung-hon-1000-ty-dong-gom-2-co-phieu-trong-phien-co-cau-cuoi-tuan-188261218170949215.chn",
-  "https://cafef.vn/co-phieu-bat-dong-san-bi-ban-thao-dau-khi-ruc-sang-trong-phien-cuoi-tuan-188261218155630342.chn"
+  "https://cafef.vn/co-phieu-bat-dong-san-bi-ban-thao-dau-khi-ruc-sang-trong-phien-cuoi-tuan-188261218155630342.chn",
+  "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+  "https://cafef.vn/mot-ca-nhan-vua-mua-them-9-trieu-co-phieu-bms-tro-thanh-co-dong-lon-tai-chung-khoan-bao-minh-18826121815552713.chn",
+  "http://vietstock.vn/2026/12/hon-5700-ty-dong-giao-dich-thoa-thuan-co-phieu-stb-chi-sau-5-phien-830-1525316.htm",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1812-ap-luc-ban-phien-chieu-gia-tang-vn-index-lui-ve-moc-1643-diem-1636-1525183.htm",
+  "https://decrypt.co/?p=385359",
+  "https://vnexpress.net/xe-cho-heo-dinh-chat-cam-doi-gio-di-chuyen-thay-dia-diem-de-ne-kiem-tra-5157641.html"
  ]
 }
