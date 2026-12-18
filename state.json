@@ -1,14 +1,14 @@
 {
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797511249,
-  "c:BTW-USDT-SWAP:up": 1797520254,
+  "c:BTW-USDT-SWAP:up": 1797570666,
   "c:EDEN-USDT-SWAP:down": 1797478076,
   "c:EDEN-USDT-SWAP:up": 1797475952,
   "c:ENA-USDT-SWAP:up": 1797520257,
   "c:FIL-USDT-SWAP:down": 1797531155,
   "c:FIL-USDT-SWAP:up": 1797529285,
   "c:INIT-USDT-SWAP:down": 1797506222,
-  "c:INIT-USDT-SWAP:up": 1797540381,
+  "c:INIT-USDT-SWAP:up": 1797570664,
   "c:KORU-USDT-SWAP:down": 1797542753,
   "c:KORU-USDT-SWAP:up": 1797520255,
   "c:MRNA-USDT-SWAP:down": 1797544703,
@@ -360,6 +360,15 @@
   "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
   "https://vnexpress.net/green-sm-nhan-giai-thuong-ve-dien-hoa-giao-thong-tai-an-do-5157198.html",
   "https://cafef.vn/vietcap-diem-ten-loat-ong-lon-tiem-nang-quan-tam-co-phan-bsr-dn-dau-khi-cua-vingroup-xuat-hien-ben-canh-saudi-aramco-exxonmobil-chevron-188261218111133591.chn",
-  "https://cafef.vn/chu-tich-vfca-chi-ra-nut-that-lon-nhat-cua-thi-truong-tai-chinh-viet-nam-188261218103210528.chn"
+  "https://cafef.vn/chu-tich-vfca-chi-ra-nut-that-lon-nhat-cua-thi-truong-tai-chinh-viet-nam-188261218103210528.chn",
+  "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+  "https://cafef.vn/ty-phu-tran-dinh-long-trao-mon-qua-dac-biet-toi-17000-nguoi-lao-dong-truoc-them-nam-moi-188261218113521004.chn",
+  "https://cafef.vn/mot-co-phieu-hose-bat-ngo-duoc-giai-cuu-sau-chuoi-lau-san-hang-chuc-phien-lien-tiep-188261218113439418.chn",
+  "https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html",
+  "https://vnexpress.net/ong-trump-co-the-hoan-ap-thue-50-voi-oto-canada-5157461.html",
+  "https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html",
+  "https://vnexpress.net/nguoi-dan-co-the-duoc-vay-toi-da-400-trieu-tu-cong-ty-tai-chinh-5157484.html",
+  "https://vnexpress.net/long-chau-nhan-giai-esg-toan-dien-tai-vietnam-esg-awards-5157528.html",
+  "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html"
  ]
 }
