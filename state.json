@@ -2,7 +2,7 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1797628446,
   "c:BTW-USDT-SWAP:up": 1797649704,
-  "c:EDEN-USDT-SWAP:down": 1797678445,
+  "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:EDEN-USDT-SWAP:up": 1797663378,
   "c:FIL-USDT-SWAP:down": 1797531155,
   "c:FIL-USDT-SWAP:up": 1797529285,
@@ -14,7 +14,7 @@
   "c:MRNA-USDT-SWAP:down": 1797544703,
   "c:MU-USDT-SWAP:down": 1797606515,
   "c:NOT-USDT-SWAP:down": 1797567973,
-  "c:O-USDT-SWAP:down": 1797672568,
+  "c:O-USDT-SWAP:down": 1797700849,
   "c:O-USDT-SWAP:up": 1797684640,
   "c:PEPE-USDT-SWAP:up": 1797641982,
   "c:PIEVERSE-USDT-SWAP:down": 1797608584,
@@ -22,13 +22,11 @@
   "c:RIVER-USDT-SWAP:down": 1797668242,
   "c:RIVER-USDT-SWAP:up": 1797647356,
   "c:SNDK-USDT-SWAP:down": 1797608576,
-  "c:SNXX-USDT-SWAP:up": 1797527382,
   "c:SOXL-USDT-SWAP:down": 1797542748,
   "c:SOXL-USDT-SWAP:up": 1797613103,
   "c:SOXS-USDT-SWAP:down": 1797613108,
   "c:SOXS-USDT-SWAP:up": 1797544698,
   "c:TRUMP-USDT-SWAP:down": 1797551562,
-  "c:WLD-USDT-SWAP:down": 1797527378,
   "c:WLD-USDT-SWAP:up": 1797654435
  },
  "seen_news": [
@@ -458,6 +456,11 @@
   "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
   "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
   "https://cafef.vn/nghich-ly-81-ty-usd-phai-thu-cua-nvidia-khi-big-tech-phai-mua-chip-ai-tra-gop-1-nam-vithieu-dien-188261219221016531.chn",
-  "https://decrypt.co/?p=385513"
+  "https://decrypt.co/?p=385513",
+  "https://cafef.vn/chung-khoan-viet-nam-dang-re-den-muc-nao-188261219224241234.chn",
+  "https://cafef.vn/quy-vang-lon-nhat-the-gioi-bat-ngo-manh-tay-gom-14-tan-vang-trong-mot-ngay-lon-nhat-15-thang-188261219231659999.chn",
+  "https://cafef.vn/doi-thu-mot-thoi-cua-hoa-phat-cong-bo-thong-tin-quan-trong-lien-quan-den-thu-tuc-pha-san-188261219224113126.chn",
+  "https://cafef.vn/chu-tich-vndirect-pham-minh-huong-hau-nhu-nhung-nguoi-bam-bang-gia-va-nhin-bang-gia-la-nhung-nguoi-mat-tien-nhieu-nhat-188261219223439726.chn",
+  "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-21-25-12-co-tuc-tien-mat-cao-nhat-hon-241-188261219222749461.chn"
  ]
 }
