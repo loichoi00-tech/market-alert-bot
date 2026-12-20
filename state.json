@@ -7,7 +7,7 @@
   "c:EDEN-USDT-SWAP:up": 1797663378,
   "c:ENA-USDT-SWAP:up": 1797714423,
   "c:INIT-USDT-SWAP:down": 1797702642,
-  "c:INIT-USDT-SWAP:up": 1797741926,
+  "c:INIT-USDT-SWAP:up": 1797769345,
   "c:JELLYJELLY-USDT-SWAP:down": 1797760628,
   "c:JELLYJELLY-USDT-SWAP:up": 1797730188,
   "c:MMT-USDT-SWAP:down": 1797751542,
@@ -21,7 +21,7 @@
   "c:RESOLV-USDT-SWAP:down": 1797762209,
   "c:RESOLV-USDT-SWAP:up": 1797748055,
   "c:RIVER-USDT-SWAP:down": 1797760624,
-  "c:RIVER-USDT-SWAP:up": 1797744185,
+  "c:RIVER-USDT-SWAP:up": 1797769347,
   "c:SNDK-USDT-SWAP:down": 1797608576,
   "c:SOXL-USDT-SWAP:up": 1797613103,
   "c:SOXS-USDT-SWAP:down": 1797613108,
@@ -478,6 +478,7 @@
   "https://cafef.vn/goc-nhin-chuyen-gia-chung-khoan-tuan-toi-co-the-mat-them-40-diem-hoi-hop-cho-mot-thong-tin-quan-trong-sap-cong-bo-188261220142509841.chn",
   "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
   "https://vnexpress.net/vietjet-tiep-nhan-14-tau-bay-moi-trong-hai-tuan-5158154.html",
-  "http://vietstock.vn/2026/12/vietstock-weekly-21-25122026-ap-luc-chua-ha-nhiet-1636-1525572.htm"
+  "http://vietstock.vn/2026/12/vietstock-weekly-21-25122026-ap-luc-chua-ha-nhiet-1636-1525572.htm",
+  "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters"
  ]
 }
