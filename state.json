@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1797628446,
-  "c:BTW-USDT-SWAP:down": 1797721536,
+  "c:BTW-USDT-SWAP:down": 1797736741,
   "c:BTW-USDT-SWAP:up": 1797732308,
   "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:EDEN-USDT-SWAP:up": 1797663378,
@@ -9,7 +9,7 @@
   "c:INIT-USDT-SWAP:down": 1797702642,
   "c:INIT-USDT-SWAP:up": 1797717952,
   "c:JELLYJELLY-USDT-SWAP:up": 1797730188,
-  "c:MMT-USDT-SWAP:down": 1797714418,
+  "c:MMT-USDT-SWAP:down": 1797736738,
   "c:MMT-USDT-SWAP:up": 1797730180,
   "c:MU-USDT-SWAP:down": 1797606515,
   "c:NOT-USDT-SWAP:down": 1797567973,
@@ -18,7 +18,7 @@
   "c:PEPE-USDT-SWAP:up": 1797641982,
   "c:PIEVERSE-USDT-SWAP:down": 1797608584,
   "c:PIEVERSE-USDT-SWAP:up": 1797610709,
-  "c:RIVER-USDT-SWAP:down": 1797668242,
+  "c:RIVER-USDT-SWAP:down": 1797736740,
   "c:RIVER-USDT-SWAP:up": 1797647356,
   "c:SNDK-USDT-SWAP:down": 1797608576,
   "c:SOXL-USDT-SWAP:up": 1797613103,
@@ -459,6 +459,8 @@
   "https://cafef.vn/chu-tich-vndirect-pham-minh-huong-hau-nhu-nhung-nguoi-bam-bang-gia-va-nhin-bang-gia-la-nhung-nguoi-mat-tien-nhieu-nhat-188261219223439726.chn",
   "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-21-25-12-co-tuc-tien-mat-cao-nhat-hon-241-188261219222749461.chn",
   "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html",
-  "http://vietstock.vn/2026/12/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-21-25122026-585-1525570.htm"
+  "http://vietstock.vn/2026/12/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-21-25122026-585-1525570.htm",
+  "https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html",
+  "https://vnexpress.net/lan-dau-xuat-khau-thuy-tinh-thu-gan-1-5-ty-usd-5158070.html"
  ]
 }
