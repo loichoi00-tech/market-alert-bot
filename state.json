@@ -2,7 +2,7 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1797628446,
   "c:BTW-USDT-SWAP:down": 1797751544,
-  "c:BTW-USDT-SWAP:up": 1797732308,
+  "c:BTW-USDT-SWAP:up": 1797753991,
   "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:EDEN-USDT-SWAP:up": 1797663378,
   "c:ENA-USDT-SWAP:up": 1797714423,
@@ -25,7 +25,7 @@
   "c:SNDK-USDT-SWAP:down": 1797608576,
   "c:SOXL-USDT-SWAP:up": 1797613103,
   "c:SOXS-USDT-SWAP:down": 1797613108,
-  "c:STRK-USDT-SWAP:up": 1797739422,
+  "c:STRK-USDT-SWAP:up": 1797753989,
   "c:WLD-USDT-SWAP:up": 1797654435
  },
  "seen_news": [
@@ -467,6 +467,13 @@
   "https://vnexpress.net/lan-dau-xuat-khau-thuy-tinh-thu-gan-1-5-ty-usd-5158070.html",
   "https://vnexpress.net/chien-luoc-phat-trien-nhan-luc-cua-he-thong-long-chau-5158101.html",
   "https://vnexpress.net/pomina-bi-chu-no-nop-don-yeu-cau-mo-thu-tuc-pha-san-5158107.html",
-  "https://vnexpress.net/vai-tram-nghin-dong-mot-kg-bot-banh-canh-dua-sap-5158113.html"
+  "https://vnexpress.net/vai-tram-nghin-dong-mot-kg-bot-banh-canh-dua-sap-5158113.html",
+  "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
+  "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
+  "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
+  "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
+  "https://cafef.vn/the-gioi-di-dong-bao-lanh-khoan-vay-cho-bach-hoa-xanh-va-an-khang-pharma-188261220135506541.chn",
+  "https://cafef.vn/chung-khoan-lps-da-chi-hon-4242-ty-dong-von-huy-dong-tu-dot-ipo-ra-sao-188261220135437051.chn",
+  "https://cafef.vn/goc-nhin-chuyen-gia-chung-khoan-tuan-toi-co-the-mat-them-40-diem-hoi-hop-cho-mot-thong-tin-quan-trong-sap-cong-bo-188261220142509841.chn"
  ]
 }
