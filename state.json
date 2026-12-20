@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1797628446,
-  "c:BTW-USDT-SWAP:down": 1797751544,
+  "c:BTW-USDT-SWAP:down": 1797767622,
   "c:BTW-USDT-SWAP:up": 1797753991,
   "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:EDEN-USDT-SWAP:up": 1797663378,
@@ -26,6 +26,7 @@
   "c:SOXL-USDT-SWAP:up": 1797613103,
   "c:SOXS-USDT-SWAP:down": 1797613108,
   "c:STRK-USDT-SWAP:up": 1797753989,
+  "c:USELESS-USDT-SWAP:up": 1797767629,
   "c:WLD-USDT-SWAP:up": 1797654435
  },
  "seen_news": [
@@ -476,6 +477,7 @@
   "https://cafef.vn/chung-khoan-lps-da-chi-hon-4242-ty-dong-von-huy-dong-tu-dot-ipo-ra-sao-188261220135437051.chn",
   "https://cafef.vn/goc-nhin-chuyen-gia-chung-khoan-tuan-toi-co-the-mat-them-40-diem-hoi-hop-cho-mot-thong-tin-quan-trong-sap-cong-bo-188261220142509841.chn",
   "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
-  "https://vnexpress.net/vietjet-tiep-nhan-14-tau-bay-moi-trong-hai-tuan-5158154.html"
+  "https://vnexpress.net/vietjet-tiep-nhan-14-tau-bay-moi-trong-hai-tuan-5158154.html",
+  "http://vietstock.vn/2026/12/vietstock-weekly-21-25122026-ap-luc-chua-ha-nhiet-1636-1525572.htm"
  ]
 }
