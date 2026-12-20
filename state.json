@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1797628446,
-  "c:BTW-USDT-SWAP:down": 1797767622,
+  "c:BTW-USDT-SWAP:down": 1797784468,
   "c:BTW-USDT-SWAP:up": 1797753991,
   "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:EDEN-USDT-SWAP:up": 1797663378,
@@ -21,7 +21,6 @@
   "c:RESOLV-USDT-SWAP:up": 1797776366,
   "c:RIVER-USDT-SWAP:down": 1797760624,
   "c:RIVER-USDT-SWAP:up": 1797769347,
-  "c:SNDK-USDT-SWAP:down": 1797608576,
   "c:SOXL-USDT-SWAP:up": 1797613103,
   "c:SOXS-USDT-SWAP:down": 1797613108,
   "c:STRK-USDT-SWAP:up": 1797753989,
@@ -481,6 +480,7 @@
   "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
   "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
   "https://vnexpress.net/gia-vang-du-kien-kho-tang-truoc-ky-nghi-le-cuoi-nam-5158193.html",
-  "https://decrypt.co/?p=385402"
+  "https://decrypt.co/?p=385402",
+  "https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html"
  ]
 }
