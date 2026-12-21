@@ -4,11 +4,11 @@
   "c:BTW-USDT-SWAP:up": 1797834104,
   "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:ENA-USDT-SWAP:up": 1797714423,
-  "c:INIT-USDT-SWAP:down": 1797702642,
+  "c:INIT-USDT-SWAP:down": 1797852385,
   "c:INIT-USDT-SWAP:up": 1797769345,
   "c:JELLYJELLY-USDT-SWAP:down": 1797779127,
   "c:JELLYJELLY-USDT-SWAP:up": 1797809211,
-  "c:MMT-USDT-SWAP:down": 1797772738,
+  "c:MMT-USDT-SWAP:down": 1797852386,
   "c:MMT-USDT-SWAP:up": 1797842804,
   "c:O-USDT-SWAP:down": 1797779128,
   "c:O-USDT-SWAP:up": 1797793852,
@@ -530,6 +530,8 @@
   "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
   "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2112-vn-index-tiep-tuc-lao-doc-khoi-ngoai-quay-lai-ban-rong-nhom-large-cap-1636-1525728.htm",
-  "https://decrypt.co/?p=385555"
+  "https://decrypt.co/?p=385555",
+  "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
+  "https://decrypt.co/?p=385557"
  ]
 }
