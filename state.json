@@ -1,6 +1,6 @@
 {
  "alerts": {
-  "c:BTW-USDT-SWAP:down": 1797809202,
+  "c:BTW-USDT-SWAP:down": 1797827091,
   "c:BTW-USDT-SWAP:up": 1797816739,
   "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:EDEN-USDT-SWAP:up": 1797663378,
@@ -15,10 +15,10 @@
   "c:O-USDT-SWAP:up": 1797793852,
   "c:PIEVERSE-USDT-SWAP:down": 1797760627,
   "c:PIEVERSE-USDT-SWAP:up": 1797772743,
-  "c:RESOLV-USDT-SWAP:down": 1797807048,
+  "c:RESOLV-USDT-SWAP:down": 1797827094,
   "c:RESOLV-USDT-SWAP:up": 1797820774,
   "c:RIVER-USDT-SWAP:down": 1797820774,
-  "c:RIVER-USDT-SWAP:up": 1797769347,
+  "c:RIVER-USDT-SWAP:up": 1797827093,
   "c:STRK-USDT-SWAP:up": 1797787924,
   "c:USELESS-USDT-SWAP:up": 1797767629,
   "c:WLD-USDT-SWAP:up": 1797654435
@@ -498,6 +498,14 @@
   "http://vietstock.vn/2026/12/chung-khoan-rong-viet-20-nam-tiep-noi-gia-tri-kien-tao-tuong-lai-830-1525645.htm",
   "https://vnexpress.net/kinh-te-tu-nhan-tu-nup-bong-thanh-tru-cot-tang-truong-5158210.html",
   "https://cafef.vn/chung-khoan-viet-nam-dung-truoc-phep-thu-chua-tung-co-trong-20-nam-18826122110235631.chn",
-  "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn"
+  "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
+  "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
+  "https://cafef.vn/becamex-ijc-du-kien-tang-so-huu-tai-becamex-binh-phuoc-188261221103155294.chn",
+  "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
+  "https://cafef.vn/tap-doan-khach-san-dong-a-khong-con-la-co-dong-chung-khoan-smartinvest-188261221103224349.chn",
+  "https://cafef.vn/dau-tu-gi-nam-2027-chon-co-phieu-gui-tiet-kiem-hay-chot-loi-vang-188261221095617556.chn",
+  "https://cafef.vn/gia-vang-bat-dong-co-nen-mua-vao-188261221103059303.chn",
+  "https://cafef.vn/gia-vang-hom-nay-21-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-duy-tri-da-di-ngang-188261221103730994.chn",
+  "http://vietstock.vn/2026/12/tuan-21-25122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525571.htm"
  ]
 }
