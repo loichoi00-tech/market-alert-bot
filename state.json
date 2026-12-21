@@ -19,9 +19,9 @@
   "c:RESOLV-USDT-SWAP:up": 1797820774,
   "c:RIVER-USDT-SWAP:down": 1797820774,
   "c:RIVER-USDT-SWAP:up": 1797827093,
+  "c:STRK-USDT-SWAP:down": 1797830693,
   "c:STRK-USDT-SWAP:up": 1797787924,
-  "c:USELESS-USDT-SWAP:up": 1797767629,
-  "c:WLD-USDT-SWAP:up": 1797654435
+  "c:USELESS-USDT-SWAP:up": 1797767629
  },
  "seen_news": [
   "https://cointelegraph.com/news/what-happened-in-crypto-today",
@@ -506,6 +506,10 @@
   "https://cafef.vn/dau-tu-gi-nam-2027-chon-co-phieu-gui-tiet-kiem-hay-chot-loi-vang-188261221095617556.chn",
   "https://cafef.vn/gia-vang-bat-dong-co-nen-mua-vao-188261221103059303.chn",
   "https://cafef.vn/gia-vang-hom-nay-21-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-duy-tri-da-di-ngang-188261221103730994.chn",
-  "http://vietstock.vn/2026/12/tuan-21-25122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525571.htm"
+  "http://vietstock.vn/2026/12/tuan-21-25122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525571.htm",
+  "https://cafef.vn/chu-tich-tgdd-nguyen-duc-tai-o-tap-doan-toi-cung-lam-quan-ly-cua-hang-nhung-co-nguoi-nhan-15-trieu-nguoi-co-the-linh-60-trieu-dong-thang-188261221101500867.chn",
+  "http://vietstock.vn/2026/12/cang-doan-xa-duoc-chap-thuan-niem-yet-gan-9-trieu-cp-thuong-mo-duong-phuong-an-huy-dong-200-ty-830-1525737.htm",
+  "https://vnexpress.net/pho-thu-tuong-yeu-cau-evn-phan-dau-giam-gia-dien-5158360.html",
+  "https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html"
  ]
 }
