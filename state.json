@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1797809202,
-  "c:BTW-USDT-SWAP:up": 1797790846,
+  "c:BTW-USDT-SWAP:up": 1797816739,
   "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:EDEN-USDT-SWAP:up": 1797663378,
   "c:ENA-USDT-SWAP:up": 1797714423,
@@ -13,7 +13,6 @@
   "c:MMT-USDT-SWAP:up": 1797779122,
   "c:O-USDT-SWAP:down": 1797779128,
   "c:O-USDT-SWAP:up": 1797793852,
-  "c:PEPE-USDT-SWAP:up": 1797641982,
   "c:PIEVERSE-USDT-SWAP:down": 1797760627,
   "c:PIEVERSE-USDT-SWAP:up": 1797772743,
   "c:RESOLV-USDT-SWAP:down": 1797807048,
@@ -487,6 +486,9 @@
   "https://vnexpress.net/nen-dau-tu-bao-nhieu-vao-vang-de-co-lai-tot-nhat-5158155.html",
   "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
   "http://vietstock.vn/2026/12/2112-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1525638.htm",
-  "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html"
+  "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html",
+  "https://cafef.vn/chung-khoan-rong-viet-20-nam-tiep-noi-gia-tri-kien-tao-tuong-lai-188261220163350708.chn",
+  "https://cafef.vn/kis-to-chuc-cuoc-thi-dau-tu-chung-khoan-voi-giai-thuong-gan-350-trieu-dong-188261219190045557.chn",
+  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2112-830-1525376.htm"
  ]
 }
