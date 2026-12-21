@@ -1,6 +1,6 @@
 {
  "alerts": {
-  "c:BTW-USDT-SWAP:down": 1797827091,
+  "c:BTW-USDT-SWAP:down": 1797842797,
   "c:BTW-USDT-SWAP:up": 1797834104,
   "c:EDEN-USDT-SWAP:down": 1797700847,
   "c:ENA-USDT-SWAP:up": 1797714423,
@@ -9,7 +9,7 @@
   "c:JELLYJELLY-USDT-SWAP:down": 1797779127,
   "c:JELLYJELLY-USDT-SWAP:up": 1797809211,
   "c:MMT-USDT-SWAP:down": 1797772738,
-  "c:MMT-USDT-SWAP:up": 1797779122,
+  "c:MMT-USDT-SWAP:up": 1797842804,
   "c:O-USDT-SWAP:down": 1797779128,
   "c:O-USDT-SWAP:up": 1797793852,
   "c:PIEVERSE-USDT-SWAP:down": 1797760627,
@@ -515,6 +515,10 @@
   "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
   "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
   "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
-  "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-2112-tiep-tuc-suy-yeu-585-1525780.htm"
+  "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-2112-tiep-tuc-suy-yeu-585-1525780.htm",
+  "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+  "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+  "https://vnexpress.net/thanh-hoa-tinh-khai-thac-kinh-te-dem-den-6h-sang-tu-2029-5158463.html",
+  "https://vnexpress.net/247express-dau-tu-doi-xe-don-cao-diem-van-chuyen-cuoi-nam-5158454.html"
  ]
 }
