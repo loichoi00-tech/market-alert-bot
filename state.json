@@ -3,7 +3,7 @@
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
   "c:BTW-USDT-SWAP:down": 1797877606,
   "c:BTW-USDT-SWAP:up": 1797873042,
-  "c:ENA-USDT-SWAP:up": 1797714423,
+  "c:HOME-USDT-SWAP:down": 1797887925,
   "c:HOME-USDT-SWAP:up": 1797870369,
   "c:INIT-USDT-SWAP:down": 1797883239,
   "c:INIT-USDT-SWAP:up": 1797877609,
@@ -564,6 +564,8 @@
   "https://decrypt.co/?p=385515",
   "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
   "https://vnexpress.net/tong-cong-ty-thuoc-la-lai-ky-luc-hon-3-300-ty-dong-5158636.html",
-  "https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html"
+  "https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html",
+  "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027",
+  "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders"
  ]
 }
