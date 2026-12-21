@@ -1,5 +1,6 @@
 {
  "alerts": {
+  "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
   "c:BTW-USDT-SWAP:down": 1797842797,
   "c:BTW-USDT-SWAP:up": 1797858227,
   "c:EDEN-USDT-SWAP:down": 1797700847,
@@ -20,6 +21,8 @@
   "c:RESOLV-USDT-SWAP:up": 1797820774,
   "c:RIVER-USDT-SWAP:down": 1797849199,
   "c:RIVER-USDT-SWAP:up": 1797827093,
+  "c:SOXL-USDT-SWAP:down": 1797865037,
+  "c:SOXS-USDT-SWAP:up": 1797865044,
   "c:STRK-USDT-SWAP:down": 1797830693,
   "c:STRK-USDT-SWAP:up": 1797787924,
   "c:USELESS-USDT-SWAP:up": 1797767629
@@ -548,6 +551,7 @@
   "http://vietstock.vn/2026/12/dong-tien-phan-hoa-o-nhom-chung-khoan-bat-dong-san-830-1525901.htm",
   "https://decrypt.co/?p=385562",
   "https://decrypt.co/?p=385569",
-  "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html"
+  "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html",
+  "https://decrypt.co/?p=385574"
  ]
 }
