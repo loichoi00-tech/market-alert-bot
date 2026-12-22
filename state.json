@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
-  "c:BTW-USDT-SWAP:down": 1797877606,
+  "c:BTW-USDT-SWAP:down": 1797906554,
   "c:BTW-USDT-SWAP:up": 1797873042,
   "c:HOME-USDT-SWAP:down": 1797903378,
   "c:HOME-USDT-SWAP:up": 1797870369,
@@ -576,6 +576,9 @@
   "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
   "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
   "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2212-830-1526120.htm"
+  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2212-830-1526120.htm",
+  "https://vnexpress.net/viet-nam-vuon-xa-den-dau-sau-40-nam-doi-moi-5158664.html",
+  "https://vnexpress.net/bao-hiem-pvi-phan-phoi-san-pham-suc-khoe-qua-he-thong-t-matsuoka-nura-5158612.html",
+  "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html"
  ]
 }
