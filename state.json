@@ -2,11 +2,11 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
   "c:BTW-USDT-SWAP:down": 1797906554,
-  "c:BTW-USDT-SWAP:up": 1797873042,
+  "c:BTW-USDT-SWAP:up": 1797925214,
   "c:HOME-USDT-SWAP:down": 1797903378,
-  "c:HOME-USDT-SWAP:up": 1797909432,
+  "c:HOME-USDT-SWAP:up": 1797925213,
   "c:INIT-USDT-SWAP:down": 1797915579,
-  "c:INIT-USDT-SWAP:up": 1797909435,
+  "c:INIT-USDT-SWAP:up": 1797925214,
   "c:JELLYJELLY-USDT-SWAP:down": 1797779127,
   "c:JELLYJELLY-USDT-SWAP:up": 1797809211,
   "c:MMT-USDT-SWAP:down": 1797870374,
@@ -596,6 +596,8 @@
   "https://cafef.vn/vingroup-chiem-1-4-vn-index-quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
   "https://cafef.vn/lanh-dao-vua-ban-xong-8-trieu-co-phieu-ngan-hang-thi-gia-bat-ngo-tang-tran-4-phien-lien-tiep-188261222112358428.chn",
   "https://cafef.vn/ipa-dem-60-trieu-co-phieu-vnd-gop-von-vao-mot-cong-ty-con-188261222112313853.chn",
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2212-co-phieu-tru-gia-tang-ap-luc-vn-index-lui-ve-nguong-ho-tro-tam-ly-1636-1526169.htm"
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2212-co-phieu-tru-gia-tang-ap-luc-vn-index-lui-ve-nguong-ho-tro-tam-ly-1636-1526169.htm",
+  "https://cafef.vn/muon-giam-tai-cho-ngan-hang-phai-nang-chuan-thi-truong-von-188261222133923628.chn",
+  "https://cafef.vn/vi-sao-trai-phieu-doanh-nghiep-niem-yet-can-chuyen-sang-thanh-toan-t0-188261222133747855.chn"
  ]
 }
