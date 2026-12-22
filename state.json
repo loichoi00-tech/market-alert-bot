@@ -4,7 +4,7 @@
   "c:BTW-USDT-SWAP:down": 1797944387,
   "c:BTW-USDT-SWAP:up": 1797925214,
   "c:HOME-USDT-SWAP:down": 1797944385,
-  "c:HOME-USDT-SWAP:up": 1797925213,
+  "c:HOME-USDT-SWAP:up": 1797947651,
   "c:INIT-USDT-SWAP:down": 1797934473,
   "c:INIT-USDT-SWAP:up": 1797941376,
   "c:JELLYJELLY-USDT-SWAP:down": 1797779127,
@@ -15,7 +15,6 @@
   "c:O-USDT-SWAP:up": 1797793852,
   "c:ONDO-USDT-SWAP:down": 1797896782,
   "c:ONDO-USDT-SWAP:up": 1797912867,
-  "c:PIEVERSE-USDT-SWAP:up": 1797772743,
   "c:RESOLV-USDT-SWAP:down": 1797862096,
   "c:RESOLV-USDT-SWAP:up": 1797820774,
   "c:RIVER-USDT-SWAP:down": 1797849199,
@@ -28,12 +27,6 @@
   "c:WLD-USDT-SWAP:up": 1797931621
  },
  "seen_news": [
-  "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug",
-  "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
-  "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
-  "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
-  "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
-  "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
   "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security",
   "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
   "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
@@ -627,6 +620,12 @@
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2212-tu-doanh-manh-tay-mua-rong-hcm-frt-mwg-tcb-830-1526467.htm",
   "https://vnexpress.net/mua-sam-duoc-tang-ve-concert-o-tp-hcm-5158927.html",
   "https://vnexpress.net/du-thuyen-cua-ba-truong-my-lan-sap-dau-gia-lan-thu-8-5158992.html",
-  "https://vnexpress.net/ba-chu-th-true-milk-va-nguoi-nha-nam-gan-19-von-ngan-hang-bac-a-5158954.html"
+  "https://vnexpress.net/ba-chu-th-true-milk-va-nguoi-nha-nam-gan-19-von-ngan-hang-bac-a-5158954.html",
+  "https://cointelegraph.com/news/what-happened-in-crypto-today",
+  "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
+  "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
+  "http://vietstock.vn/2026/12/goc-nhin-2312-thi-truong-da-tao-day-830-1526485.htm",
+  "https://decrypt.co/?p=385603",
+  "https://decrypt.co/?p=385602"
  ]
 }
