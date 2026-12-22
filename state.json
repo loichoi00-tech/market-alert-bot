@@ -10,7 +10,6 @@
   "c:JELLYJELLY-USDT-SWAP:up": 1797809211,
   "c:MMT-USDT-SWAP:down": 1797870374,
   "c:MMT-USDT-SWAP:up": 1797909439,
-  "c:O-USDT-SWAP:up": 1797793852,
   "c:ONDO-USDT-SWAP:down": 1797896782,
   "c:ONDO-USDT-SWAP:up": 1797912867,
   "c:RESOLV-USDT-SWAP:down": 1797862096,
@@ -25,9 +24,6 @@
   "c:WLD-USDT-SWAP:up": 1797931621
  },
  "seen_news": [
-  "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
-  "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide",
-  "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
   "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
   "https://cafef.vn/13-co-dong-nam-gan-265-trieu-co-phieu-khong-tan-thanh-ke-hoach-sua-phuong-an-trai-phieu-cua-dien-may-xanh-dmx-co-gi-dac-biet-188261215203655932.chn",
   "https://cafef.vn/dohaco-dhc-chuan-bi-phat-hanh-co-phieu-thuong-nang-von-dieu-le-len-1169-ty-dong-188261215203508071.chn",
@@ -624,6 +620,9 @@
   "https://cafef.vn/bat-ngo-bo-doi-co-phieu-tang-tran-dat-nhau-len-dinh-lich-su-giua-luc-vn-index-rung-lac-du-doi-1882612222203129.chn",
   "https://decrypt.co/?p=385281",
   "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
-  "https://cafef.vn/ong-to-hai-tam-lo-hon-160-ty-dong-sau-4-thang-bat-day-31-trieu-co-phieu-vietcap-188261223001545584.chn"
+  "https://cafef.vn/ong-to-hai-tam-lo-hon-160-ty-dong-sau-4-thang-bat-day-31-trieu-co-phieu-vietcap-188261223001545584.chn",
+  "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
+  "https://decrypt.co/?p=385506",
+  "https://vnexpress.net/nhung-buoc-ngoat-kho-luong-cua-kinh-te-toan-cau-nam-2026-5158424.html"
  ]
 }
