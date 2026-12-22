@@ -2,7 +2,8 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
   "c:BTW-USDT-SWAP:down": 1797959560,
-  "c:BTW-USDT-SWAP:up": 1797956222,
+  "c:BTW-USDT-SWAP:up": 1797972645,
+  "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:HOME-USDT-SWAP:down": 1797944385,
   "c:HOME-USDT-SWAP:up": 1797964108,
   "c:INIT-USDT-SWAP:down": 1797956219,
@@ -10,8 +11,11 @@
   "c:JELLYJELLY-USDT-SWAP:up": 1797809211,
   "c:MMT-USDT-SWAP:down": 1797870374,
   "c:MMT-USDT-SWAP:up": 1797909439,
+  "c:NEAR-USDT-SWAP:up": 1797972647,
   "c:ONDO-USDT-SWAP:down": 1797896782,
   "c:ONDO-USDT-SWAP:up": 1797912867,
+  "c:PEPE-USDT-SWAP:up": 1797972645,
+  "c:PIEVERSE-USDT-SWAP:up": 1797972648,
   "c:RESOLV-USDT-SWAP:down": 1797862096,
   "c:RESOLV-USDT-SWAP:up": 1797820774,
   "c:RIVER-USDT-SWAP:down": 1797849199,
@@ -19,13 +23,12 @@
   "c:SOXL-USDT-SWAP:down": 1797865037,
   "c:SOXS-USDT-SWAP:up": 1797865044,
   "c:STRK-USDT-SWAP:down": 1797830693,
-  "c:STRK-USDT-SWAP:up": 1797956221,
+  "c:STRK-USDT-SWAP:up": 1797972644,
   "c:WLD-USDT-SWAP:down": 1797941378,
   "c:WLD-USDT-SWAP:up": 1797931621,
   "c:ZEC-USDT-SWAP:up": 1797970166
  },
  "seen_news": [
-  "https://cafef.vn/antesco-ant-mien-nhiem-cung-luc-3-pho-tong-giam-doc-188261215203432795.chn",
   "https://cafef.vn/dic-group-dig-chua-giai-ngan-gan-939-ty-dong-tu-dot-phat-hanh-co-phieu-1800-ty-dong-188261215203239129.chn",
   "https://cafef.vn/nhieu-co-phieu-tang-tran-vn-index-van-mat-diem-188261215165132224.chn",
   "https://cafef.vn/mot-nguoi-co-quoc-tich-ha-lan-duoc-bo-nhiem-lam-sep-tai-pnj-188261215175105712.chn",
@@ -624,6 +627,7 @@
   "https://vnexpress.net/nhung-buoc-ngoat-kho-luong-cua-kinh-te-toan-cau-nam-2026-5158424.html",
   "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
   "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
-  "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
+  "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+  "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
  ]
 }
