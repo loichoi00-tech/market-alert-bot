@@ -1,9 +1,9 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
-  "c:BTW-USDT-SWAP:down": 1797906554,
+  "c:BTW-USDT-SWAP:down": 1797944387,
   "c:BTW-USDT-SWAP:up": 1797925214,
-  "c:HOME-USDT-SWAP:down": 1797928286,
+  "c:HOME-USDT-SWAP:down": 1797944385,
   "c:HOME-USDT-SWAP:up": 1797925213,
   "c:INIT-USDT-SWAP:down": 1797934473,
   "c:INIT-USDT-SWAP:up": 1797941376,
@@ -28,9 +28,6 @@
   "c:WLD-USDT-SWAP:up": 1797931621
  },
  "seen_news": [
-  "https://cointelegraph.com/news/what-happened-in-crypto-today",
-  "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo",
-  "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading",
   "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug",
   "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
   "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
@@ -624,6 +621,12 @@
   "https://cafef.vn/mot-doanh-nghiep-loc-dau-bat-ngo-tuyen-bo-san-xuat-nuoc-ngot-dong-chai-18826122214384393.chn",
   "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
   "https://cafef.vn/chan-dong-thai-lan-tung-cung-ung-linh-kien-cho-sony-panasonic-toyota-mot-doanh-nghiep-tuyen-bo-dong-cua-sau-39-nam-du-van-co-lai-188261222183720661.chn",
-  "http://vietstock.vn/2026/12/vietstock-daily-23122026-no-luc-giu-moc-1600-diem-1636-1526354.htm"
+  "http://vietstock.vn/2026/12/vietstock-daily-23122026-no-luc-giu-moc-1600-diem-1636-1526354.htm",
+  "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
+  "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats",
+  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2212-tu-doanh-manh-tay-mua-rong-hcm-frt-mwg-tcb-830-1526467.htm",
+  "https://vnexpress.net/mua-sam-duoc-tang-ve-concert-o-tp-hcm-5158927.html",
+  "https://vnexpress.net/du-thuyen-cua-ba-truong-my-lan-sap-dau-gia-lan-thu-8-5158992.html",
+  "https://vnexpress.net/ba-chu-th-true-milk-va-nguoi-nha-nam-gan-19-von-ngan-hang-bac-a-5158954.html"
  ]
 }
