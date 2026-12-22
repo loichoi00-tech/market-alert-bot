@@ -7,11 +7,9 @@
   "c:HOME-USDT-SWAP:up": 1797947651,
   "c:INIT-USDT-SWAP:down": 1797934473,
   "c:INIT-USDT-SWAP:up": 1797941376,
-  "c:JELLYJELLY-USDT-SWAP:down": 1797779127,
   "c:JELLYJELLY-USDT-SWAP:up": 1797809211,
   "c:MMT-USDT-SWAP:down": 1797870374,
   "c:MMT-USDT-SWAP:up": 1797909439,
-  "c:O-USDT-SWAP:down": 1797779128,
   "c:O-USDT-SWAP:up": 1797793852,
   "c:ONDO-USDT-SWAP:down": 1797896782,
   "c:ONDO-USDT-SWAP:up": 1797912867,
@@ -27,9 +25,6 @@
   "c:WLD-USDT-SWAP:up": 1797931621
  },
  "seen_news": [
-  "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
-  "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
-  "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down",
   "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains",
   "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
   "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
@@ -626,6 +621,9 @@
   "https://vnexpress.net/san-xuat-buon-ban-hang-gia-bi-phat-gap-doi-toi-400-trieu-dong-5159055.html",
   "https://vnexpress.net/flc-dung-dau-no-thue-tai-quang-tri-5159041.html",
   "https://vnexpress.net/viet-nam-muon-khoi-thong-nguon-von-quoc-te-qua-apec-2027-5159049.html",
-  "https://vnexpress.net/tan-hiep-phat-dau-tu-cong-nghe-nang-chuan-chat-luong-do-uong-5159032.html"
+  "https://vnexpress.net/tan-hiep-phat-dau-tu-cong-nghe-nang-chuan-chat-luong-do-uong-5159032.html",
+  "https://cafef.vn/co-mot-nghe-tai-san-bay-ten-goi-cuc-la-vietjet-dang-tuyen-dung-1-nguoi-tai-tan-son-nhat-yeu-cau-phai-biet-ve-ai-1882612222137362.chn",
+  "https://cafef.vn/co-phieu-thaiholdings-thd-tang-dung-dung-gan-81-chi-sau-hon-mot-tuan-188261222213530508.chn",
+  "https://decrypt.co/?p=385608"
  ]
 }
