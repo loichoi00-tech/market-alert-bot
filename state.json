@@ -2,10 +2,10 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
   "c:BTW-USDT-SWAP:down": 1797944387,
-  "c:BTW-USDT-SWAP:up": 1797925214,
+  "c:BTW-USDT-SWAP:up": 1797956222,
   "c:HOME-USDT-SWAP:down": 1797944385,
   "c:HOME-USDT-SWAP:up": 1797947651,
-  "c:INIT-USDT-SWAP:down": 1797934473,
+  "c:INIT-USDT-SWAP:down": 1797956219,
   "c:INIT-USDT-SWAP:up": 1797941376,
   "c:JELLYJELLY-USDT-SWAP:up": 1797809211,
   "c:MMT-USDT-SWAP:down": 1797870374,
@@ -20,12 +20,11 @@
   "c:SOXL-USDT-SWAP:down": 1797865037,
   "c:SOXS-USDT-SWAP:up": 1797865044,
   "c:STRK-USDT-SWAP:down": 1797830693,
-  "c:STRK-USDT-SWAP:up": 1797787924,
+  "c:STRK-USDT-SWAP:up": 1797956221,
   "c:WLD-USDT-SWAP:down": 1797941378,
   "c:WLD-USDT-SWAP:up": 1797931621
  },
  "seen_news": [
-  "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains",
   "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
   "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
   "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
@@ -624,6 +623,7 @@
   "https://vnexpress.net/tan-hiep-phat-dau-tu-cong-nghe-nang-chuan-chat-luong-do-uong-5159032.html",
   "https://cafef.vn/co-mot-nghe-tai-san-bay-ten-goi-cuc-la-vietjet-dang-tuyen-dung-1-nguoi-tai-tan-son-nhat-yeu-cau-phai-biet-ve-ai-1882612222137362.chn",
   "https://cafef.vn/co-phieu-thaiholdings-thd-tang-dung-dung-gan-81-chi-sau-hon-mot-tuan-188261222213530508.chn",
-  "https://decrypt.co/?p=385608"
+  "https://decrypt.co/?p=385608",
+  "https://decrypt.co/?p=385607"
  ]
 }
