@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
-  "c:BTW-USDT-SWAP:down": 1797944387,
+  "c:BTW-USDT-SWAP:down": 1797959560,
   "c:BTW-USDT-SWAP:up": 1797956222,
   "c:HOME-USDT-SWAP:down": 1797944385,
   "c:HOME-USDT-SWAP:up": 1797947651,
@@ -25,13 +25,6 @@
   "c:WLD-USDT-SWAP:up": 1797931621
  },
  "seen_news": [
-  "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
-  "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
-  "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
-  "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market",
-  "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
-  "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week",
-  "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks",
   "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
   "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
   "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
@@ -624,6 +617,13 @@
   "https://cafef.vn/co-mot-nghe-tai-san-bay-ten-goi-cuc-la-vietjet-dang-tuyen-dung-1-nguoi-tai-tan-son-nhat-yeu-cau-phai-biet-ve-ai-1882612222137362.chn",
   "https://cafef.vn/co-phieu-thaiholdings-thd-tang-dung-dung-gan-81-chi-sau-hon-mot-tuan-188261222213530508.chn",
   "https://decrypt.co/?p=385608",
-  "https://decrypt.co/?p=385607"
+  "https://decrypt.co/?p=385607",
+  "https://cafef.vn/manchester-united-chim-xuong-day-bang-xep-hang-co-phieu-van-tang-40-tu-dau-nam-188261222230236928.chn",
+  "https://cafef.vn/duoc-hoi-lam-the-nao-de-thanh-cong-nhu-minh-ong-dang-le-nguyen-vu-dua-ra-mot-loi-khuyen-bat-ngo-18826122222181225.chn",
+  "https://cafef.vn/bau-duc-toi-khong-biet-dau-tu-chung-khoan-188261222221716362.chn",
+  "https://cafef.vn/co-phieu-vua-tang-hon-700-bat-ngo-roi-thang-dung-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261222220708367.chn",
+  "https://cafef.vn/phien-giao-dich-cuoi-cung-cua-gan-300-doanh-nghiep-niem-yet-truoc-gio-g-188261222220605046.chn",
+  "https://cafef.vn/bat-ngo-bo-doi-co-phieu-tang-tran-dat-nhau-len-dinh-lich-su-giua-luc-vn-index-rung-lac-du-doi-1882612222203129.chn",
+  "https://decrypt.co/?p=385281"
  ]
 }
