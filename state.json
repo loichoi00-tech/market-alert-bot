@@ -1,6 +1,7 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
+  "c:BTC-USDT-SWAP:up": 1797981232,
   "c:BTW-USDT-SWAP:down": 1797959560,
   "c:BTW-USDT-SWAP:up": 1797972645,
   "c:DOGE-USDT-SWAP:up": 1797972643,
@@ -26,11 +27,10 @@
   "c:STRK-USDT-SWAP:down": 1797830693,
   "c:STRK-USDT-SWAP:up": 1797972644,
   "c:WLD-USDT-SWAP:down": 1797941378,
-  "c:WLD-USDT-SWAP:up": 1797931621,
+  "c:WLD-USDT-SWAP:up": 1797981237,
   "c:ZEC-USDT-SWAP:up": 1797970166
  },
  "seen_news": [
-  "https://cafef.vn/dic-group-dig-chua-giai-ngan-gan-939-ty-dong-tu-dot-phat-hanh-co-phieu-1800-ty-dong-188261215203239129.chn",
   "https://cafef.vn/nhieu-co-phieu-tang-tran-vn-index-van-mat-diem-188261215165132224.chn",
   "https://cafef.vn/mot-nguoi-co-quoc-tich-ha-lan-duoc-bo-nhiem-lam-sep-tai-pnj-188261215175105712.chn",
   "https://cafef.vn/chung-khoan-ngay-15-12-vn-index-xuong-duoi-nguong-1660-diem-188261215164017775.chn",
@@ -629,6 +629,7 @@
   "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
   "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
   "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
-  "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
+  "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
+  "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
  ]
 }
