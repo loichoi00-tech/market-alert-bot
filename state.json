@@ -20,6 +20,7 @@
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
   "c:RESOLV-USDT-SWAP:down": 1797862096,
   "c:RIVER-USDT-SWAP:down": 1797849199,
+  "c:RIVER-USDT-SWAP:up": 1798021009,
   "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXL-USDT-SWAP:up": 1798011538,
@@ -31,8 +32,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/nhom-chung-khoan-co-tuan-hut-tien-ngan-hang-lai-bi-rut-tien-manh-830-1523643.htm",
-  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1512-830-1523727.htm",
   "http://vietstock.vn/2026/12/1512-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1523829.htm",
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1412-tu-doanh-gom-750-ty-dong-gee-khoi-ngoai-xa-manh-hdb-830-1523749.htm",
   "http://vietstock.vn/2026/12/vietstock-daily-15122026-can-them-luc-vuot-can-1636-1523715.htm",
@@ -630,6 +629,8 @@
   "https://cafef.vn/nvidia-bi-ha-muc-tin-nhiem-du-nam-trong-tay-gan-30-ty-usd-tien-mat-188261223153418244.chn",
   "https://cafef.vn/hom-nay-299-co-phieu-san-hnx-se-chuyen-sang-hose-18826122315333777.chn",
   "https://cafef.vn/ceo-son-kim-capital-nha-dau-tu-bat-dong-san-hien-muon-rut-ngan-thoi-gian-cap-von-tu-7-20-nam-xuong-con-3-5-nam-188261223153247416.chn",
-  "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html"
+  "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
+  "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-ve-sat-moc-1600-diem-1636-1526558.htm"
  ]
 }
