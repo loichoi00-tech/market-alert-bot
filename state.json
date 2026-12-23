@@ -2,7 +2,7 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
   "c:BTC-USDT-SWAP:up": 1797981232,
-  "c:BTW-USDT-SWAP:down": 1798011544,
+  "c:BTW-USDT-SWAP:down": 1798026469,
   "c:BTW-USDT-SWAP:up": 1798000937,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:HOME-USDT-SWAP:down": 1797992826,
@@ -31,8 +31,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/chot-tieu-chi-phan-loai-co-phieu-hose-vao-bang-prime-board-va-standard-board-143-1523496.htm",
-  "http://vietstock.vn/2026/12/tuan-14-18122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1523364.htm",
   "http://vietstock.vn/2026/12/go-nut-that-gia-dien-cho-data-center-nhom-co-phieu-cong-nghe-co-lay-lai-xu-huong-tang-830-1523439.htm",
   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1412-830-1523371.htm",
   "https://decrypt.co/?p=385155",
@@ -630,6 +628,8 @@
   "http://vietstock.vn/2026/12/mot-doanh-nghiep-phan-mem-sap-dua-gan-837-trieu-cp-len-upcom-830-1526735.htm",
   "https://decrypt.co/?p=385624",
   "https://vnexpress.net/de-nghi-dong-nhanh-ma-so-thue-cho-nguoi-khong-con-no-5159406.html",
-  "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html"
+  "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html",
+  "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
+  "https://decrypt.co/?p=385626"
  ]
 }
