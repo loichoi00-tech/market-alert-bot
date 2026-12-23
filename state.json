@@ -3,8 +3,9 @@
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
   "c:BTW-USDT-SWAP:down": 1798042351,
-  "c:BTW-USDT-SWAP:up": 1798000937,
+  "c:BTW-USDT-SWAP:up": 1798050116,
   "c:DOGE-USDT-SWAP:up": 1797972643,
+  "c:ENA-USDT-SWAP:up": 1798050119,
   "c:HOME-USDT-SWAP:down": 1797992826,
   "c:HOME-USDT-SWAP:up": 1798039079,
   "c:INIT-USDT-SWAP:down": 1798018067,
@@ -25,13 +26,11 @@
   "c:SOXS-USDT-SWAP:up": 1797989712,
   "c:STRK-USDT-SWAP:up": 1798042348,
   "c:WLD-USDT-SWAP:down": 1797941378,
-  "c:WLD-USDT-SWAP:up": 1797981237,
+  "c:WLD-USDT-SWAP:up": 1798050117,
   "c:ZEC-USDT-SWAP:down": 1797992823,
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://decrypt.co/?p=385044",
-  "https://decrypt.co/?p=385041",
   "https://decrypt.co/?p=385038",
   "https://decrypt.co/?p=385035",
   "https://decrypt.co/?p=385023",
@@ -629,6 +628,8 @@
   "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
   "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
   "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-  "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn"
+  "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
+  "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+  "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
  ]
 }
