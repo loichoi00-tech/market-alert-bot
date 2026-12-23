@@ -19,7 +19,6 @@
   "c:PEPE-USDT-SWAP:up": 1797972645,
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
   "c:RESOLV-USDT-SWAP:down": 1797862096,
-  "c:RIVER-USDT-SWAP:down": 1797849199,
   "c:RIVER-USDT-SWAP:up": 1798021009,
   "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
@@ -32,12 +31,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/1512-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1523829.htm",
-  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1412-tu-doanh-gom-750-ty-dong-gee-khoi-ngoai-xa-manh-hdb-830-1523749.htm",
-  "http://vietstock.vn/2026/12/vietstock-daily-15122026-can-them-luc-vuot-can-1636-1523715.htm",
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1412-ap-luc-ban-gia-tang-vn-index-lui-ve-gan-moc-1662-diem-1636-1523487.htm",
-  "http://vietstock.vn/2026/12/thi-truong-chung-khoan-co-the-tao-ra-bao-nhieu-von-830-1519942.htm",
-  "http://vietstock.vn/2026/12/duoc-cuu-long-giam-san-19-phien-lien-tiep-830-1523518.htm",
   "http://vietstock.vn/2026/12/chot-tieu-chi-phan-loai-co-phieu-hose-vao-bang-prime-board-va-standard-board-143-1523496.htm",
   "http://vietstock.vn/2026/12/tuan-14-18122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1523364.htm",
   "http://vietstock.vn/2026/12/go-nut-that-gia-dien-cho-data-center-nhom-co-phieu-cong-nghe-co-lay-lai-xu-huong-tang-830-1523439.htm",
@@ -631,6 +624,12 @@
   "https://cafef.vn/ceo-son-kim-capital-nha-dau-tu-bat-dong-san-hien-muon-rut-ngan-thoi-gian-cap-von-tu-7-20-nam-xuong-con-3-5-nam-188261223153247416.chn",
   "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
   "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-ve-sat-moc-1600-diem-1636-1526558.htm"
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-ve-sat-moc-1600-diem-1636-1526558.htm",
+  "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
+  "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+  "http://vietstock.vn/2026/12/mot-doanh-nghiep-phan-mem-sap-dua-gan-837-trieu-cp-len-upcom-830-1526735.htm",
+  "https://decrypt.co/?p=385624",
+  "https://vnexpress.net/de-nghi-dong-nhanh-ma-so-thue-cho-nguoi-khong-con-no-5159406.html",
+  "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html"
  ]
 }
