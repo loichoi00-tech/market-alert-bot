@@ -9,7 +9,7 @@
   "c:ENA-USDT-SWAP:up": 1798050119,
   "c:HOME-USDT-SWAP:down": 1797992826,
   "c:HOME-USDT-SWAP:up": 1798039079,
-  "c:INIT-USDT-SWAP:down": 1798018067,
+  "c:INIT-USDT-SWAP:down": 1798058827,
   "c:INIT-USDT-SWAP:up": 1798029216,
   "c:KORU-USDT-SWAP:down": 1797989714,
   "c:KORU-USDT-SWAP:up": 1797985507,
@@ -33,8 +33,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://decrypt.co/?p=385006",
-  "https://decrypt.co/?p=385003",
   "https://decrypt.co/?p=385001",
   "https://decrypt.co/?p=384997",
   "https://decrypt.co/?p=384994",
@@ -632,6 +630,8 @@
   "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
   "https://vnexpress.net/thue-nhap-khau-nhieu-linh-kien-xe-may-dien-ve-0-den-het-2029-5159495.html",
   "https://vnexpress.net/tham-vong-tai-su-dung-ten-lua-cua-elon-musk-5159309.html",
-  "https://vnexpress.net/ty-phu-tran-dinh-long-ong-tran-ba-duong-gop-von-lap-cong-ty-dien-5159363.html"
+  "https://vnexpress.net/ty-phu-tran-dinh-long-ong-tran-ba-duong-gop-von-lap-cong-ty-dien-5159363.html",
+  "https://decrypt.co/?p=385031",
+  "https://vnexpress.net/nguoi-my-bat-ngo-manh-tay-mua-sam-cuoi-nam-5159476.html"
  ]
 }
