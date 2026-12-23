@@ -3,7 +3,7 @@
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
   "c:BTW-USDT-SWAP:down": 1798065903,
-  "c:BTW-USDT-SWAP:up": 1798050116,
+  "c:BTW-USDT-SWAP:up": 1798070193,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:ENA-USDT-SWAP:down": 1798053732,
   "c:ENA-USDT-SWAP:up": 1798050119,
@@ -15,7 +15,6 @@
   "c:KORU-USDT-SWAP:up": 1797985507,
   "c:MMT-USDT-SWAP:up": 1797909439,
   "c:NEAR-USDT-SWAP:up": 1797972647,
-  "c:ONDO-USDT-SWAP:down": 1797896782,
   "c:ONDO-USDT-SWAP:up": 1797912867,
   "c:PEPE-USDT-SWAP:up": 1797972645,
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
@@ -33,8 +32,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://decrypt.co/?p=384994",
-  "https://decrypt.co/?p=384992",
   "https://decrypt.co/?p=384983",
   "https://vnexpress.net/nha-may-thuy-dien-giam-phat-de-danh-nuoc-cho-mua-kho-2027-5156546.html",
   "https://vnexpress.net/thu-nhap-lao-dong-nganh-do-uong-cao-gap-doi-binh-quan-ca-nuoc-5156481.html",
@@ -632,6 +629,8 @@
   "https://decrypt.co/?p=385031",
   "https://vnexpress.net/nguoi-my-bat-ngo-manh-tay-mua-sam-cuoi-nam-5159476.html",
   "https://decrypt.co/?p=385622",
-  "https://vnexpress.net/co-phieu-dat-nhat-san-cao-gap-hang-nghin-lan-ma-re-5159413.html"
+  "https://vnexpress.net/co-phieu-dat-nhat-san-cao-gap-hang-nghin-lan-ma-re-5159413.html",
+  "http://vietstock.vn/2026/12/2412-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526889.htm",
+  "https://vnexpress.net/vi-sao-nang-suat-tang-luong-khong-tang-tuong-xung-5158305.html"
  ]
 }
