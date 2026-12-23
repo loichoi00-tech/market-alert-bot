@@ -8,7 +8,7 @@
   "c:HOME-USDT-SWAP:down": 1797992826,
   "c:HOME-USDT-SWAP:up": 1797983136,
   "c:INIT-USDT-SWAP:down": 1798018067,
-  "c:INIT-USDT-SWAP:up": 1798011539,
+  "c:INIT-USDT-SWAP:up": 1798029216,
   "c:KORU-USDT-SWAP:down": 1797989714,
   "c:KORU-USDT-SWAP:up": 1797985507,
   "c:MMT-USDT-SWAP:down": 1797870374,
@@ -31,12 +31,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/go-nut-that-gia-dien-cho-data-center-nhom-co-phieu-cong-nghe-co-lay-lai-xu-huong-tang-830-1523439.htm",
-  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1412-830-1523371.htm",
-  "https://decrypt.co/?p=385155",
-  "https://decrypt.co/?p=385134",
-  "https://decrypt.co/?p=385147",
-  "https://decrypt.co/?p=385131",
   "https://decrypt.co/?p=385129",
   "https://decrypt.co/?p=385126",
   "https://decrypt.co/?p=385103",
@@ -630,6 +624,12 @@
   "https://vnexpress.net/de-nghi-dong-nhanh-ma-so-thue-cho-nguoi-khong-con-no-5159406.html",
   "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html",
   "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-  "https://decrypt.co/?p=385626"
+  "https://decrypt.co/?p=385626",
+  "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+  "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+  "http://vietstock.vn/2026/12/vietstock-daily-24122026-thi-truong-am-dam-1636-1526779.htm",
+  "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+  "https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html",
+  "https://vnexpress.net/vietravel-nhan-huan-chuong-lao-dong-hang-nhat-dip-ky-niem-31-nam-5158811.html"
  ]
 }
