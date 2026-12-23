@@ -23,7 +23,6 @@
   "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXS-USDT-SWAP:up": 1797989712,
-  "c:STRK-USDT-SWAP:down": 1797830693,
   "c:STRK-USDT-SWAP:up": 1797972644,
   "c:WLD-USDT-SWAP:down": 1797941378,
   "c:WLD-USDT-SWAP:up": 1797981237,
@@ -31,7 +30,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://cafef.vn/gia-vang-giam-sau-quy-vang-lon-nhat-the-gioi-ban-rong-hon-5-tan-trong-mot-phien-188261215135421182.chn",
   "https://cafef.vn/lan-dau-tien-di-chuc-cua-warren-buffett-duoc-he-lo-hang-trieu-usd-duoc-chia-cho-ca-mot-mc-truyen-hinh-188261215110121455.chn",
   "https://cafef.vn/pgbank-co-them-pho-tong-giam-doc-thu-hai-chi-sau-10-ngay-la-cuu-ceo-lpbank-188261215110048009.chn",
   "https://cafef.vn/gia-vang-bac-15-12-phu-quy-doji-btmc-sjc-mi-hong-giam-manh-nhan-tron-pnj-giam-2-trieu-dong-188261215094724982.chn",
@@ -630,6 +628,7 @@
   "https://cafef.vn/chu-tich-mot-ong-lon-bat-dong-san-vua-gom-lai-10-trieu-co-phieu-sau-quang-lien-tuc-bi-ban-giai-chap-188261223110844579.chn",
   "https://cafef.vn/con-9-ngay-nua-la-het-nam-mot-doanh-nghiep-bat-ngo-ha-55-muc-tieu-loi-nhuan-cat-hon-nua-ke-hoach-co-tuc-188261223110226562.chn",
   "https://cafef.vn/gia-vang-bac-23-12-sjc-phu-quy-mi-hong-btmc-ra-sao-sau-phien-roi-manh-cua-the-gioi-188261223101147736.chn",
-  "https://vnexpress.net/ceo-coinbase-thoi-ky-dau-co-token-tien-so-da-ket-thuc-5159179.html"
+  "https://vnexpress.net/ceo-coinbase-thoi-ky-dau-co-token-tien-so-da-ket-thuc-5159179.html",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-ap-luc-tu-nhom-vingroup-keo-vn-index-lui-gan-9-diem-thanh-khoan-phien-sang-de-dat-1636-1526558.htm"
  ]
 }
