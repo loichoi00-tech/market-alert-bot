@@ -1,12 +1,12 @@
 {
  "alerts": {
-  "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
+  "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
   "c:BTW-USDT-SWAP:down": 1798026469,
   "c:BTW-USDT-SWAP:up": 1798000937,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:HOME-USDT-SWAP:down": 1797992826,
-  "c:HOME-USDT-SWAP:up": 1797983136,
+  "c:HOME-USDT-SWAP:up": 1798039079,
   "c:INIT-USDT-SWAP:down": 1798018067,
   "c:INIT-USDT-SWAP:up": 1798029216,
   "c:KORU-USDT-SWAP:down": 1797989714,
@@ -31,7 +31,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://decrypt.co/?p=385093",
   "https://decrypt.co/?p=385085",
   "https://decrypt.co/?p=385076",
   "https://decrypt.co/?p=385064",
@@ -630,6 +629,7 @@
   "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2312-tu-doanh-mua-rong-phien-thu-tu-lien-tiep-don-luc-vao-gmd-830-1526868.htm",
   "https://decrypt.co/?p=385630",
-  "https://decrypt.co/?p=385612"
+  "https://decrypt.co/?p=385612",
+  "https://decrypt.co/?p=385634"
  ]
 }
