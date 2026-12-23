@@ -2,7 +2,7 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
-  "c:BTW-USDT-SWAP:down": 1798042351,
+  "c:BTW-USDT-SWAP:down": 1798065903,
   "c:BTW-USDT-SWAP:up": 1798050116,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:ENA-USDT-SWAP:down": 1798053732,
@@ -33,7 +33,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://decrypt.co/?p=384997",
   "https://decrypt.co/?p=384994",
   "https://decrypt.co/?p=384992",
   "https://decrypt.co/?p=384983",
@@ -632,6 +631,7 @@
   "https://vnexpress.net/ty-phu-tran-dinh-long-ong-tran-ba-duong-gop-von-lap-cong-ty-dien-5159363.html",
   "https://decrypt.co/?p=385031",
   "https://vnexpress.net/nguoi-my-bat-ngo-manh-tay-mua-sam-cuoi-nam-5159476.html",
-  "https://decrypt.co/?p=385622"
+  "https://decrypt.co/?p=385622",
+  "https://vnexpress.net/co-phieu-dat-nhat-san-cao-gap-hang-nghin-lan-ma-re-5159413.html"
  ]
 }
