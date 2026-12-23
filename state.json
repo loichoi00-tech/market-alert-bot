@@ -11,7 +11,6 @@
   "c:INIT-USDT-SWAP:up": 1798029216,
   "c:KORU-USDT-SWAP:down": 1797989714,
   "c:KORU-USDT-SWAP:up": 1797985507,
-  "c:MMT-USDT-SWAP:down": 1797870374,
   "c:MMT-USDT-SWAP:up": 1797909439,
   "c:NEAR-USDT-SWAP:up": 1797972647,
   "c:ONDO-USDT-SWAP:down": 1797896782,
@@ -31,7 +30,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://decrypt.co/?p=385076",
   "https://decrypt.co/?p=385064",
   "https://decrypt.co/?p=385072",
   "https://decrypt.co/?p=385053",
@@ -630,6 +628,7 @@
   "https://decrypt.co/?p=385630",
   "https://decrypt.co/?p=385612",
   "https://decrypt.co/?p=385634",
-  "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn"
+  "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
+  "https://vnexpress.net/viet-nam-huong-toi-kim-ngach-xuat-nhap-khau-1-450-ty-usd-nam-2027-5159485.html"
  ]
 }
