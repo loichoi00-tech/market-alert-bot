@@ -2,7 +2,7 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
-  "c:BTW-USDT-SWAP:down": 1798026469,
+  "c:BTW-USDT-SWAP:down": 1798042351,
   "c:BTW-USDT-SWAP:up": 1798000937,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:HOME-USDT-SWAP:down": 1797992826,
@@ -24,14 +24,13 @@
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXL-USDT-SWAP:up": 1798011538,
   "c:SOXS-USDT-SWAP:up": 1797989712,
-  "c:STRK-USDT-SWAP:up": 1798011541,
+  "c:STRK-USDT-SWAP:up": 1798042348,
   "c:WLD-USDT-SWAP:down": 1797941378,
   "c:WLD-USDT-SWAP:up": 1797981237,
   "c:ZEC-USDT-SWAP:down": 1797992823,
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://decrypt.co/?p=385085",
   "https://decrypt.co/?p=385076",
   "https://decrypt.co/?p=385064",
   "https://decrypt.co/?p=385072",
@@ -630,6 +629,7 @@
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2312-tu-doanh-mua-rong-phien-thu-tu-lien-tiep-don-luc-vao-gmd-830-1526868.htm",
   "https://decrypt.co/?p=385630",
   "https://decrypt.co/?p=385612",
-  "https://decrypt.co/?p=385634"
+  "https://decrypt.co/?p=385634",
+  "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn"
  ]
 }
