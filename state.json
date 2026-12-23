@@ -9,6 +9,7 @@
   "c:HOME-USDT-SWAP:up": 1797983136,
   "c:INIT-USDT-SWAP:down": 1797974649,
   "c:INIT-USDT-SWAP:up": 1797978855,
+  "c:KORU-USDT-SWAP:down": 1797989714,
   "c:KORU-USDT-SWAP:up": 1797985507,
   "c:MMT-USDT-SWAP:down": 1797870374,
   "c:MMT-USDT-SWAP:up": 1797909439,
@@ -22,8 +23,8 @@
   "c:RIVER-USDT-SWAP:down": 1797849199,
   "c:RIVER-USDT-SWAP:up": 1797827093,
   "c:SOL-USDT-SWAP:up": 1797976796,
-  "c:SOXL-USDT-SWAP:down": 1797865037,
-  "c:SOXS-USDT-SWAP:up": 1797865044,
+  "c:SOXL-USDT-SWAP:down": 1797989705,
+  "c:SOXS-USDT-SWAP:up": 1797989712,
   "c:STRK-USDT-SWAP:down": 1797830693,
   "c:STRK-USDT-SWAP:up": 1797972644,
   "c:WLD-USDT-SWAP:down": 1797941378,
@@ -31,9 +32,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://cafef.vn/chung-khoan-ngay-15-12-vn-index-xuong-duoi-nguong-1660-diem-188261215164017775.chn",
-  "https://cafef.vn/doanh-nghiep-nhat-gom-manh-co-phieu-tap-doan-thien-long-noi-gi-188261215165034097.chn",
-  "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-dn-ky-lan-dau-tien-cua-viet-nam-bat-tay-voi-nasdaq-188261215164417705.chn",
   "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn",
   "https://cafef.vn/saigontel-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215154614406.chn",
   "https://cafef.vn/chung-khoan-kafi-chuan-bi-phat-hanh-200-ty-dong-trai-phieu-188261215154654952.chn",
@@ -630,6 +628,9 @@
   "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
   "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
   "http://vietstock.vn/2026/12/2312-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526494.htm",
-  "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html"
+  "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
+  "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
+  "https://cafef.vn/chung-khoan-kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-cho-sinh-vien-188261222143949105.chn",
+  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2312-830-1526508.htm"
  ]
 }
