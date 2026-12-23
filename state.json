@@ -3,7 +3,7 @@
   "c:ANTHROPIC-USDT-SWAP:down": 1797865039,
   "c:BTC-USDT-SWAP:up": 1797981232,
   "c:BTW-USDT-SWAP:down": 1797992829,
-  "c:BTW-USDT-SWAP:up": 1797972645,
+  "c:BTW-USDT-SWAP:up": 1798000937,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:HOME-USDT-SWAP:down": 1797992826,
   "c:HOME-USDT-SWAP:up": 1797983136,
@@ -20,7 +20,6 @@
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
   "c:RESOLV-USDT-SWAP:down": 1797862096,
   "c:RIVER-USDT-SWAP:down": 1797849199,
-  "c:RIVER-USDT-SWAP:up": 1797827093,
   "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXS-USDT-SWAP:up": 1797989712,
@@ -32,11 +31,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://cafef.vn/chung-khoan-beta-keo-dai-thoi-gian-chao-ban-40-trieu-co-phieu-188261215143235062.chn",
-  "https://cafef.vn/von-hoa-datviet-vac-group-holdings-boc-hoi-hon-3000-ty-dong-sau-hon-1-thang-len-san-188261215143008799.chn",
-  "https://cafef.vn/dao-han-trai-phieu-2027-ap-luc-tap-trung-va-bai-toan-tu-can-doi-dong-tien-188261215142654684.chn",
-  "https://cafef.vn/vn-index-chi-giam-7-vi-sao-nhieu-nha-dau-tu-van-thua-lo-nang-188261215142609891.chn",
-  "https://cafef.vn/ong-le-cao-quyen-bi-bat-doanh-nghiep-ra-thong-bao-quan-trong-188261215140514245.chn",
   "https://cafef.vn/gia-vang-giam-sau-quy-vang-lon-nhat-the-gioi-ban-rong-hon-5-tan-trong-mot-phien-188261215135421182.chn",
   "https://cafef.vn/lan-dau-tien-di-chuc-cua-warren-buffett-duoc-he-lo-hang-trieu-usd-duoc-chia-cho-ca-mot-mc-truyen-hinh-188261215110121455.chn",
   "https://cafef.vn/pgbank-co-them-pho-tong-giam-doc-thu-hai-chi-sau-10-ngay-la-cuu-ceo-lpbank-188261215110048009.chn",
@@ -631,6 +625,11 @@
   "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
   "https://cafef.vn/hoa-phat-sap-khoi-cong-2-toa-thap-cao-28-tang-tai-ha-noi-tong-von-dau-tu-4000-ty-188261223102827503.chn",
   "https://cafef.vn/chu-tich-luong-tri-thin-muon-gom-them-20-trieu-co-phieu-dxg-khi-thi-gia-roi-ve-muc-9000-dong-188261223102744881.chn",
-  "https://cafef.vn/mot-co-dong-tam-lo-hon-160-ty-dong-sau-4-thang-bat-day-31-trieu-co-phieu-vietcap-188261223001545584.chn"
+  "https://cafef.vn/mot-co-dong-tam-lo-hon-160-ty-dong-sau-4-thang-bat-day-31-trieu-co-phieu-vietcap-188261223001545584.chn",
+  "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+  "https://cafef.vn/chu-tich-mot-ong-lon-bat-dong-san-vua-gom-lai-10-trieu-co-phieu-sau-quang-lien-tuc-bi-ban-giai-chap-188261223110844579.chn",
+  "https://cafef.vn/con-9-ngay-nua-la-het-nam-mot-doanh-nghiep-bat-ngo-ha-55-muc-tieu-loi-nhuan-cat-hon-nua-ke-hoach-co-tuc-188261223110226562.chn",
+  "https://cafef.vn/gia-vang-bac-23-12-sjc-phu-quy-mi-hong-btmc-ra-sao-sau-phien-roi-manh-cua-the-gioi-188261223101147736.chn",
+  "https://vnexpress.net/ceo-coinbase-thoi-ky-dau-co-token-tien-so-da-ket-thuc-5159179.html"
  ]
 }
