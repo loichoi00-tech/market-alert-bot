@@ -7,7 +7,7 @@
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:HOME-USDT-SWAP:down": 1797992826,
   "c:HOME-USDT-SWAP:up": 1797983136,
-  "c:INIT-USDT-SWAP:down": 1797974649,
+  "c:INIT-USDT-SWAP:down": 1797995563,
   "c:INIT-USDT-SWAP:up": 1797978855,
   "c:KORU-USDT-SWAP:down": 1797989714,
   "c:KORU-USDT-SWAP:up": 1797985507,
@@ -19,7 +19,6 @@
   "c:PEPE-USDT-SWAP:up": 1797972645,
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
   "c:RESOLV-USDT-SWAP:down": 1797862096,
-  "c:RESOLV-USDT-SWAP:up": 1797820774,
   "c:RIVER-USDT-SWAP:down": 1797849199,
   "c:RIVER-USDT-SWAP:up": 1797827093,
   "c:SOL-USDT-SWAP:up": 1797976796,
@@ -33,11 +32,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn",
-  "https://cafef.vn/saigontel-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215154614406.chn",
-  "https://cafef.vn/chung-khoan-kafi-chuan-bi-phat-hanh-200-ty-dong-trai-phieu-188261215154654952.chn",
-  "https://cafef.vn/phien-15-12-khoi-ngoai-bat-ngo-mua-rong-hon-tram-ty-dong-nguoc-chieu-xa-manh-mot-co-phieu-ngan-hang-188261215155417291.chn",
-  "https://cafef.vn/hang-nghin-ty-dong-co-phieu-ngan-hang-bat-ngo-duoc-sang-tay-giua-luc-chung-khoan-am-dam-188261215154513667.chn",
   "https://cafef.vn/dai-gia-viet-co-gan-8600-cua-hang-moi-ngay-thu-ve-gan-600-ty-dong-188261215152217127.chn",
   "https://cafef.vn/giam-doc-phan-tich-shs-goi-ten-6-nhom-nganh-tiem-nang-trong-nam-2027-he-lo-thoi-diem-giai-ngan-18826121514504121.chn",
   "https://cafef.vn/nu-giang-vien-fpt-vo-dich-the-gioi-o-tuoi-26-nhan-huan-chuong-lao-dong-hang-nhat-vua-duoc-ong-truong-gia-binh-trao-phan-thuong-dac-biet-188261215144730126.chn",
@@ -632,6 +626,11 @@
   "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
   "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
   "https://cafef.vn/chung-khoan-kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-cho-sinh-vien-188261222143949105.chn",
-  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2312-830-1526508.htm"
+  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2312-830-1526508.htm",
+  "https://cafef.vn/gia-vang-hom-nay-23-12-pnj-van-mua-vang-nhan-thap-nhat-thi-truong-188261223093745067.chn",
+  "https://vnexpress.net/nguoi-viet-dinh-tieu-tien-tet-the-nao-5158581.html",
+  "https://vnexpress.net/30-nam-tu-mo-rong-den-ho-tro-chuoi-cung-ung-cua-masan-5159129.html",
+  "https://vnexpress.net/h-fele-vao-top-10-bang-xep-hang-doanh-nghiep-tao-gia-tri-5159108.html",
+  "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html"
  ]
 }
