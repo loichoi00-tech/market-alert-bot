@@ -18,7 +18,6 @@
   "c:RIVER-USDT-SWAP:down": 1798117191,
   "c:RIVER-USDT-SWAP:up": 1798131450,
   "c:SNDK-USDT-SWAP:up": 1798126062,
-  "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXL-USDT-SWAP:up": 1798011538,
   "c:SOXS-USDT-SWAP:up": 1797989712,
@@ -27,11 +26,9 @@
   "c:WLD-USDT-SWAP:up": 1798050117,
   "c:XRP-USDT-SWAP:up": 1798126063,
   "c:ZEC-USDT-SWAP:down": 1797992823,
-  "c:ZEC-USDT-SWAP:up": 1798106292
+  "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-rung-lac-quanh-moc-tham-chieu-thi-truong-phan-hoa-ro-net-1636-1524270.htm",
-  "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
   "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
   "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
   "https://cafef.vn/vaneck-va-xtrackers-sap-co-cau-danh-muc-nvl-duoc-mua-manh-shb-va-vci-doi-mat-ap-luc-ban-trieu-co-phieu-188261216152809385.chn",
@@ -629,6 +626,8 @@
   "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
   "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
   "https://decrypt.co/?p=385403",
-  "https://vnexpress.net/pho-thu-tuong-yeu-cau-dau-tu-luoi-truyen-tai-de-tang-nhap-dien-cho-mien-bac-5159936.html"
+  "https://vnexpress.net/pho-thu-tuong-yeu-cau-dau-tu-luoi-truyen-tai-de-tang-nhap-dien-cho-mien-bac-5159936.html",
+  "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html",
+  "https://vnexpress.net/6-cau-hoi-giup-ban-danh-gia-dau-tu-ca-nam-5159615.html"
  ]
 }
