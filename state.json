@@ -23,14 +23,13 @@
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXL-USDT-SWAP:up": 1798011538,
   "c:SOXS-USDT-SWAP:up": 1797989712,
-  "c:STRK-USDT-SWAP:up": 1798042348,
+  "c:STRK-USDT-SWAP:up": 1798111711,
   "c:WLD-USDT-SWAP:down": 1798053729,
   "c:WLD-USDT-SWAP:up": 1798050117,
   "c:ZEC-USDT-SWAP:down": 1797992823,
   "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy",
   "https://decrypt.co/?p=385215",
   "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
   "http://vietstock.vn/2026/12/1612-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524204.htm",
@@ -629,6 +628,7 @@
   "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-hon-443-ma-giam-gia-vn-index-giam-gan-35-diem-1636-1527009.htm",
   "https://vnexpress.net/ong-trump-ky-luat-cho-ban-xang-sinh-hoc-e15-quanh-nam-5159830.html",
-  "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html"
+  "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html",
+  "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
  ]
 }
