@@ -2,7 +2,7 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
-  "c:BTW-USDT-SWAP:down": 1798117188,
+  "c:BTW-USDT-SWAP:down": 1798133424,
   "c:BTW-USDT-SWAP:up": 1798131446,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:ENA-USDT-SWAP:down": 1798053732,
@@ -34,10 +34,6 @@
   "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "https://cafef.vn/niem-vui-kep-cua-fpt-188261216125215116.chn",
-  "https://cafef.vn/ong-dang-le-nguyen-vu-tung-ra-3-goi-nhuong-quyen-trung-nguyen-e-coffee-von-dau-tu-tu-75-trieu-dong-cam-ket-khong-thu-phi-188261216103008495.chn",
-  "https://cafef.vn/nha-dau-tu-tranh-nhau-mua-co-phieu-ipo-cua-cong-ty-san-xuat-quat-luong-dang-ky-gap-133-lan-chao-ban-188261216133752535.chn",
-  "https://cafef.vn/nan-nhan-ke-chuyen-dau-tu-vao-cong-ty-cua-vo-cu-ca-si-khanh-phuong-va-bi-chiem-doat-tien-ty-188261216133044339.chn",
   "https://cafef.vn/gia-vang-hom-nay-16-12-dong-loat-tang-188261216132432102.chn",
   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1612-tiep-tuc-giang-co-tai-day-cu-585-1524308.htm",
   "https://vnexpress.net/hue-ho-tro-toi-da-30-ty-dong-xay-dung-ha-tang-cum-cong-nghiep-5156405.html",
@@ -633,6 +629,10 @@
   "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html",
   "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html",
   "https://decrypt.co/?p=385282",
-  "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+  "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+  "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
+  "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
+  "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
+  "https://vnexpress.net/thu-tuong-khong-gay-suc-ep-ha-lai-suat-day-manh-tin-dung-de-tang-truong-5159933.html"
  ]
 }
