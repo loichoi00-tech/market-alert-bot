@@ -18,9 +18,10 @@
   "c:NEAR-USDT-SWAP:up": 1797972647,
   "c:PEPE-USDT-SWAP:up": 1797972645,
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
-  "c:PUMP-USDT-SWAP:up": 1798109068,
+  "c:PUMP-USDT-SWAP:up": 1798126066,
   "c:RIVER-USDT-SWAP:down": 1798117191,
   "c:RIVER-USDT-SWAP:up": 1798106298,
+  "c:SNDK-USDT-SWAP:up": 1798126062,
   "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXL-USDT-SWAP:up": 1798011538,
@@ -28,12 +29,11 @@
   "c:STRK-USDT-SWAP:up": 1798111711,
   "c:WLD-USDT-SWAP:down": 1798053729,
   "c:WLD-USDT-SWAP:up": 1798050117,
+  "c:XRP-USDT-SWAP:up": 1798126063,
   "c:ZEC-USDT-SWAP:down": 1797992823,
   "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "https://vnexpress.net/cac-nuoc-lam-gi-de-go-kho-cho-bat-dong-san-5153936.html",
-  "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals",
   "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-vic-dao-chieu-keo-vn-index-vuot-1661-diem-thanh-khoan-tang-toc-1636-1524270.htm",
   "https://cafef.vn/niem-vui-kep-cua-fpt-188261216125215116.chn",
@@ -631,6 +631,8 @@
   "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
   "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
   "https://decrypt.co/?p=385516",
-  "https://vnexpress.net/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-tiep-nhan-them-tau-bay-5159820.html"
+  "https://vnexpress.net/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-tiep-nhan-them-tau-bay-5159820.html",
+  "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html",
+  "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html"
  ]
 }
