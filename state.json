@@ -3,14 +3,14 @@
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
   "c:BTW-USDT-SWAP:down": 1798117188,
-  "c:BTW-USDT-SWAP:up": 1798103644,
+  "c:BTW-USDT-SWAP:up": 1798131446,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:ENA-USDT-SWAP:down": 1798053732,
   "c:ENA-USDT-SWAP:up": 1798050119,
   "c:GPRO-USDT-SWAP:down": 1798120389,
   "c:GPRO-USDT-SWAP:up": 1798128856,
   "c:HOME-USDT-SWAP:down": 1798100124,
-  "c:HOME-USDT-SWAP:up": 1798103646,
+  "c:HOME-USDT-SWAP:up": 1798131448,
   "c:INIT-USDT-SWAP:down": 1798100124,
   "c:INIT-USDT-SWAP:up": 1798128854,
   "c:KORU-USDT-SWAP:down": 1797989714,
@@ -20,13 +20,13 @@
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
   "c:PUMP-USDT-SWAP:up": 1798126066,
   "c:RIVER-USDT-SWAP:down": 1798117191,
-  "c:RIVER-USDT-SWAP:up": 1798106298,
+  "c:RIVER-USDT-SWAP:up": 1798131450,
   "c:SNDK-USDT-SWAP:up": 1798126062,
   "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXL-USDT-SWAP:up": 1798011538,
   "c:SOXS-USDT-SWAP:up": 1797989712,
-  "c:STRK-USDT-SWAP:up": 1798111711,
+  "c:STRK-USDT-SWAP:up": 1798131445,
   "c:WLD-USDT-SWAP:down": 1798053729,
   "c:WLD-USDT-SWAP:up": 1798050117,
   "c:XRP-USDT-SWAP:up": 1798126063,
@@ -34,7 +34,6 @@
   "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-vic-dao-chieu-keo-vn-index-vuot-1661-diem-thanh-khoan-tang-toc-1636-1524270.htm",
   "https://cafef.vn/niem-vui-kep-cua-fpt-188261216125215116.chn",
   "https://cafef.vn/ong-dang-le-nguyen-vu-tung-ra-3-goi-nhuong-quyen-trung-nguyen-e-coffee-von-dau-tu-tu-75-trieu-dong-cam-ket-khong-thu-phi-188261216103008495.chn",
   "https://cafef.vn/nha-dau-tu-tranh-nhau-mua-co-phieu-ipo-cua-cong-ty-san-xuat-quat-luong-dang-ky-gap-133-lan-chao-ban-188261216133752535.chn",
@@ -633,6 +632,7 @@
   "https://vnexpress.net/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-tiep-nhan-them-tau-bay-5159820.html",
   "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html",
   "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html",
-  "https://decrypt.co/?p=385282"
+  "https://decrypt.co/?p=385282",
+  "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
  ]
 }
