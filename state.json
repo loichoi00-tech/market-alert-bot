@@ -1,7 +1,6 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
-  "c:BTC-USDT-SWAP:up": 1797981232,
   "c:BTW-USDT-SWAP:down": 1798148598,
   "c:BTW-USDT-SWAP:up": 1798131446,
   "c:ENA-USDT-SWAP:down": 1798053732,
@@ -29,7 +28,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
   "https://cafef.vn/vaneck-va-xtrackers-sap-co-cau-danh-muc-nvl-duoc-mua-manh-shb-va-vci-doi-mat-ap-luc-ban-trieu-co-phieu-188261216152809385.chn",
   "https://cafef.vn/gia-vang-pnj-tiep-tuc-gay-soc-188261216151948058.chn",
   "https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html",
@@ -628,6 +626,7 @@
   "https://vnexpress.net/pho-thu-tuong-yeu-cau-dau-tu-luoi-truyen-tai-de-tang-nhap-dien-cho-mien-bac-5159936.html",
   "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html",
   "https://vnexpress.net/6-cau-hoi-giup-ban-danh-gia-dau-tu-ca-nam-5159615.html",
-  "https://vnexpress.net/mot-nam-mon-moi-cho-san-crypto-trong-nuoc-5159731.html"
+  "https://vnexpress.net/mot-nam-mon-moi-cho-san-crypto-trong-nuoc-5159731.html",
+  "http://vietstock.vn/2026/12/2512-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1527326.htm"
  ]
 }
