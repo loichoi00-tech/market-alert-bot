@@ -2,14 +2,14 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
-  "c:BTW-USDT-SWAP:down": 1798082895,
+  "c:BTW-USDT-SWAP:down": 1798100121,
   "c:BTW-USDT-SWAP:up": 1798070193,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:ENA-USDT-SWAP:down": 1798053732,
   "c:ENA-USDT-SWAP:up": 1798050119,
-  "c:HOME-USDT-SWAP:down": 1797992826,
+  "c:HOME-USDT-SWAP:down": 1798100124,
   "c:HOME-USDT-SWAP:up": 1798039079,
-  "c:INIT-USDT-SWAP:down": 1798082896,
+  "c:INIT-USDT-SWAP:down": 1798100124,
   "c:INIT-USDT-SWAP:up": 1798063371,
   "c:KORU-USDT-SWAP:down": 1797989714,
   "c:KORU-USDT-SWAP:up": 1797985507,
@@ -30,9 +30,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-  "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-  "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
   "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
   "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
   "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin",
@@ -629,6 +626,9 @@
   "https://cafef.vn/dat-xanh-services-don-co-dong-lon-moi-188261224132012441.chn",
   "https://cafef.vn/ty-phu-tran-dinh-long-ban-hon-4000-chiec-hop-sat-chi-trong-3-thang-nhieu-ong-trum-tren-the-gioi-tim-den-viet-nam-dat-mua-188261224131936335.chn",
   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-2412-ap-luc-ban-tiep-tuc-chi-phoi-585-1527059.htm",
-  "https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html"
+  "https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html",
+  "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+  "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-thanh-khoan-cai-thien-dong-tien-bat-day-duoc-kich-hoat-1636-1527009.htm"
  ]
 }
