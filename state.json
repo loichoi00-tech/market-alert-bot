@@ -2,18 +2,17 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
-  "c:BTW-USDT-SWAP:down": 1798065903,
+  "c:BTW-USDT-SWAP:down": 1798082895,
   "c:BTW-USDT-SWAP:up": 1798070193,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:ENA-USDT-SWAP:down": 1798053732,
   "c:ENA-USDT-SWAP:up": 1798050119,
   "c:HOME-USDT-SWAP:down": 1797992826,
   "c:HOME-USDT-SWAP:up": 1798039079,
-  "c:INIT-USDT-SWAP:down": 1798058827,
+  "c:INIT-USDT-SWAP:down": 1798082896,
   "c:INIT-USDT-SWAP:up": 1798063371,
   "c:KORU-USDT-SWAP:down": 1797989714,
   "c:KORU-USDT-SWAP:up": 1797985507,
-  "c:MMT-USDT-SWAP:up": 1797909439,
   "c:NEAR-USDT-SWAP:up": 1797972647,
   "c:ONDO-USDT-SWAP:up": 1797912867,
   "c:PEPE-USDT-SWAP:up": 1797972645,
@@ -32,9 +31,6 @@
   "c:ZEC-USDT-SWAP:up": 1797985500
  },
  "seen_news": [
-  "https://vnexpress.net/co-phieu-pnj-don-dong-tien-bat-day-5156337.html",
-  "https://vnexpress.net/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-5156353.html",
-  "https://vnexpress.net/techcombank-chi-300-ty-cho-cong-ty-ai-do-pham-hy-hieu-lam-ceo-5156334.html",
   "https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html",
   "https://vnexpress.net/thu-tuong-viet-my-se-ky-hiep-dinh-thuong-mai-doi-ung-trong-thoi-gian-som-nhat-5156318.html",
   "https://vnexpress.net/australia-ban-hon-36-tan-vang-du-tru-5156172.html",
@@ -631,6 +627,9 @@
   "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2412-830-1526792.htm",
   "https://cafef.vn/gia-vang-hom-nay-24-12-di-ngang-o-moc-day-3-tuan-188261224090807223.chn",
-  "http://vietstock.vn/2026/12/ap-luc-lai-suat-thanh-khoan-ngan-hang-va-su-dich-chuyen-dong-tien-tren-thi-truong-chung-khoan-145-1525315.htm"
+  "http://vietstock.vn/2026/12/ap-luc-lai-suat-thanh-khoan-ngan-hang-va-su-dich-chuyen-dong-tien-tren-thi-truong-chung-khoan-145-1525315.htm",
+  "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+  "https://cafef.vn/gia-dinh-ong-dao-huu-huyen-sap-bo-tui-gan-30-ty-dong-nho-mot-giao-dich-dac-biet-188261224102555614.chn",
+  "https://vnexpress.net/nhieu-nguoi-vuong-thu-tuc-thue-duoc-go-hoan-xuat-canh-5159514.html"
  ]
 }
