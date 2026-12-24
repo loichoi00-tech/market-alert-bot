@@ -18,7 +18,7 @@
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
   "c:PUMP-USDT-SWAP:up": 1798056202,
   "c:RIVER-USDT-SWAP:down": 1798036189,
-  "c:RIVER-USDT-SWAP:up": 1798047270,
+  "c:RIVER-USDT-SWAP:up": 1798106298,
   "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
   "c:SOXL-USDT-SWAP:up": 1798011538,
@@ -27,15 +27,9 @@
   "c:WLD-USDT-SWAP:down": 1798053729,
   "c:WLD-USDT-SWAP:up": 1798050117,
   "c:ZEC-USDT-SWAP:down": 1797992823,
-  "c:ZEC-USDT-SWAP:up": 1797985500
+  "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "https://decrypt.co/?p=385204",
-  "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
-  "https://vnexpress.net/rui-ro-kinh-te-tu-ai-lam-nong-g20-5156485.html",
-  "https://vnexpress.net/vong-lap-cang-dung-ai-cang-ban-ron-cua-dan-van-phong-5155014.html",
-  "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
-  "https://decrypt.co/?p=385211",
   "https://decrypt.co/?p=385210",
   "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
   "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue",
@@ -629,6 +623,12 @@
   "https://vnexpress.net/home-credit-xay-chien-dich-truyen-thong-tu-cau-chuyen-khach-hang-5159740.html",
   "https://vnexpress.net/35-nam-dau-tu-cua-heineken-tai-viet-nam-5159718.html",
   "https://vnexpress.net/bao-hiem-pvi-mo-rong-kenh-phan-phoi-tren-nen-tang-so-5159712.html",
-  "https://vnexpress.net/tap-doan-lego-viet-nam-la-mat-xich-san-xuat-cho-chau-a-5159662.html"
+  "https://vnexpress.net/tap-doan-lego-viet-nam-la-mat-xich-san-xuat-cho-chau-a-5159662.html",
+  "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+  "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+  "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+  "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+  "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+  "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn"
  ]
 }
