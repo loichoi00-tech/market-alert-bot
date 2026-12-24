@@ -8,11 +8,11 @@
   "c:ENA-USDT-SWAP:down": 1798053732,
   "c:ENA-USDT-SWAP:up": 1798050119,
   "c:GPRO-USDT-SWAP:down": 1798120389,
-  "c:GPRO-USDT-SWAP:up": 1798114038,
+  "c:GPRO-USDT-SWAP:up": 1798128856,
   "c:HOME-USDT-SWAP:down": 1798100124,
   "c:HOME-USDT-SWAP:up": 1798103646,
   "c:INIT-USDT-SWAP:down": 1798100124,
-  "c:INIT-USDT-SWAP:up": 1798103646,
+  "c:INIT-USDT-SWAP:up": 1798128854,
   "c:KORU-USDT-SWAP:down": 1797989714,
   "c:KORU-USDT-SWAP:up": 1797985507,
   "c:NEAR-USDT-SWAP:up": 1797972647,
@@ -34,7 +34,6 @@
   "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-vic-dao-chieu-keo-vn-index-vuot-1661-diem-thanh-khoan-tang-toc-1636-1524270.htm",
   "https://cafef.vn/niem-vui-kep-cua-fpt-188261216125215116.chn",
   "https://cafef.vn/ong-dang-le-nguyen-vu-tung-ra-3-goi-nhuong-quyen-trung-nguyen-e-coffee-von-dau-tu-tu-75-trieu-dong-cam-ket-khong-thu-phi-188261216103008495.chn",
@@ -633,6 +632,7 @@
   "https://decrypt.co/?p=385516",
   "https://vnexpress.net/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-tiep-nhan-them-tau-bay-5159820.html",
   "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html",
-  "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html"
+  "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html",
+  "https://decrypt.co/?p=385282"
  ]
 }
