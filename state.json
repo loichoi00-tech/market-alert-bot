@@ -16,7 +16,7 @@
   "c:NEAR-USDT-SWAP:up": 1797972647,
   "c:PEPE-USDT-SWAP:up": 1797972645,
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
-  "c:PUMP-USDT-SWAP:up": 1798056202,
+  "c:PUMP-USDT-SWAP:up": 1798109068,
   "c:RIVER-USDT-SWAP:down": 1798036189,
   "c:RIVER-USDT-SWAP:up": 1798106298,
   "c:SOL-USDT-SWAP:up": 1797976796,
@@ -30,9 +30,6 @@
   "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "https://decrypt.co/?p=385210",
-  "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
-  "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue",
   "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy",
   "https://decrypt.co/?p=385215",
   "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
@@ -629,6 +626,9 @@
   "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
   "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
   "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
-  "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn"
+  "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-hon-443-ma-giam-gia-vn-index-giam-gan-35-diem-1636-1527009.htm",
+  "https://vnexpress.net/ong-trump-ky-luat-cho-ban-xang-sinh-hoc-e15-quanh-nam-5159830.html",
+  "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html"
  ]
 }
