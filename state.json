@@ -7,6 +7,7 @@
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:ENA-USDT-SWAP:down": 1798053732,
   "c:ENA-USDT-SWAP:up": 1798050119,
+  "c:GPRO-USDT-SWAP:up": 1798114038,
   "c:HOME-USDT-SWAP:down": 1798100124,
   "c:HOME-USDT-SWAP:up": 1798103646,
   "c:INIT-USDT-SWAP:down": 1798100124,
@@ -30,8 +31,6 @@
   "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "https://decrypt.co/?p=385215",
-  "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
   "http://vietstock.vn/2026/12/1612-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524204.htm",
   "https://cafef.vn/vietcap-cung-cap-giai-phap-vietcap-mcp-twap-vwap-cho-nha-dau-tu-188261215210338416.chn",
   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1612-830-1524094.htm",
@@ -629,6 +628,8 @@
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-hon-443-ma-giam-gia-vn-index-giam-gan-35-diem-1636-1527009.htm",
   "https://vnexpress.net/ong-trump-ky-luat-cho-ban-xang-sinh-hoc-e15-quanh-nam-5159830.html",
   "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html",
-  "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+  "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+  "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-430-ty-dong-tai-mot-co-phieu-ngan-hang-trong-ngay-index-giam-sau-188261224183309783.chn",
+  "http://vietstock.vn/2026/12/vietstock-daily-25122026-may-den-phu-bong-1636-1527225.htm"
  ]
 }
