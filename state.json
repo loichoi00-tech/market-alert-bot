@@ -2,7 +2,7 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTC-USDT-SWAP:up": 1797981232,
-  "c:BTW-USDT-SWAP:down": 1798100121,
+  "c:BTW-USDT-SWAP:down": 1798117188,
   "c:BTW-USDT-SWAP:up": 1798103644,
   "c:DOGE-USDT-SWAP:up": 1797972643,
   "c:ENA-USDT-SWAP:down": 1798053732,
@@ -18,7 +18,7 @@
   "c:PEPE-USDT-SWAP:up": 1797972645,
   "c:PIEVERSE-USDT-SWAP:up": 1797972648,
   "c:PUMP-USDT-SWAP:up": 1798109068,
-  "c:RIVER-USDT-SWAP:down": 1798036189,
+  "c:RIVER-USDT-SWAP:down": 1798117191,
   "c:RIVER-USDT-SWAP:up": 1798106298,
   "c:SOL-USDT-SWAP:up": 1797976796,
   "c:SOXL-USDT-SWAP:down": 1797989705,
@@ -31,9 +31,6 @@
   "c:ZEC-USDT-SWAP:up": 1798106292
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/1612-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524204.htm",
-  "https://cafef.vn/vietcap-cung-cap-giai-phap-vietcap-mcp-twap-vwap-cho-nha-dau-tu-188261215210338416.chn",
-  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1612-830-1524094.htm",
   "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html",
   "https://vnexpress.net/nhieu-chang-bay-tet-hai-chieu-het-ve-som-5156250.html",
   "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
@@ -630,6 +627,9 @@
   "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html",
   "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
   "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-430-ty-dong-tai-mot-co-phieu-ngan-hang-trong-ngay-index-giam-sau-188261224183309783.chn",
-  "http://vietstock.vn/2026/12/vietstock-daily-25122026-may-den-phu-bong-1636-1527225.htm"
+  "http://vietstock.vn/2026/12/vietstock-daily-25122026-may-den-phu-bong-1636-1527225.htm",
+  "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2412-tu-doanh-gom-manh-stb-khoi-ngoai-tro-lai-mua-rong-830-1527248.htm",
+  "http://vietstock.vn/2026/12/chung-khoan-capital-bi-phat-200-trieu-dong-vi-cho-khach-hang-vay-qua-hop-dong-mua-ban-tai-san-830-1527223.htm"
  ]
 }
