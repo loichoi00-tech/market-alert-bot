@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
-  "c:BTW-USDT-SWAP:down": 1798148598,
+  "c:BTW-USDT-SWAP:down": 1798165641,
   "c:BTW-USDT-SWAP:up": 1798162345,
   "c:ENA-USDT-SWAP:down": 1798053732,
   "c:ENA-USDT-SWAP:up": 1798050119,
@@ -20,12 +20,9 @@
   "c:WLD-USDT-SWAP:down": 1798053729,
   "c:WLD-USDT-SWAP:up": 1798050117,
   "c:XRP-USDT-SWAP:up": 1798126063,
-  "c:ZEC-USDT-SWAP:down": 1797992823,
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://cafef.vn/vaneck-va-xtrackers-sap-co-cau-danh-muc-nvl-duoc-mua-manh-shb-va-vci-doi-mat-ap-luc-ban-trieu-co-phieu-188261216152809385.chn",
-  "https://cafef.vn/gia-vang-pnj-tiep-tuc-gay-soc-188261216151948058.chn",
   "https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html",
   "https://vnexpress.net/agribank-ho-tro-30-ty-dong-xay-nha-van-hoa-cho-dong-bao-co-tu-5156825.html",
   "https://vnexpress.net/techcombank-duoc-tabinsights-xep-hang-ngan-hang-manh-nhat-viet-nam-5156796.html",
@@ -623,6 +620,8 @@
   "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html",
   "https://vnexpress.net/6-cau-hoi-giup-ban-danh-gia-dau-tu-ca-nam-5159615.html",
   "https://vnexpress.net/mot-nam-mon-moi-cho-san-crypto-trong-nuoc-5159731.html",
-  "http://vietstock.vn/2026/12/2512-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1527326.htm"
+  "http://vietstock.vn/2026/12/2512-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1527326.htm",
+  "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2512-830-1527124.htm"
  ]
 }
