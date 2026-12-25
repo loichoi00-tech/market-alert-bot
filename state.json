@@ -1,6 +1,6 @@
 {
  "alerts": {
-  "c:BTW-USDT-SWAP:down": 1798220601,
+  "c:BTW-USDT-SWAP:down": 1798236112,
   "c:BTW-USDT-SWAP:up": 1798183204,
   "c:GPRO-USDT-SWAP:down": 1798139739,
   "c:GPRO-USDT-SWAP:up": 1798128856,
@@ -20,7 +20,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground",
   "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist",
   "https://decrypt.co/?p=385260",
   "https://cafef.vn/ceo-quy-ngoai-quy-mo-21000-ty-vi-chung-khoan-viet-nam-nhu-chai-tuong-ca-cho-bat-nap-188261216230431685.chn",
@@ -619,6 +618,7 @@
   "https://vnexpress.net/tam-dung-hoan-xuat-canh-voi-mot-so-truong-hop-no-thue-den-giua-nam-2028-5160360.html",
   "https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html",
   "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
-  "https://decrypt.co/?p=385405"
+  "https://decrypt.co/?p=385405",
+  "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
  ]
 }
