@@ -8,7 +8,7 @@
   "c:GPRO-USDT-SWAP:down": 1798139739,
   "c:GPRO-USDT-SWAP:up": 1798128856,
   "c:HOME-USDT-SWAP:down": 1798202346,
-  "c:HOME-USDT-SWAP:up": 1798189812,
+  "c:HOME-USDT-SWAP:up": 1798205663,
   "c:INIT-USDT-SWAP:down": 1798148599,
   "c:INIT-USDT-SWAP:up": 1798192282,
   "c:PIEVERSE-USDT-SWAP:up": 1798183209,
@@ -24,7 +24,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://cafef.vn/tiec-cho-dai-gia-han-quoc-188261216230301504.chn",
   "https://cafef.vn/duoc-pham-trung-uong-3-dp3-bi-phat-85-trieu-dong-do-cham-cong-bo-thong-tin-188261216214434844.chn",
   "https://cafef.vn/cuoc-dua-mo-rong-chuoi-ban-le-nam-2027-mwg-frt-co-gi-dang-chu-y-188261216213622438.chn",
   "https://decrypt.co/?p=385247",
@@ -623,6 +622,7 @@
   "https://vnexpress.net/bo-tai-chinh-chua-nang-nguong-doanh-thu-mien-thue-ho-kinh-doanh-len-3-ty-dong-5160263.html",
   "https://vnexpress.net/hanh-khach-di-tau-dien-ha-noi-co-them-tien-ich-goi-xe-green-sm-5160244.html",
   "http://vietstock.vn/2026/12/chung-khoan-tuan-21-25122026-giam-sau-hoi-yeu-1636-1527762.htm",
-  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2512-khoi-ngoai-ban-rong-tu-doanh-xa-manh-hcm-830-1527790.htm"
+  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2512-khoi-ngoai-ban-rong-tu-doanh-xa-manh-hcm-830-1527790.htm",
+  "https://vnexpress.net/petrovietnam-uoc-thu-hon-1-61-trieu-ty-dong-nam-2026-5159652.html"
  ]
 }
