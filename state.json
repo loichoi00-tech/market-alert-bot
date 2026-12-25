@@ -8,7 +8,7 @@
   "c:GPRO-USDT-SWAP:down": 1798139739,
   "c:GPRO-USDT-SWAP:up": 1798128856,
   "c:HOME-USDT-SWAP:down": 1798162347,
-  "c:HOME-USDT-SWAP:up": 1798146325,
+  "c:HOME-USDT-SWAP:up": 1798189812,
   "c:INIT-USDT-SWAP:down": 1798148599,
   "c:INIT-USDT-SWAP:up": 1798162345,
   "c:PIEVERSE-USDT-SWAP:up": 1798183209,
@@ -24,13 +24,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
-  "http://vietstock.vn/2026/12/duoc-trung-uong-3bi-xu-phat-cham-cong-bo-thong-tin-830-1524389.htm",
-  "https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html",
-  "http://vietstock.vn/2026/12/vietstock-daily-17122026-giang-co-keo-dai-1636-1524443.htm",
-  "https://vnexpress.net/nang-suat-lao-dong-nguoi-viet-tang-gap-doi-nhung-thu-nhap-khong-theo-kip-5156879.html",
-  "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
-  "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
   "https://cafef.vn/cdh-investments-se-mua-toi-da-10-co-phan-chuoi-dien-may-tai-indonesia-cua-mwg-188261216195529041.chn",
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
   "https://decrypt.co/?p=385223",
@@ -623,6 +616,13 @@
   "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
   "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
   "https://vnexpress.net/techcom-life-ra-mat-chuong-trinh-dac-quyen-song-tron-5160141.html",
-  "https://vnexpress.net/vietphoenixair-cong-bo-bo-nhan-dien-thuong-hieu-moi-5160042.html"
+  "https://vnexpress.net/vietphoenixair-cong-bo-bo-nhan-dien-thuong-hieu-moi-5160042.html",
+  "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+  "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+  "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+  "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+  "https://cafef.vn/kho-bau-544-trieu-tan-lon-nhat-dong-nam-a-tai-ha-tinh-co-dien-bien-moi-188261225111729917.chn",
+  "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
+  "https://vnexpress.net/inax-kien-tri-voi-tinh-than-tien-phong-suot-30-nam-tai-viet-nam-5159856.html"
  ]
 }
