@@ -1,6 +1,5 @@
 {
  "alerts": {
-  "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTW-USDT-SWAP:down": 1798202344,
   "c:BTW-USDT-SWAP:up": 1798183204,
   "c:ENA-USDT-SWAP:down": 1798053732,
@@ -24,8 +23,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://decrypt.co/?p=385247",
-  "https://vnexpress.net/thi-truong-carbon-dang-tap-duot-nhu-chung-khoan-giai-doan-dau-5156969.html",
   "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
   "https://cafef.vn/co-phieu-vingroup-ganh-cong-lung-vn-index-van-mat-127-diem-mot-chi-so-khien-co-the-khien-ndt-giat-minh-188261217004617255.chn",
   "https://cafef.vn/fpt-vua-don-tin-vui-tai-nen-kinh-te-lon-thu-tu-chau-a-188261217003157274.chn",
@@ -623,6 +620,8 @@
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2512-khoi-ngoai-ban-rong-tu-doanh-xa-manh-hcm-830-1527790.htm",
   "https://vnexpress.net/petrovietnam-uoc-thu-hon-1-61-trieu-ty-dong-nam-2026-5159652.html",
   "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-  "https://decrypt.co/?p=385522"
+  "https://decrypt.co/?p=385522",
+  "https://vnexpress.net/cong-ty-lien-quan-ong-bui-thanh-nhon-bi-ban-giai-chap-co-phieu-novaland-5160320.html",
+  "https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html"
  ]
 }
