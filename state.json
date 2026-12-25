@@ -2,7 +2,7 @@
  "alerts": {
   "c:ANTHROPIC-USDT-SWAP:up": 1798039076,
   "c:BTW-USDT-SWAP:down": 1798165641,
-  "c:BTW-USDT-SWAP:up": 1798162345,
+  "c:BTW-USDT-SWAP:up": 1798183204,
   "c:ENA-USDT-SWAP:down": 1798053732,
   "c:ENA-USDT-SWAP:up": 1798050119,
   "c:GPRO-USDT-SWAP:down": 1798139739,
@@ -11,6 +11,7 @@
   "c:HOME-USDT-SWAP:up": 1798146325,
   "c:INIT-USDT-SWAP:down": 1798148599,
   "c:INIT-USDT-SWAP:up": 1798162345,
+  "c:PIEVERSE-USDT-SWAP:up": 1798183209,
   "c:PUMP-USDT-SWAP:up": 1798126066,
   "c:RIVER-USDT-SWAP:down": 1798117191,
   "c:RIVER-USDT-SWAP:up": 1798131450,
@@ -24,10 +25,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
-  "https://cafef.vn/chung-khoan-hd-tiep-tuc-chao-ban-co-phieu-chua-duoc-phan-phoi-het-trong-dot-ipo-188261216133044339.chn",
-  "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
-  "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
   "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-thi-truong-tiep-tuc-phan-hoa-trong-boi-canh-thieu-hut-dong-tien-1636-1524270.htm",
   "https://vnexpress.net/nang-suat-lao-dong-nguoi-viet-cao-gap-doi-sau-15-nam-5156879.html",
@@ -623,6 +620,10 @@
   "https://vnexpress.net/gia-usd-ngan-hang-giam-5-phien-lien-tiep-5160065.html",
   "https://vnexpress.net/sacombank-sbj-dua-bac-ep-vi-phuc-vu-nhu-cau-qua-tet-5160053.html",
   "https://cafef.vn/ty-phu-nguyen-dang-quang-gui-thong-diep-dac-biet-188261225123934421.chn",
-  "https://cafef.vn/ong-dang-le-nguyen-vu-chao-ban-shophouse-tai-thanh-pho-ca-phe-lai-suat-0-trong-nam-dau-dong-tien-khai-thac-len-toi-500-trieu-dong-nam-188261225102629943.chn"
+  "https://cafef.vn/ong-dang-le-nguyen-vu-chao-ban-shophouse-tai-thanh-pho-ca-phe-lai-suat-0-trong-nam-dau-dong-tien-khai-thac-len-toi-500-trieu-dong-nam-188261225102629943.chn",
+  "https://cafef.vn/dung-9h-sang-mai-hang-loat-sieu-thi-khap-viet-nam-dong-loat-giam-gia-30-toan-bo-san-pham-chi-keo-dai-60-phut-188261225140525124.chn",
+  "https://cafef.vn/viet-nam-che-tao-thanh-cong-4-trai-tim-khong-lo-cho-chau-au-vuot-dai-duong-60-ngay-hoan-thanh-nhiem-vu-dac-biet-giua-bien-188261225134504827.chn",
+  "https://vnexpress.net/trung-quoc-doa-tra-dua-khi-ong-trump-noi-se-ky-du-luat-siet-ban-chip-5160012.html",
+  "https://vnexpress.net/fundiin-cung-ngan-hang-sinopac-phat-trien-giai-phap-tai-chinh-so-5160121.html"
  ]
 }
