@@ -13,7 +13,7 @@
   "c:INIT-USDT-SWAP:up": 1798192282,
   "c:PIEVERSE-USDT-SWAP:up": 1798183209,
   "c:PUMP-USDT-SWAP:up": 1798126066,
-  "c:RIVER-USDT-SWAP:down": 1798117191,
+  "c:RIVER-USDT-SWAP:down": 1798194691,
   "c:RIVER-USDT-SWAP:up": 1798131450,
   "c:SNDK-USDT-SWAP:up": 1798126062,
   "c:STRK-USDT-SWAP:down": 1798179279,
@@ -24,8 +24,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
-  "https://decrypt.co/?p=385223",
   "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
   "https://decrypt.co/?p=385229",
   "https://cafef.vn/gia-vang-con-du-dia-tang-vuot-ky-vong-hsbc-chi-ra-mot-chat-xuc-tac-quan-trong-188261216221354451.chn",
@@ -623,6 +621,8 @@
   "https://cafef.vn/kho-bau-544-trieu-tan-lon-nhat-dong-nam-a-tai-ha-tinh-co-dien-bien-moi-188261225111729917.chn",
   "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
   "https://vnexpress.net/inax-kien-tri-voi-tinh-than-tien-phong-suot-30-nam-tai-viet-nam-5159856.html",
-  "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+  "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+  "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn"
  ]
 }
