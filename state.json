@@ -2,7 +2,7 @@
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1798236112,
   "c:BTW-USDT-SWAP:up": 1798183204,
-  "c:CORE-USDT-SWAP:down": 1798240549,
+  "c:CORE-USDT-SWAP:down": 1798262440,
   "c:GPRO-USDT-SWAP:down": 1798139739,
   "c:GPRO-USDT-SWAP:up": 1798128856,
   "c:HOME-USDT-SWAP:down": 1798248649,
@@ -10,6 +10,7 @@
   "c:INIT-USDT-SWAP:down": 1798228002,
   "c:INIT-USDT-SWAP:up": 1798192282,
   "c:LIT-USDT-SWAP:up": 1798234179,
+  "c:MOVE-USDT-SWAP:up": 1798262441,
   "c:PIEVERSE-USDT-SWAP:up": 1798183209,
   "c:PUMP-USDT-SWAP:up": 1798126066,
   "c:RIVER-USDT-SWAP:down": 1798194691,
@@ -21,8 +22,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://cafef.vn/hd-securities-lap-ky-luc-ipo-5-nam-hut-hon-16000-ty-dong-dang-ky-mua-188261217074246081.chn",
-  "https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html",
   "https://vnexpress.net/quan-he-kinh-te-my-trung-se-ra-sao-nam-2027-5156797.html",
   "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
   "https://cafef.vn/cuoc-chuyen-dich-mo-hinh-kinh-doanh-cua-shs-tu-cong-ty-chung-khoan-truyen-thong-den-dinh-che-quan-ly-tai-san-toan-dien-188261217085309687.chn",
@@ -620,6 +619,8 @@
   "https://cafef.vn/tai-chinh-nhung-loi-giai-tang-truong-cho-cac-sme-trong-ky-nguyen-so-18826122608593645.chn",
   "https://cafef.vn/chien-luoc-dau-tu-2027-chon-mat-gui-vang-vao-nhom-co-phieu-nao-188261226085602253.chn",
   "http://vietstock.vn/2026/12/dnse-gop-mat-trong-nhom-hon-20-co-phieu-thuoc-bang-prime-cua-hose-830-1527930.htm",
-  "http://vietstock.vn/2026/12/hose-cong-bo-153-ma-chinh-thuc-vao-prime-board-830-1527927.htm"
+  "http://vietstock.vn/2026/12/hose-cong-bo-153-ma-chinh-thuc-vao-prime-board-830-1527927.htm",
+  "http://vietstock.vn/2026/12/ky-vong-gi-tu-cuoc-chuyen-san-gan-300-co-phieu-hnx-sang-hose-830-1527936.htm",
+  "https://vnexpress.net/gan-200-000-truong-hop-duoc-go-tam-hoan-xuat-canh-5160427.html"
  ]
 }
