@@ -5,7 +5,7 @@
   "c:CORE-USDT-SWAP:down": 1798240549,
   "c:GPRO-USDT-SWAP:down": 1798139739,
   "c:GPRO-USDT-SWAP:up": 1798128856,
-  "c:HOME-USDT-SWAP:down": 1798202346,
+  "c:HOME-USDT-SWAP:down": 1798248649,
   "c:HOME-USDT-SWAP:up": 1798228002,
   "c:INIT-USDT-SWAP:down": 1798228002,
   "c:INIT-USDT-SWAP:up": 1798192282,
@@ -21,8 +21,6 @@
   "c:ZEC-USDT-SWAP:up": 1798150772
  },
  "seen_news": [
-  "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist",
-  "https://decrypt.co/?p=385260",
   "https://cafef.vn/ceo-quy-ngoai-quy-mo-21000-ty-vi-chung-khoan-viet-nam-nhu-chai-tuong-ca-cho-bat-nap-188261216230431685.chn",
   "http://vietstock.vn/2026/12/1712-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524559.htm",
   "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
@@ -620,6 +618,8 @@
   "https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html",
   "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
   "https://decrypt.co/?p=385405",
-  "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+  "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+  "https://vnexpress.net/gia-ot-lao-doc-nong-dan-lo-thua-lo-nang-5160095.html",
+  "https://vnexpress.net/khach-gui-tiet-kiem-agribank-co-co-hoi-trung-thuong-mot-ty-dong-5160332.html"
  ]
 }
