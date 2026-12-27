@@ -15,6 +15,7 @@
   "c:MOVE-USDT-SWAP:down": 1798329914,
   "c:MOVE-USDT-SWAP:up": 1798262441,
   "c:PIEVERSE-USDT-SWAP:up": 1798299820,
+  "c:PIPPIN-USDT-SWAP:up": 1798384334,
   "c:RIVER-USDT-SWAP:up": 1798305549,
   "c:SAHARA-USDT-SWAP:up": 1798372598,
   "c:STRK-USDT-SWAP:down": 1798374486,
@@ -23,7 +24,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
   "https://decrypt.co/?p=385273",
   "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
   "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
@@ -622,6 +622,7 @@
   "https://cafef.vn/trung-tam-tai-chinh-quoc-te-viet-nam-tai-tphcm-bao-gio-giao-dich-188261227191320927.chn",
   "https://vnexpress.net/cong-ty-robot-2-nam-tuoi-cua-ong-pham-nhat-vuong-ban-2-trieu-usd-hang-cho-vinfast-5160759.html",
   "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
-  "https://cafef.vn/pnj-lai-co-bien-o-cong-ty-giam-dinh-kim-cuong-188261227213032588.chn"
+  "https://cafef.vn/pnj-lai-co-bien-o-cong-ty-giam-dinh-kim-cuong-188261227213032588.chn",
+  "https://decrypt.co/?p=385030"
  ]
 }
