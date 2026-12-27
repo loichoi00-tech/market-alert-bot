@@ -7,7 +7,7 @@
   "c:CORE-USDT-SWAP:down": 1798289630,
   "c:CORE-USDT-SWAP:up": 1798264914,
   "c:HOME-USDT-SWAP:down": 1798289625,
-  "c:HOME-USDT-SWAP:up": 1798228002,
+  "c:HOME-USDT-SWAP:up": 1798386040,
   "c:INIT-USDT-SWAP:down": 1798380126,
   "c:INIT-USDT-SWAP:up": 1798382454,
   "c:LIT-USDT-SWAP:up": 1798234179,
@@ -17,6 +17,7 @@
   "c:PIEVERSE-USDT-SWAP:up": 1798299820,
   "c:PIPPIN-USDT-SWAP:up": 1798384334,
   "c:RIVER-USDT-SWAP:up": 1798305549,
+  "c:SAHARA-USDT-SWAP:down": 1798386043,
   "c:SAHARA-USDT-SWAP:up": 1798372598,
   "c:STRK-USDT-SWAP:down": 1798374486,
   "c:STRK-USDT-SWAP:up": 1798350597,
@@ -24,8 +25,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://decrypt.co/?p=385273",
-  "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
   "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
   "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
   "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
@@ -623,6 +622,8 @@
   "https://vnexpress.net/cong-ty-robot-2-nam-tuoi-cua-ong-pham-nhat-vuong-ban-2-trieu-usd-hang-cho-vinfast-5160759.html",
   "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
   "https://cafef.vn/pnj-lai-co-bien-o-cong-ty-giam-dinh-kim-cuong-188261227213032588.chn",
-  "https://decrypt.co/?p=385030"
+  "https://decrypt.co/?p=385030",
+  "https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html",
+  "https://vnexpress.net/cong-ty-giam-dinh-kim-cuong-pnj-thay-lanh-dao-5160785.html"
  ]
 }
