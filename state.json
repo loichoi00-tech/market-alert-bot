@@ -1,6 +1,6 @@
 {
  "alerts": {
-  "c:BIGTIME-USDT-SWAP:down": 1798377699,
+  "c:BIGTIME-USDT-SWAP:down": 1798415695,
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
   "c:BTW-USDT-SWAP:down": 1798406650,
   "c:BTW-USDT-SWAP:up": 1798413791,
@@ -26,7 +26,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
   "https://decrypt.co/?p=385319",
   "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
   "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
@@ -625,6 +624,7 @@
   "https://vnexpress.net/nhip-dieu-chinh-bat-dong-san-lan-nay-khac-gi-truoc-5159691.html",
   "https://vnexpress.net/vang-bac-du-bao-tang-gia-nam-2027-5160734.html",
   "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html",
-  "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html"
+  "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html",
+  "http://vietstock.vn/2026/12/2812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1528152.htm"
  ]
 }
