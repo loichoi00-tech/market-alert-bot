@@ -1,5 +1,6 @@
 {
  "alerts": {
+  "c:BIGTIME-USDT-SWAP:down": 1798377699,
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
   "c:BTW-USDT-SWAP:down": 1798350599,
   "c:BTW-USDT-SWAP:up": 1798329916,
