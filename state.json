@@ -3,7 +3,7 @@
   "c:BIGTIME-USDT-SWAP:down": 1798377699,
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
   "c:BTW-USDT-SWAP:down": 1798406650,
-  "c:BTW-USDT-SWAP:up": 1798329916,
+  "c:BTW-USDT-SWAP:up": 1798413791,
   "c:CORE-USDT-SWAP:down": 1798289630,
   "c:CORE-USDT-SWAP:up": 1798264914,
   "c:HOME-USDT-SWAP:down": 1798289625,
@@ -26,10 +26,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
-  "https://decrypt.co/?p=385303",
-  "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
-  "https://decrypt.co/?p=385310",
   "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
   "https://decrypt.co/?p=385319",
   "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
@@ -625,6 +621,10 @@
   "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
   "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
   "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
-  "https://decrypt.co/?p=385032"
+  "https://decrypt.co/?p=385032",
+  "https://vnexpress.net/nhip-dieu-chinh-bat-dong-san-lan-nay-khac-gi-truoc-5159691.html",
+  "https://vnexpress.net/vang-bac-du-bao-tang-gia-nam-2027-5160734.html",
+  "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html",
+  "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html"
  ]
 }
