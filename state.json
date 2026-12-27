@@ -1,5 +1,6 @@
 {
  "alerts": {
+  "c:BIGTIME-USDT-SWAP:up": 1798345061,
   "c:BTW-USDT-SWAP:down": 1798326521,
   "c:BTW-USDT-SWAP:up": 1798329916,
   "c:CORE-USDT-SWAP:down": 1798289630,
@@ -20,8 +21,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
-  "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
   "http://vietstock.vn/2026/12/co-dong-dmx-don-tin-vui-tu-thuong-vu-erablue-thu-hut-nha-dau-tu-quoc-te-cdh-830-1524820.htm",
   "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1712-co-phieu-tru-keo-lui-diem-so-dong-tien-tim-den-small-cap-1636-1524660.htm",
@@ -619,6 +618,8 @@
   "https://vnexpress.net/nhung-ty-phu-ai-thang-lon-va-thua-dam-nam-2026-5160594.html",
   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-28-31122026-585-1527921.htm",
   "https://cafef.vn/cong-ty-van-tai-duong-sat-dat-muc-tieu-doanh-thu-hon-6300-ty-dong-ap-luc-tang-truong-trong-cuoc-dua-logistics-188261227093546932.chn",
-  "https://cafef.vn/luu-y-viec-co-phieu-chuyen-nha-188261227092925136.chn"
+  "https://cafef.vn/luu-y-viec-co-phieu-chuyen-nha-188261227092925136.chn",
+  "https://cafef.vn/vang-co-the-tro-lai-moc-5000-usd-ounce-nam-2027-vi-sao-cac-ngan-hang-lon-van-dat-cuoc-vao-kim-loai-quy-188261227093218503.chn",
+  "https://vnexpress.net/green-sm-tich-hop-dich-vu-goi-xe-tren-vneid-5160628.html"
  ]
 }
