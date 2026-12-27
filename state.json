@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
-  "c:BTW-USDT-SWAP:down": 1798326521,
+  "c:BTW-USDT-SWAP:down": 1798350599,
   "c:BTW-USDT-SWAP:up": 1798329916,
   "c:CORE-USDT-SWAP:down": 1798289630,
   "c:CORE-USDT-SWAP:up": 1798264914,
@@ -17,12 +17,11 @@
   "c:RIVER-USDT-SWAP:down": 1798194691,
   "c:RIVER-USDT-SWAP:up": 1798305549,
   "c:STRK-USDT-SWAP:down": 1798179279,
+  "c:STRK-USDT-SWAP:up": 1798350597,
   "c:STRN-USDT-SWAP:down": 1798336761,
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/co-dong-dmx-don-tin-vui-tu-thuong-vu-erablue-thu-hut-nha-dau-tu-quoc-te-cdh-830-1524820.htm",
-  "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1712-co-phieu-tru-keo-lui-diem-so-dong-tien-tim-den-small-cap-1636-1524660.htm",
   "https://vnexpress.net/hue-co-nha-may-pin-xe-dien-130-trieu-usd-5157282.html",
   "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
@@ -620,6 +619,8 @@
   "https://cafef.vn/cong-ty-van-tai-duong-sat-dat-muc-tieu-doanh-thu-hon-6300-ty-dong-ap-luc-tang-truong-trong-cuoc-dua-logistics-188261227093546932.chn",
   "https://cafef.vn/luu-y-viec-co-phieu-chuyen-nha-188261227092925136.chn",
   "https://cafef.vn/vang-co-the-tro-lai-moc-5000-usd-ounce-nam-2027-vi-sao-cac-ngan-hang-lon-van-dat-cuoc-vao-kim-loai-quy-188261227093218503.chn",
-  "https://vnexpress.net/green-sm-tich-hop-dich-vu-goi-xe-tren-vneid-5160628.html"
+  "https://vnexpress.net/green-sm-tich-hop-dich-vu-goi-xe-tren-vneid-5160628.html",
+  "https://vnexpress.net/do-choi-ai-boi-thu-o-trung-quoc-5160641.html",
+  "https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html"
  ]
 }
