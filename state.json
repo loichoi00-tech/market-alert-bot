@@ -2,7 +2,7 @@
  "alerts": {
   "c:BIGTIME-USDT-SWAP:down": 1798377699,
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
-  "c:BTW-USDT-SWAP:down": 1798350599,
+  "c:BTW-USDT-SWAP:down": 1798391632,
   "c:BTW-USDT-SWAP:up": 1798329916,
   "c:CORE-USDT-SWAP:down": 1798289630,
   "c:CORE-USDT-SWAP:up": 1798264914,
@@ -27,11 +27,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
-  "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
-  "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
-  "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
-  "https://decrypt.co/?p=385298",
   "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms",
   "https://decrypt.co/?p=385301",
   "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
@@ -626,6 +621,11 @@
   "https://cafef.vn/pnj-lai-co-bien-o-cong-ty-giam-dinh-kim-cuong-188261227213032588.chn",
   "https://decrypt.co/?p=385030",
   "https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html",
-  "https://vnexpress.net/cong-ty-giam-dinh-kim-cuong-pnj-thay-lanh-dao-5160785.html"
+  "https://vnexpress.net/cong-ty-giam-dinh-kim-cuong-pnj-thay-lanh-dao-5160785.html",
+  "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
+  "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
+  "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
+  "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
+  "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn"
  ]
 }
