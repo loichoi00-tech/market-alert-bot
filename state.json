@@ -12,7 +12,6 @@
   "c:INIT-USDT-SWAP:up": 1798410282,
   "c:ME-USDT-SWAP:down": 1798329920,
   "c:MOVE-USDT-SWAP:down": 1798329914,
-  "c:MOVE-USDT-SWAP:up": 1798262441,
   "c:PIEVERSE-USDT-SWAP:up": 1798299820,
   "c:PIPPIN-USDT-SWAP:down": 1798405061,
   "c:PIPPIN-USDT-SWAP:up": 1798384334,
@@ -27,8 +26,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
-  "https://vnexpress.net/green-sm-nhan-giai-thuong-ve-dien-hoa-giao-thong-tai-an-do-5157198.html",
   "https://cafef.vn/vietcap-diem-ten-loat-ong-lon-tiem-nang-quan-tam-co-phan-bsr-dn-dau-khi-cua-vingroup-xuat-hien-ben-canh-saudi-aramco-exxonmobil-chevron-188261218111133591.chn",
   "https://cafef.vn/chu-tich-vfca-chi-ra-nut-that-lon-nhat-cua-thi-truong-tai-chinh-viet-nam-188261218103210528.chn",
   "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
@@ -626,6 +623,8 @@
   "https://cafef.vn/the-gioi-di-dong-cua-ong-nguyen-duc-tai-tuyen-dung-1-nguoi-lam-cong-viec-dac-biet-2-lan-nhan-manh-phai-kin-dao-188261228113704429.chn",
   "https://vnexpress.net/trung-quoc-hoan-tat-dieu-tra-cac-rao-can-thuong-mai-cua-my-5160872.html",
   "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html",
-  "https://vnexpress.net/sun-phuquoc-airways-khai-thac-duong-bay-thang-phu-quoc-astana-5159648.html"
+  "https://vnexpress.net/sun-phuquoc-airways-khai-thac-duong-bay-thang-phu-quoc-astana-5159648.html",
+  "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+  "https://cafef.vn/299-ma-co-phieu-san-hnx-chinh-thuc-chuyen-sang-hose-188261228112910066.chn"
  ]
 }
