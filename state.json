@@ -6,7 +6,7 @@
   "c:BTW-USDT-SWAP:up": 1798455499,
   "c:HOME-USDT-SWAP:down": 1798482653,
   "c:HOME-USDT-SWAP:up": 1798480269,
-  "c:INIT-USDT-SWAP:down": 1798402991,
+  "c:INIT-USDT-SWAP:down": 1798498029,
   "c:INIT-USDT-SWAP:up": 1798482657,
   "c:ME-USDT-SWAP:down": 1798329920,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
@@ -27,7 +27,6 @@
   "c:TRUST-USDT-SWAP:up": 1798465112
  },
  "seen_news": [
-  "https://cafef.vn/them-1-tuan-rut-von-cua-khoi-ngoai-va-cau-chuyen-trai-nguoc-tai-hai-co-phieu-ngan-hang-188261218171348407.chn",
   "https://cafef.vn/chuyen-doi-ten-cua-cac-hang-hang-khong-viet-nam-vietjet-tung-suyt-mang-ten-khac-mot-hang-tro-lai-ten-khai-sinh-sau-12-nam-188261218154040233.chn",
   "https://decrypt.co/?p=385375",
   "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
@@ -626,6 +625,7 @@
   "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
   "https://decrypt.co/?p=385708",
   "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
-  "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum"
+  "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+  "https://decrypt.co/?p=385712"
  ]
 }
