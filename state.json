@@ -4,9 +4,10 @@
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
   "c:BTW-USDT-SWAP:down": 1798471556,
   "c:BTW-USDT-SWAP:up": 1798455499,
+  "c:HOME-USDT-SWAP:down": 1798482653,
   "c:HOME-USDT-SWAP:up": 1798480269,
   "c:INIT-USDT-SWAP:down": 1798402991,
-  "c:INIT-USDT-SWAP:up": 1798410282,
+  "c:INIT-USDT-SWAP:up": 1798482657,
   "c:ME-USDT-SWAP:down": 1798329920,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:MOVE-USDT-SWAP:down": 1798329914,
@@ -22,14 +23,10 @@
   "c:STRK-USDT-SWAP:up": 1798350597,
   "c:STRN-USDT-SWAP:down": 1798336761,
   "c:STRN-USDT-SWAP:up": 1798326525,
-  "c:TRUST-USDT-SWAP:down": 1798460919,
+  "c:TRUST-USDT-SWAP:down": 1798482660,
   "c:TRUST-USDT-SWAP:up": 1798465112
  },
  "seen_news": [
-  "https://vnexpress.net/sun-phuquoc-airways-mo-ban-ve-hai-duong-bay-thang-toi-tokyo-busan-5157766.html",
-  "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees",
-  "https://cafef.vn/bkav-cua-ong-nguyen-tu-quang-canh-bao-11600-may-chu-viet-nam-chua-va-mot-sieu-lo-hong-nguy-co-tin-tac-chiem-quyen-dieu-khien-188261218200207058.chn",
-  "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
   "https://cafef.vn/ly-do-ngan-hang-dua-tang-von-188261218220446458.chn",
   "https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-de-tai-dau-tu-5157716.html",
   "https://vnexpress.net/vietjet-vao-top-10-noi-lam-viec-tot-nhat-viet-nam-2026-5157703.html",
@@ -625,6 +622,10 @@
   "https://cafef.vn/dien-bien-la-o-co-phieu-ngan-hang-tang-dung-dung-170-trong-1-thang-188261228220411341.chn",
   "https://cafef.vn/co-phieu-ngan-hang-vua-tang-tran-5-phien-bat-ngo-lau-san-sau-dong-thai-moi-188261228222413559.chn",
   "https://cafef.vn/chung-khoan-chau-a-2026-noi-thang-hoa-noi-chim-sau-viet-nam-o-dau-188261228223412622.chn",
-  "https://decrypt.co/?p=385679"
+  "https://decrypt.co/?p=385679",
+  "https://decrypt.co/?p=385682",
+  "https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html",
+  "https://vnexpress.net/gia-dong-leo-thang-nhap-khau-lan-dau-vuot-6-8-ty-usd-5161016.html",
+  "https://vnexpress.net/gia-vang-the-gioi-lao-doc-sau-tin-my-tap-kich-cuba-5161237.html"
  ]
 }
