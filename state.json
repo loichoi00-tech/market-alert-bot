@@ -10,6 +10,7 @@
   "c:INIT-USDT-SWAP:down": 1798402991,
   "c:INIT-USDT-SWAP:up": 1798410282,
   "c:ME-USDT-SWAP:down": 1798329920,
+  "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:MOVE-USDT-SWAP:down": 1798329914,
   "c:PIEVERSE-USDT-SWAP:up": 1798299820,
   "c:PIPPIN-USDT-SWAP:down": 1798405061,
@@ -25,10 +26,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://cafef.vn/ty-phu-tran-dinh-long-trao-mon-qua-dac-biet-toi-17000-nguoi-lao-dong-truoc-them-nam-moi-188261218113521004.chn",
-  "https://cafef.vn/mot-co-phieu-hose-bat-ngo-duoc-giai-cuu-sau-chuoi-lau-san-hang-chuc-phien-lien-tiep-188261218113439418.chn",
-  "https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html",
-  "https://vnexpress.net/ong-trump-co-the-hoan-ap-thue-50-voi-oto-canada-5157461.html",
   "https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html",
   "https://vnexpress.net/nguoi-dan-co-the-duoc-vay-toi-da-400-trieu-tu-cong-ty-tai-chinh-5157484.html",
   "https://vnexpress.net/long-chau-nhan-giai-esg-toan-dien-tai-vietnam-esg-awards-5157528.html",
@@ -624,6 +621,10 @@
   "https://cafef.vn/299-ma-co-phieu-san-hnx-chinh-thuc-chuyen-sang-hose-188261228112910066.chn",
   "https://cafef.vn/shb-va-thuong-vu-ma-xuyen-bien-gioi-khi-ngan-hang-viet-tro-thanh-diem-den-cua-dong-von-tai-chinh-quoc-te-188261228130445879.chn",
   "https://cafef.vn/chu-tich-tgdd-nguyen-duc-tai-nhieu-nguoi-roi-bo-doanh-nghiep-khong-phai-vi-luong-cao-hay-thap-ma-vi-cam-thay-khong-duoc-doi-xu-cong-bang-188261228115952717.chn",
-  "https://cafef.vn/pho-chu-tich-ubcknn-thi-truong-chung-khoan-viet-nam-se-tiep-tuc-phat-trien-an-toan-minh-bach-hieu-qua-va-ben-vung-188261228125841997.chn"
+  "https://cafef.vn/pho-chu-tich-ubcknn-thi-truong-chung-khoan-viet-nam-se-tiep-tuc-phat-trien-an-toan-minh-bach-hieu-qua-va-ben-vung-188261228125841997.chn",
+  "https://cafef.vn/sau-ong-nguyen-dang-quang-them-mot-doanh-nhan-viet-vua-rot-khoi-danh-sach-ty-phu-usd-188261228142619006.chn",
+  "https://cafef.vn/tung-tuyen-bo-neu-lo-cu-keu-toi-ra-chui-bau-duc-bat-ngo-dang-ky-mua-50-trieu-co-phieu-hoang-anh-gia-lai-hag-188261228135647772.chn",
+  "https://vnexpress.net/hon-mot-phan-tu-co-phieu-bang-chinh-hose-duoi-menh-gia-5160951.html",
+  "https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html"
  ]
 }
