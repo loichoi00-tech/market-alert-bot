@@ -20,17 +20,13 @@
   "c:RIVER-USDT-SWAP:up": 1798393244,
   "c:SAHARA-USDT-SWAP:down": 1798386043,
   "c:SAHARA-USDT-SWAP:up": 1798372598,
+  "c:SOXL-USDT-SWAP:down": 1798422210,
   "c:STRK-USDT-SWAP:down": 1798374486,
   "c:STRK-USDT-SWAP:up": 1798350597,
   "c:STRN-USDT-SWAP:down": 1798336761,
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
-  "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
-  "https://decrypt.co/?p=385333",
-  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
-  "https://decrypt.co/?p=385348",
   "https://decrypt.co/?p=385337",
   "http://vietstock.vn/2026/12/1812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1525092.htm",
   "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
@@ -625,6 +621,11 @@
   "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html",
   "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html",
   "http://vietstock.vn/2026/12/2812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1528152.htm",
-  "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn"
+  "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
+  "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+  "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
+  "https://cafef.vn/dnse-gop-mat-trong-nhom-hon-20-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
+  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2812-830-1527745.htm",
+  "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html"
  ]
 }
