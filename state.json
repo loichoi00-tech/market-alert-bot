@@ -2,7 +2,7 @@
  "alerts": {
   "c:BIGTIME-USDT-SWAP:down": 1798415695,
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
-  "c:BTW-USDT-SWAP:down": 1798406650,
+  "c:BTW-USDT-SWAP:down": 1798471556,
   "c:BTW-USDT-SWAP:up": 1798455499,
   "c:HOME-USDT-SWAP:up": 1798465104,
   "c:INIT-USDT-SWAP:down": 1798402991,
@@ -17,6 +17,7 @@
   "c:RIVER-USDT-SWAP:up": 1798457998,
   "c:SAHARA-USDT-SWAP:down": 1798386043,
   "c:SAHARA-USDT-SWAP:up": 1798372598,
+  "c:SNDK-USDT-SWAP:up": 1798471551,
   "c:SOXL-USDT-SWAP:down": 1798422210,
   "c:STRK-USDT-SWAP:down": 1798374486,
   "c:STRK-USDT-SWAP:up": 1798350597,
@@ -26,7 +27,6 @@
   "c:TRUST-USDT-SWAP:up": 1798465112
  },
  "seen_news": [
-  "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
   "https://cafef.vn/chung-khoan-pinetree-co-tong-giam-doc-moi-tu-ngay-18-12-2026-188261218190117632.chn",
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1812-khoi-ngoai-co-cau-nhom-ngan-hang-tu-doanh-gom-manh-stb-va-mch-830-1525439.htm",
   "https://cafef.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-188261218202201525.chn",
@@ -625,6 +625,7 @@
   "https://cafef.vn/tvc-khong-hoan-tat-mua-co-phieu-tvb-nhu-dang-ky-1882612282101351.chn",
   "https://cafef.vn/gia-vang-chung-khoan-the-gioi-bien-dong-du-doi-188261228210000948.chn",
   "http://vietstock.vn/2026/12/co-phieu-chung-khoan-hut-tien-bat-dong-san-nguoc-chieu-830-1528459.htm",
-  "https://vnexpress.net/doanh-nghiep-trung-quoc-rut-day-mang-de-ngan-tan-cong-5161199.html"
+  "https://vnexpress.net/doanh-nghiep-trung-quoc-rut-day-mang-de-ngan-tan-cong-5161199.html",
+  "https://decrypt.co/?p=385036"
  ]
 }
