@@ -23,16 +23,10 @@
   "c:STRK-USDT-SWAP:down": 1798374486,
   "c:STRK-USDT-SWAP:up": 1798350597,
   "c:STRN-USDT-SWAP:down": 1798336761,
-  "c:STRN-USDT-SWAP:up": 1798326525
+  "c:STRN-USDT-SWAP:up": 1798326525,
+  "c:TRUST-USDT-SWAP:down": 1798460919
  },
  "seen_news": [
-  "https://vnexpress.net/nha-phan-phoi-doc-quyen-xe-volvo-mua-lai-coc-coc-5157610.html",
-  "https://cafef.vn/phien-18-12-khoi-ngoai-dao-chieu-mua-rong-phien-co-cau-etf-gom-loat-co-phieu-bluechips-188261218153339022.chn",
-  "https://cafef.vn/hateco-group-cua-dai-gia-tran-van-ky-de-che-bat-dong-san-cang-bien-nghin-ty-dong-va-nhung-lum-xum-tai-cac-du-an-188261218155418688.chn",
-  "https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html",
-  "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
-  "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
-  "https://cafef.vn/mot-the-luc-bat-ngo-tung-hon-1000-ty-dong-gom-2-co-phieu-trong-phien-co-cau-cuoi-tuan-188261218170949215.chn",
   "https://cafef.vn/co-phieu-bat-dong-san-bi-ban-thao-dau-khi-ruc-sang-trong-phien-cuoi-tuan-188261218155630342.chn",
   "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
   "https://cafef.vn/mot-ca-nhan-vua-mua-them-9-trieu-co-phieu-bms-tro-thanh-co-dong-lon-tai-chung-khoan-bao-minh-18826121815552713.chn",
@@ -625,6 +619,13 @@
   "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
   "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
   "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
-  "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn"
+  "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+  "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+  "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade",
+  "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax",
+  "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+  "http://vietstock.vn/2026/12/vietstock-daily-29122026-suc-ep-ngay-cang-lon-1636-1528480.htm",
+  "https://decrypt.co/?p=385639",
+  "https://vnexpress.net/tap-doan-cang-bien-trung-quoc-muon-dau-tu-cang-logistics-tai-viet-nam-5161181.html"
  ]
 }
