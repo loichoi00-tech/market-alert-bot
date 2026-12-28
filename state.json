@@ -16,7 +16,7 @@
   "c:PIPPIN-USDT-SWAP:down": 1798405061,
   "c:PIPPIN-USDT-SWAP:up": 1798384334,
   "c:PUMP-USDT-SWAP:up": 1798387955,
-  "c:RIVER-USDT-SWAP:up": 1798393244,
+  "c:RIVER-USDT-SWAP:up": 1798457998,
   "c:SAHARA-USDT-SWAP:down": 1798386043,
   "c:SAHARA-USDT-SWAP:up": 1798372598,
   "c:SOXL-USDT-SWAP:down": 1798422210,
@@ -26,7 +26,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1812-dien-bien-trai-chieu-585-1525236.htm",
   "https://vnexpress.net/nha-phan-phoi-doc-quyen-xe-volvo-mua-lai-coc-coc-5157610.html",
   "https://cafef.vn/phien-18-12-khoi-ngoai-dao-chieu-mua-rong-phien-co-cau-etf-gom-loat-co-phieu-bluechips-188261218153339022.chn",
   "https://cafef.vn/hateco-group-cua-dai-gia-tran-van-ky-de-che-bat-dong-san-cang-bien-nghin-ty-dong-va-nhung-lum-xum-tai-cac-du-an-188261218155418688.chn",
@@ -625,6 +624,7 @@
   "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
   "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
   "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
-  "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn"
+  "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+  "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn"
  ]
 }
