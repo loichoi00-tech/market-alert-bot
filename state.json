@@ -6,7 +6,7 @@
   "c:BTW-USDT-SWAP:up": 1798439708,
   "c:CORE-USDT-SWAP:down": 1798289630,
   "c:HOME-USDT-SWAP:down": 1798289625,
-  "c:HOME-USDT-SWAP:up": 1798401466,
+  "c:HOME-USDT-SWAP:up": 1798448810,
   "c:INIT-USDT-SWAP:down": 1798402991,
   "c:INIT-USDT-SWAP:up": 1798410282,
   "c:ME-USDT-SWAP:down": 1798329920,
@@ -26,12 +26,6 @@
   "c:STRN-USDT-SWAP:up": 1798326525
  },
  "seen_news": [
-  "https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html",
-  "https://vnexpress.net/nguoi-dan-co-the-duoc-vay-toi-da-400-trieu-tu-cong-ty-tai-chinh-5157484.html",
-  "https://vnexpress.net/long-chau-nhan-giai-esg-toan-dien-tai-vietnam-esg-awards-5157528.html",
-  "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
-  "https://cafef.vn/vietravel-airlines-cua-chu-tich-do-vinh-quang-doi-ten-thanh-hang-khong-phuong-hoang-viet-von-dieu-le-4250-ty-dong-188261218102722234.chn",
-  "https://cafef.vn/gia-vang-9999-bao-tin-manh-hai-hom-nay-18-12-2026-bao-nhieu-1-chi-188261218131757596.chn",
   "https://cafef.vn/gia-vang-9999-pnj-hom-nay-18-12-2026-bao-nhieu-1-chi-188261218131721803.chn",
   "https://cafef.vn/cap-nhat-gia-vang-bac-18-12-vang-phu-quy-sjc-btmc-bat-tang-manh-tien-sat-dinh-tuan-188261218131628042.chn",
   "https://cafef.vn/mot-thanh-vien-hdqt-roi-ghe-co-dong-lon-lizen-188261218131429956.chn",
@@ -625,6 +619,12 @@
   "https://cafef.vn/sau-ong-nguyen-dang-quang-them-mot-doanh-nhan-viet-vua-rot-khoi-danh-sach-ty-phu-usd-188261228142619006.chn",
   "https://cafef.vn/tung-tuyen-bo-neu-lo-cu-keu-toi-ra-chui-bau-duc-bat-ngo-dang-ky-mua-50-trieu-co-phieu-hoang-anh-gia-lai-hag-188261228135647772.chn",
   "https://vnexpress.net/hon-mot-phan-tu-co-phieu-bang-chinh-hose-duoi-menh-gia-5160951.html",
-  "https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html"
+  "https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html",
+  "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
+  "https://cafef.vn/pnj-giam-san-188261228153144191.chn",
+  "https://cafef.vn/khoi-ngoai-bat-ngo-mua-rong-phien-vn-index-giam-16-diem-gom-manh-mot-co-phieu-bluechip-188261228152852265.chn",
+  "https://vnexpress.net/cac-ngan-hang-tim-cach-thu-hoi-khoan-no-1-000-ty-cua-trung-ga-ba-huan-5160949.html",
+  "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
+  "https://vnexpress.net/chu-tich-vpbank-roi-danh-sach-ty-phu-the-gioi-5161020.html"
  ]
 }
