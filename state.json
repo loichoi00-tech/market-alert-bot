@@ -4,9 +4,7 @@
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
   "c:BTW-USDT-SWAP:down": 1798406650,
   "c:BTW-USDT-SWAP:up": 1798455499,
-  "c:CORE-USDT-SWAP:down": 1798289630,
-  "c:HOME-USDT-SWAP:down": 1798289625,
-  "c:HOME-USDT-SWAP:up": 1798448810,
+  "c:HOME-USDT-SWAP:up": 1798465104,
   "c:INIT-USDT-SWAP:down": 1798402991,
   "c:INIT-USDT-SWAP:up": 1798410282,
   "c:ME-USDT-SWAP:down": 1798329920,
@@ -24,11 +22,10 @@
   "c:STRK-USDT-SWAP:up": 1798350597,
   "c:STRN-USDT-SWAP:down": 1798336761,
   "c:STRN-USDT-SWAP:up": 1798326525,
-  "c:TRUST-USDT-SWAP:down": 1798460919
+  "c:TRUST-USDT-SWAP:down": 1798460919,
+  "c:TRUST-USDT-SWAP:up": 1798465112
  },
  "seen_news": [
-  "https://cafef.vn/co-phieu-bat-dong-san-bi-ban-thao-dau-khi-ruc-sang-trong-phien-cuoi-tuan-188261218155630342.chn",
-  "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
   "https://cafef.vn/mot-ca-nhan-vua-mua-them-9-trieu-co-phieu-bms-tro-thanh-co-dong-lon-tai-chung-khoan-bao-minh-18826121815552713.chn",
   "http://vietstock.vn/2026/12/hon-5700-ty-dong-giao-dich-thoa-thuan-co-phieu-stb-chi-sau-5-phien-830-1525316.htm",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1812-ap-luc-ban-phien-chieu-gia-tang-vn-index-lui-ve-moc-1643-diem-1636-1525183.htm",
@@ -626,6 +623,8 @@
   "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
   "http://vietstock.vn/2026/12/vietstock-daily-29122026-suc-ep-ngay-cang-lon-1636-1528480.htm",
   "https://decrypt.co/?p=385639",
-  "https://vnexpress.net/tap-doan-cang-bien-trung-quoc-muon-dau-tu-cang-logistics-tai-viet-nam-5161181.html"
+  "https://vnexpress.net/tap-doan-cang-bien-trung-quoc-muon-dau-tu-cang-logistics-tai-viet-nam-5161181.html",
+  "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027",
+  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2812-khoi-ngoai-va-tu-doanh-cung-mua-rong-ngay-vn-index-mat-16-diem-830-1528632.htm"
  ]
 }
