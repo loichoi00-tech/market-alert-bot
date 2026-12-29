@@ -2,11 +2,11 @@
  "alerts": {
   "c:BIGTIME-USDT-SWAP:down": 1798415695,
   "c:BIGTIME-USDT-SWAP:up": 1798345061,
-  "c:BTW-USDT-SWAP:down": 1798486143,
+  "c:BTW-USDT-SWAP:down": 1798515276,
   "c:BTW-USDT-SWAP:up": 1798500527,
   "c:HOME-USDT-SWAP:down": 1798482653,
   "c:HOME-USDT-SWAP:up": 1798480269,
-  "c:INIT-USDT-SWAP:down": 1798498029,
+  "c:INIT-USDT-SWAP:down": 1798515282,
   "c:INIT-USDT-SWAP:up": 1798482657,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:PIPPIN-USDT-SWAP:down": 1798405061,
@@ -20,13 +20,9 @@
   "c:STRK-USDT-SWAP:down": 1798374486,
   "c:STRK-USDT-SWAP:up": 1798350597,
   "c:TRUST-USDT-SWAP:down": 1798482660,
-  "c:TRUST-USDT-SWAP:up": 1798465112
+  "c:TRUST-USDT-SWAP:up": 1798515280
  },
  "seen_news": [
-  "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
-  "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
-  "https://decrypt.co/?p=385400",
-  "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
   "https://cafef.vn/no-xau-cua-cac-cong-ty-tai-chinh-tang-149-trong-nua-dau-nam-2026-188261218224845775.chn",
   "https://cafef.vn/hang-bay-cua-ty-phu-nguyen-thi-phuong-thao-tuyen-nguoi-khong-phai-tiep-vien-van-yeu-cau-ngoai-hinh-ua-nhin-cao-tu-1m58-xet-ca-chi-so-hinh-the-188261219083141468.chn",
   "https://cafef.vn/vietnam-airlines-thue-them-2-may-bay-bo-sung-90000-ghe-dip-tet-nguyen-dan-188261219090817137.chn",
@@ -622,6 +618,10 @@
   "https://cafef.vn/153-co-phieu-vao-bang-chinh-ngan-hang-ap-dao-nhieu-ong-lon-lo-hen-188261229084626063.chn",
   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2912-830-1528685.htm",
   "https://vnexpress.net/wall-street-mat-diem-vi-my-tap-kich-cuba-5161266.html",
-  "https://vnexpress.net/nguoi-dan-co-the-dong-tien-dien-nuoc-bao-hiem-qua-vneid-5161195.html"
+  "https://vnexpress.net/nguoi-dan-co-the-dong-tien-dien-nuoc-bao-hiem-qua-vneid-5161195.html",
+  "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
+  "https://cafef.vn/gia-vang-hom-nay-29-12-lao-doc-xuong-muc-thap-nhat-3-tuan-188261229094801302.chn",
+  "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-2-582-1526511.htm",
+  "http://vietstock.vn/2026/12/ngay-29122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1528493.htm"
  ]
 }
