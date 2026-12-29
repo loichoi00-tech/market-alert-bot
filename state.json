@@ -20,8 +20,6 @@
   "c:ZEC-USDT-SWAP:up": 1798560966
  },
  "seen_news": [
-  "https://vnexpress.net/kinh-te-tu-nhan-tu-nup-bong-thanh-tru-cot-tang-truong-5158210.html",
-  "https://cafef.vn/chung-khoan-viet-nam-dung-truoc-phep-thu-chua-tung-co-trong-20-nam-18826122110235631.chn",
   "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
   "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
   "https://cafef.vn/becamex-ijc-du-kien-tang-so-huu-tai-becamex-binh-phuoc-188261221103155294.chn",
@@ -619,6 +617,8 @@
   "https://decrypt.co/?p=385758",
   "https://decrypt.co/?p=385762",
   "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
-  "https://decrypt.co/?p=385781"
+  "https://decrypt.co/?p=385781",
+  "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+  "https://decrypt.co/?p=385765"
  ]
 }
