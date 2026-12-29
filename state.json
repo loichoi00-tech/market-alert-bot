@@ -6,7 +6,7 @@
   "c:HOME-USDT-SWAP:down": 1798522549,
   "c:HOME-USDT-SWAP:up": 1798480269,
   "c:INIT-USDT-SWAP:down": 1798515282,
-  "c:INIT-USDT-SWAP:up": 1798482657,
+  "c:INIT-USDT-SWAP:up": 1798527256,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:PIPPIN-USDT-SWAP:down": 1798405061,
   "c:PIPPIN-USDT-SWAP:up": 1798384334,
@@ -17,16 +17,10 @@
   "c:SNDK-USDT-SWAP:up": 1798471551,
   "c:SOXL-USDT-SWAP:down": 1798422210,
   "c:STRK-USDT-SWAP:down": 1798374486,
-  "c:STRK-USDT-SWAP:up": 1798350597,
   "c:TRUST-USDT-SWAP:down": 1798522555,
   "c:TRUST-USDT-SWAP:up": 1798515280
  },
  "seen_news": [
-  "https://vnexpress.net/fpt-telecom-duoc-vinh-danh-tai-hai-giai-thuong-marketing-nam-2026-5157850.html",
-  "https://cafef.vn/vi-sao-lui-khai-thac-san-bay-long-thanh-den-thang-10-2027-188261219102747393.chn",
-  "http://vietstock.vn/2026/12/jbsv-bi-phat-vi-vi-pham-quy-dinh-margin-vua-tam-ngung-giao-dich-truc-tuyen-830-1525575.htm",
-  "https://vnexpress.net/von-hoa-anthropic-lan-dau-vuot-2-000-ty-usd-5157855.html",
-  "https://vnexpress.net/doanh-nghiep-xang-dau-lo-kho-xoay-nguon-hang-khi-nguon-cung-gian-doan-5157874.html",
   "https://vnexpress.net/de-xuat-casino-khong-duoc-tu-y-giam-gia-tang-ve-vao-choi-5157880.html",
   "https://cafef.vn/bo-cong-an-de-nghi-quy-dinh-kiem-soat-so-luong-nguoi-viet-vao-casino-188261219162729591.chn",
   "https://cafef.vn/ly-do-nhieu-doanh-nghiep-keo-dai-dang-ky-mua-co-phieu-188261219162621422.chn",
@@ -621,6 +615,11 @@
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-no-luc-vuot-tham-chieu-bat-thanh-1636-1528757.htm",
   "http://vietstock.vn/2026/12/cung-nha-dau-tu-toi-uu-chi-phi-khi-thi-truong-than-trong-vpbanks-mo-rong-chuong-trinh-mien-phi-giao-dich-830-1528830.htm",
   "https://vnexpress.net/3-sep-ngan-hang-kienlongbank-tu-nhiem-cung-luc-5161309.html",
-  "https://vnexpress.net/nganh-hang-khong-viet-nam-chuyen-doi-sang-nhien-lieu-xanh-ra-sao-5160330.html"
+  "https://vnexpress.net/nganh-hang-khong-viet-nam-chuyen-doi-sang-nhien-lieu-xanh-ra-sao-5160330.html",
+  "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
+  "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
+  "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
+  "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-2912-thi-truong-phan-hoa-manh-585-1528851.htm",
+  "https://vnexpress.net/my-tham-hut-thuong-mai-hang-hoa-ky-luc-5161321.html"
  ]
 }
