@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:BIGTIME-USDT-SWAP:down": 1798415695,
-  "c:BTW-USDT-SWAP:down": 1798515276,
+  "c:BTW-USDT-SWAP:down": 1798531195,
   "c:BTW-USDT-SWAP:up": 1798500527,
   "c:HOME-USDT-SWAP:down": 1798522549,
   "c:HOME-USDT-SWAP:up": 1798480269,
@@ -21,7 +21,6 @@
   "c:TRUST-USDT-SWAP:up": 1798515280
  },
  "seen_news": [
-  "https://vnexpress.net/de-xuat-casino-khong-duoc-tu-y-giam-gia-tang-ve-vao-choi-5157880.html",
   "https://cafef.vn/bo-cong-an-de-nghi-quy-dinh-kiem-soat-so-luong-nguoi-viet-vao-casino-188261219162729591.chn",
   "https://cafef.vn/ly-do-nhieu-doanh-nghiep-keo-dai-dang-ky-mua-co-phieu-188261219162621422.chn",
   "https://vnexpress.net/tung-bi-ngo-lo-thuong-hieu-noi-nay-duoc-san-don-o-trung-quoc-5157924.html",
@@ -620,6 +619,7 @@
   "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
   "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-2912-thi-truong-phan-hoa-manh-585-1528851.htm",
-  "https://vnexpress.net/my-tham-hut-thuong-mai-hang-hoa-ky-luc-5161321.html"
+  "https://vnexpress.net/my-tham-hut-thuong-mai-hang-hoa-ky-luc-5161321.html",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-sac-xanh-tro-lai-1636-1528757.htm"
  ]
 }
