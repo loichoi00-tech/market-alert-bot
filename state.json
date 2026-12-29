@@ -4,9 +4,9 @@
   "c:BTW-USDT-SWAP:down": 1798560971,
   "c:BTW-USDT-SWAP:up": 1798500527,
   "c:HOME-USDT-SWAP:down": 1798522549,
-  "c:HOME-USDT-SWAP:up": 1798554996,
+  "c:HOME-USDT-SWAP:up": 1798572656,
   "c:HYPE-USDT-SWAP:down": 1798566730,
-  "c:INIT-USDT-SWAP:down": 1798515282,
+  "c:INIT-USDT-SWAP:down": 1798572660,
   "c:INIT-USDT-SWAP:up": 1798555000,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:PIEVERSE-USDT-SWAP:up": 1798560977,
@@ -21,9 +21,6 @@
   "c:ZEC-USDT-SWAP:up": 1798560966
  },
  "seen_news": [
-  "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
-  "https://cafef.vn/lich-chot-quyen-tra-co-tuc-trong-tuan-tu-ngay-21-12-25-12-ty-le-cao-nhat-60-188261221090653023.chn",
-  "https://cafef.vn/ong-lon-nha-viettel-chinh-thuc-lan-san-bat-dong-san-da-co-du-an-dau-tien-nham-toi-11-du-an-khac-hon-10000-ty-dong-188261221090233407.chn",
   "https://cafef.vn/gemadept-con-hon-976-ty-dong-chua-giai-ngan-tu-dot-chao-ban-co-phieu-nam-2024-188261221085933184.chn",
   "http://vietstock.vn/2026/12/von-ngoai-chua-dao-chieu-thanh-khoan-thu-hep-can-them-luc-do-tu-nha-dau-tu-to-chuc-trong-nuoc-830-1524469.htm",
   "http://vietstock.vn/2026/12/chung-khoan-rong-viet-20-nam-tiep-noi-gia-tri-kien-tao-tuong-lai-830-1525645.htm",
@@ -620,6 +617,9 @@
   "https://decrypt.co/?p=385755",
   "https://vnexpress.net/nhung-thay-doi-ve-thue-phi-tu-nam-2027-5160976.html",
   "https://vnexpress.net/ngan-hang-toan-cau-mo-hau-bao-de-ngan-tan-cong-mang-5161506.html",
-  "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html"
+  "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html",
+  "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
+  "https://decrypt.co/?p=385760",
+  "https://decrypt.co/?p=385758"
  ]
 }
