@@ -9,7 +9,6 @@
   "c:INIT-USDT-SWAP:up": 1798555000,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:PIPPIN-USDT-SWAP:down": 1798405061,
-  "c:PIPPIN-USDT-SWAP:up": 1798384334,
   "c:PUMP-USDT-SWAP:up": 1798493247,
   "c:RIVER-USDT-SWAP:up": 1798552398,
   "c:SAHARA-USDT-SWAP:down": 1798386043,
@@ -20,7 +19,6 @@
   "c:TRUST-USDT-SWAP:up": 1798515280
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/vietstock-weekly-21-25122026-ap-luc-chua-ha-nhiet-1636-1525572.htm",
   "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
   "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
   "https://vnexpress.net/gia-vang-du-kien-kho-tang-truoc-ky-nghi-le-cuoi-nam-5158193.html",
@@ -619,6 +617,7 @@
   "https://vnexpress.net/thu-tuong-khong-dau-tu-san-bay-cang-bien-theo-phong-trao-5161593.html",
   "https://vnexpress.net/thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-5161586.html",
   "https://vnexpress.net/pho-thu-tuong-doanh-nhan-so-rui-ro-phap-ly-chu-khong-phai-thuong-truong-khac-nghiet-5161585.html",
-  "https://vnexpress.net/pho-thu-tuong-doanh-nhan-so-rui-ro-phap-ly-chu-khong-ngai-thuong-truong-khac-nghiet-5161585.html"
+  "https://vnexpress.net/pho-thu-tuong-doanh-nhan-so-rui-ro-phap-ly-chu-khong-ngai-thuong-truong-khac-nghiet-5161585.html",
+  "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo"
  ]
 }
