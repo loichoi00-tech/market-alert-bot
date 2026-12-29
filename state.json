@@ -10,9 +10,8 @@
   "c:INIT-USDT-SWAP:up": 1798555000,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:PIEVERSE-USDT-SWAP:up": 1798560977,
-  "c:PIPPIN-USDT-SWAP:down": 1798405061,
   "c:PUMP-USDT-SWAP:up": 1798493247,
-  "c:RIVER-USDT-SWAP:up": 1798552398,
+  "c:RIVER-USDT-SWAP:up": 1798578430,
   "c:SNDK-USDT-SWAP:up": 1798471551,
   "c:SOXL-USDT-SWAP:down": 1798422210,
   "c:STRK-USDT-SWAP:up": 1798569133,
@@ -21,8 +20,6 @@
   "c:ZEC-USDT-SWAP:up": 1798560966
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/von-ngoai-chua-dao-chieu-thanh-khoan-thu-hep-can-them-luc-do-tu-nha-dau-tu-to-chuc-trong-nuoc-830-1524469.htm",
-  "http://vietstock.vn/2026/12/chung-khoan-rong-viet-20-nam-tiep-noi-gia-tri-kien-tao-tuong-lai-830-1525645.htm",
   "https://vnexpress.net/kinh-te-tu-nhan-tu-nup-bong-thanh-tru-cot-tang-truong-5158210.html",
   "https://cafef.vn/chung-khoan-viet-nam-dung-truoc-phep-thu-chua-tung-co-trong-20-nam-18826122110235631.chn",
   "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
@@ -620,6 +617,8 @@
   "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
   "https://decrypt.co/?p=385760",
   "https://decrypt.co/?p=385758",
-  "https://decrypt.co/?p=385762"
+  "https://decrypt.co/?p=385762",
+  "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+  "https://decrypt.co/?p=385781"
  ]
 }
