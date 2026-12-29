@@ -4,9 +4,9 @@
   "c:BTW-USDT-SWAP:down": 1798545833,
   "c:BTW-USDT-SWAP:up": 1798500527,
   "c:HOME-USDT-SWAP:down": 1798522549,
-  "c:HOME-USDT-SWAP:up": 1798537207,
+  "c:HOME-USDT-SWAP:up": 1798554996,
   "c:INIT-USDT-SWAP:down": 1798515282,
-  "c:INIT-USDT-SWAP:up": 1798527256,
+  "c:INIT-USDT-SWAP:up": 1798555000,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:PIPPIN-USDT-SWAP:down": 1798405061,
   "c:PIPPIN-USDT-SWAP:up": 1798384334,
@@ -20,7 +20,6 @@
   "c:TRUST-USDT-SWAP:up": 1798515280
  },
  "seen_news": [
-  "https://vnexpress.net/vietjet-tiep-nhan-14-tau-bay-moi-trong-hai-tuan-5158154.html",
   "http://vietstock.vn/2026/12/vietstock-weekly-21-25122026-ap-luc-chua-ha-nhiet-1636-1525572.htm",
   "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
   "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
@@ -619,6 +618,7 @@
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2912-khoi-ngoai-mua-rong-gan-464-ty-dong-830-1529173.htm",
   "https://vnexpress.net/thu-tuong-khong-dau-tu-san-bay-cang-bien-theo-phong-trao-5161593.html",
   "https://vnexpress.net/thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-5161586.html",
-  "https://vnexpress.net/pho-thu-tuong-doanh-nhan-so-rui-ro-phap-ly-chu-khong-phai-thuong-truong-khac-nghiet-5161585.html"
+  "https://vnexpress.net/pho-thu-tuong-doanh-nhan-so-rui-ro-phap-ly-chu-khong-phai-thuong-truong-khac-nghiet-5161585.html",
+  "https://vnexpress.net/pho-thu-tuong-doanh-nhan-so-rui-ro-phap-ly-chu-khong-ngai-thuong-truong-khac-nghiet-5161585.html"
  ]
 }
