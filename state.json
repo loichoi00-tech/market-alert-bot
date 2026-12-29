@@ -1,28 +1,25 @@
 {
  "alerts": {
   "c:BIGTIME-USDT-SWAP:down": 1798415695,
-  "c:BTW-USDT-SWAP:down": 1798545833,
+  "c:BTW-USDT-SWAP:down": 1798560971,
   "c:BTW-USDT-SWAP:up": 1798500527,
   "c:HOME-USDT-SWAP:down": 1798522549,
   "c:HOME-USDT-SWAP:up": 1798554996,
   "c:INIT-USDT-SWAP:down": 1798515282,
   "c:INIT-USDT-SWAP:up": 1798555000,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
+  "c:PIEVERSE-USDT-SWAP:up": 1798560977,
   "c:PIPPIN-USDT-SWAP:down": 1798405061,
   "c:PUMP-USDT-SWAP:up": 1798493247,
   "c:RIVER-USDT-SWAP:up": 1798552398,
-  "c:SAHARA-USDT-SWAP:down": 1798386043,
   "c:SNDK-USDT-SWAP:up": 1798471551,
   "c:SOXL-USDT-SWAP:down": 1798422210,
   "c:STRK-USDT-SWAP:up": 1798552393,
   "c:TRUST-USDT-SWAP:down": 1798522555,
-  "c:TRUST-USDT-SWAP:up": 1798515280
+  "c:TRUST-USDT-SWAP:up": 1798515280,
+  "c:ZEC-USDT-SWAP:up": 1798560966
  },
  "seen_news": [
-  "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
-  "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
-  "https://vnexpress.net/gia-vang-du-kien-kho-tang-truoc-ky-nghi-le-cuoi-nam-5158193.html",
-  "https://decrypt.co/?p=385402",
   "https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html",
   "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
   "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
@@ -618,6 +615,10 @@
   "https://vnexpress.net/thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-5161586.html",
   "https://vnexpress.net/pho-thu-tuong-doanh-nhan-so-rui-ro-phap-ly-chu-khong-phai-thuong-truong-khac-nghiet-5161585.html",
   "https://vnexpress.net/pho-thu-tuong-doanh-nhan-so-rui-ro-phap-ly-chu-khong-ngai-thuong-truong-khac-nghiet-5161585.html",
-  "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo"
+  "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+  "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+  "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+  "https://vnexpress.net/ba-mai-kieu-lien-roi-ghe-ceo-vinamilk-5161603.html",
+  "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html"
  ]
 }
