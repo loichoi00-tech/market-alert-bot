@@ -2,10 +2,10 @@
  "alerts": {
   "c:ACU-USDT-SWAP:down": 1798638677,
   "c:ACU-USDT-SWAP:up": 1798635529,
-  "c:BTW-USDT-SWAP:down": 1798635525,
+  "c:BTW-USDT-SWAP:down": 1798650601,
   "c:BTW-USDT-SWAP:up": 1798622821,
   "c:HOME-USDT-SWAP:down": 1798625543,
-  "c:HOME-USDT-SWAP:up": 1798612139,
+  "c:HOME-USDT-SWAP:up": 1798650597,
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
   "c:INIT-USDT-SWAP:up": 1798555000,
@@ -13,6 +13,7 @@
   "c:PUMP-USDT-SWAP:up": 1798493247,
   "c:RIVER-USDT-SWAP:down": 1798647360,
   "c:RIVER-USDT-SWAP:up": 1798578430,
+  "c:SOXS-USDT-SWAP:up": 1798650604,
   "c:STRK-USDT-SWAP:up": 1798647356,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:TRUST-USDT-SWAP:down": 1798522555,
@@ -20,12 +21,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://vnexpress.net/kinh-te-toan-cau-2026-co-nhung-dau-an-nao-dang-nho-5157930.html",
-  "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
-  "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
-  "http://vietstock.vn/2026/12/2212-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526121.htm",
-  "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
-  "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
   "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
   "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2212-830-1526120.htm",
@@ -619,6 +614,12 @@
   "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
   "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
   "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
-  "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn"
+  "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+  "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals",
+  "https://cafef.vn/ky-luc-buon-lan-dau-xuat-hien-tren-thi-truong-chung-khoan-viet-nam-188261230221256965.chn",
+  "https://cafef.vn/loat-ca-map-nam-giu-hon-20000-ty-dong-tai-san-co-dong-thai-moi-18826123022124333.chn",
+  "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+  "https://decrypt.co/?p=385812",
+  "https://decrypt.co/?p=385809"
  ]
 }
