@@ -1,6 +1,7 @@
 {
  "alerts": {
-  "c:BTW-USDT-SWAP:down": 1798608693,
+  "c:ACU-USDT-SWAP:up": 1798635529,
+  "c:BTW-USDT-SWAP:down": 1798635525,
   "c:BTW-USDT-SWAP:up": 1798622821,
   "c:HOME-USDT-SWAP:down": 1798625543,
   "c:HOME-USDT-SWAP:up": 1798612139,
@@ -18,9 +19,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-  "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-  "https://decrypt.co/?p=385280",
   "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
   "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
   "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
@@ -617,6 +615,9 @@
   "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
   "https://decrypt.co/?p=385785",
   "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
-  "http://vietstock.vn/2026/12/vietstock-daily-31122026-giang-co-trong-than-trong-1636-1529537.htm"
+  "http://vietstock.vn/2026/12/vietstock-daily-31122026-giang-co-trong-than-trong-1636-1529537.htm",
+  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-3012-tu-doanh-don-luc-mua-khoi-ngoai-8216thoi-lan-gio-mat8217-830-1529635.htm",
+  "https://vnexpress.net/tp-hcm-thu-hut-gan-22-ty-usd-von-fdi-nam-2026-5161884.html",
+  "https://vnexpress.net/hang-viet-phai-co-gia-phu-hop-tui-tien-nguoi-tieu-dung-5161937.html"
  ]
 }
