@@ -11,16 +11,15 @@
   "c:INIT-USDT-SWAP:up": 1798555000,
   "c:PIEVERSE-USDT-SWAP:up": 1798560977,
   "c:PUMP-USDT-SWAP:up": 1798493247,
+  "c:RIVER-USDT-SWAP:down": 1798647360,
   "c:RIVER-USDT-SWAP:up": 1798578430,
-  "c:STRK-USDT-SWAP:up": 1798628013,
+  "c:STRK-USDT-SWAP:up": 1798647356,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:TRUST-USDT-SWAP:down": 1798522555,
   "c:TRUST-USDT-SWAP:up": 1798515280,
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
-  "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
   "https://vnexpress.net/kinh-te-toan-cau-2026-co-nhung-dau-an-nao-dang-nho-5157930.html",
   "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
   "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
@@ -618,6 +617,8 @@
   "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
   "https://vnexpress.net/ganh-nang-chi-phi-chuyen-doi-xanh-khong-nen-don-ve-mot-phia-5160333.html",
   "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
-  "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn"
+  "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+  "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+  "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn"
  ]
 }
