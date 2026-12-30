@@ -7,7 +7,6 @@
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
   "c:INIT-USDT-SWAP:up": 1798555000,
-  "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:PIEVERSE-USDT-SWAP:up": 1798560977,
   "c:PUMP-USDT-SWAP:up": 1798493247,
   "c:RIVER-USDT-SWAP:up": 1798578430,
@@ -19,10 +18,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://decrypt.co/?p=385555",
-  "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
-  "https://decrypt.co/?p=385557",
-  "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
   "https://cafef.vn/nha-dau-tu-ban-thao-tren-dien-rong-vn-index-mat-gan-25-diem-phien-dau-tuan-188261221185257686.chn",
   "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
   "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
@@ -618,6 +613,10 @@
   "https://cafef.vn/bo-tai-chinh-bo-cong-an-ngan-hang-nha-nuoc-viet-nam-phoi-hop-quan-ly-nha-nuoc-doi-voi-viec-trien-khai-thi-diem-thi-truong-tai-san-ma-hoa-188261230141738917.chn",
   "https://cafef.vn/hang-mi-hai-con-tom-huyen-thoai-cua-nguoi-viet-chuan-bi-lam-viec-lon-du-chi-hon-1000-ty-dong-xay-nha-may-moi-188261230135927741.chn",
   "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-  "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn"
+  "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
+  "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
+  "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-rung-lac-quanh-nguong-1566-diem-1636-1529266.htm",
+  "https://vnexpress.net/vnpay-ca-vao-top-5-dich-vu-chung-thuc-chu-ky-so-tot-nhat-nam-2026-5161825.html"
  ]
 }
