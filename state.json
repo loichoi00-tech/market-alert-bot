@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "c:ACU-USDT-SWAP:down": 1798638677,
+  "c:ACU-USDT-SWAP:down": 1798655339,
   "c:ACU-USDT-SWAP:up": 1798635529,
   "c:BTW-USDT-SWAP:down": 1798650601,
   "c:BTW-USDT-SWAP:up": 1798622821,
-  "c:HOME-USDT-SWAP:down": 1798625543,
+  "c:HOME-USDT-SWAP:down": 1798655336,
   "c:HOME-USDT-SWAP:up": 1798650597,
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
@@ -22,9 +22,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-  "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2212-830-1526120.htm",
   "https://vnexpress.net/viet-nam-vuon-xa-den-dau-sau-40-nam-doi-moi-5158664.html",
   "https://vnexpress.net/bao-hiem-pvi-phan-phoi-san-pham-suc-khoe-qua-he-thong-t-matsuoka-nura-5158612.html",
   "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
@@ -621,6 +618,9 @@
   "https://cafef.vn/loat-ca-map-nam-giu-hon-20000-ty-dong-tai-san-co-dong-thai-moi-18826123022124333.chn",
   "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
   "https://decrypt.co/?p=385812",
-  "https://decrypt.co/?p=385809"
+  "https://decrypt.co/?p=385809",
+  "https://decrypt.co/?p=385814",
+  "https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html",
+  "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html"
  ]
 }
