@@ -1,5 +1,6 @@
 {
  "alerts": {
+  "c:ACU-USDT-SWAP:down": 1798638677,
   "c:ACU-USDT-SWAP:up": 1798635529,
   "c:BTW-USDT-SWAP:down": 1798635525,
   "c:BTW-USDT-SWAP:up": 1798622821,
@@ -19,8 +20,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-  "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
   "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
   "https://decrypt.co/?p=385515",
   "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
@@ -618,6 +617,8 @@
   "http://vietstock.vn/2026/12/vietstock-daily-31122026-giang-co-trong-than-trong-1636-1529537.htm",
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-3012-tu-doanh-don-luc-mua-khoi-ngoai-8216thoi-lan-gio-mat8217-830-1529635.htm",
   "https://vnexpress.net/tp-hcm-thu-hut-gan-22-ty-usd-von-fdi-nam-2026-5161884.html",
-  "https://vnexpress.net/hang-viet-phai-co-gia-phu-hop-tui-tien-nguoi-tieu-dung-5161937.html"
+  "https://vnexpress.net/hang-viet-phai-co-gia-phu-hop-tui-tien-nguoi-tieu-dung-5161937.html",
+  "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
+  "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions"
  ]
 }
