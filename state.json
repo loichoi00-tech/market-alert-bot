@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:BTW-USDT-SWAP:down": 1798608693,
-  "c:BTW-USDT-SWAP:up": 1798585031,
+  "c:BTW-USDT-SWAP:up": 1798622821,
   "c:HOME-USDT-SWAP:down": 1798608689,
   "c:HOME-USDT-SWAP:up": 1798612139,
   "c:HYPE-USDT-SWAP:down": 1798566730,
@@ -18,8 +18,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://cafef.vn/nha-dau-tu-ban-thao-tren-dien-rong-vn-index-mat-gan-25-diem-phien-dau-tuan-188261221185257686.chn",
-  "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
   "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2112-khoi-ngoai-tu-doanh-cung-ban-rong-830-1526085.htm",
   "http://vietstock.vn/2026/12/vietstock-daily-22122026-rui-ro-tang-cao-1636-1525961.htm",
@@ -617,6 +615,8 @@
   "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
   "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-rung-lac-quanh-nguong-1566-diem-1636-1529266.htm",
-  "https://vnexpress.net/vnpay-ca-vao-top-5-dich-vu-chung-thuc-chu-ky-so-tot-nhat-nam-2026-5161825.html"
+  "https://vnexpress.net/vnpay-ca-vao-top-5-dich-vu-chung-thuc-chu-ky-so-tot-nhat-nam-2026-5161825.html",
+  "https://cafef.vn/pnj-dat-hang-18826123015354361.chn",
+  "https://cafef.vn/khoi-ngoai-tung-hon-tram-ty-gom-mot-co-phieu-ngan-hang-phien-30-12-188261230150606952.chn"
  ]
 }
