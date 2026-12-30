@@ -3,7 +3,7 @@
   "c:BTW-USDT-SWAP:down": 1798608693,
   "c:BTW-USDT-SWAP:up": 1798585031,
   "c:HOME-USDT-SWAP:down": 1798608689,
-  "c:HOME-USDT-SWAP:up": 1798595078,
+  "c:HOME-USDT-SWAP:up": 1798612139,
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
   "c:INIT-USDT-SWAP:up": 1798555000,
@@ -18,8 +18,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
-  "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html",
   "https://vnexpress.net/xuat-nhap-khau-2026-uoc-dat-ky-luc-1-255-ty-usd-5158492.html",
   "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
   "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
@@ -617,6 +615,8 @@
   "https://vnexpress.net/usd-so-dang-lan-luot-bitcoin-5161685.html",
   "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-sac-do-lan-rong-tren-hose-vn-index-noi-da-giam-du-khoi-ngoai-dao-chieu-mua-rong-1636-1529266.htm",
-  "http://vietstock.vn/2026/12/cig-dcl-noi-gi-ve-chuoi-giam-san-lien-tiep-830-1529283.htm"
+  "http://vietstock.vn/2026/12/cig-dcl-noi-gi-ve-chuoi-giam-san-lien-tiep-830-1529283.htm",
+  "https://vnexpress.net/viettel-mang-hon-nua-ty-usd-tu-quoc-te-ve-viet-nam-5161765.html",
+  "https://vnexpress.net/da-nang-tang-truong-11-29-nam-2026-5161719.html"
  ]
 }
