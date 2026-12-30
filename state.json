@@ -11,21 +11,13 @@
   "c:PUMP-USDT-SWAP:up": 1798493247,
   "c:RIVER-USDT-SWAP:up": 1798578430,
   "c:SNDK-USDT-SWAP:up": 1798471551,
-  "c:STRK-USDT-SWAP:up": 1798595080,
+  "c:STRK-USDT-SWAP:up": 1798628013,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:TRUST-USDT-SWAP:down": 1798522555,
   "c:TRUST-USDT-SWAP:up": 1798515280,
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://decrypt.co/?p=385559",
-  "https://vnexpress.net/thu-tuong-ke-chuyen-dam-phan-thuong-mai-voi-my-luc-nua-dem-5158607.html",
-  "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
-  "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
-  "http://vietstock.vn/2026/12/dong-tien-phan-hoa-o-nhom-chung-khoan-bat-dong-san-830-1525901.htm",
-  "https://decrypt.co/?p=385562",
-  "https://decrypt.co/?p=385569",
-  "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html",
   "https://decrypt.co/?p=385574",
   "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
   "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges",
@@ -617,6 +609,14 @@
   "https://cafef.vn/khoi-ngoai-tung-hon-tram-ty-gom-mot-co-phieu-ngan-hang-phien-30-12-188261230150606952.chn",
   "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-vn-index-giang-co-trong-boi-canh-thanh-khoan-sut-giam-1636-1529266.htm",
-  "https://vnexpress.net/sacombank-sbj-gioi-thieu-bo-qua-tet-ket-hop-nhan-bac-va-bao-li-xi-5161827.html"
+  "https://vnexpress.net/sacombank-sbj-gioi-thieu-bo-qua-tet-ket-hop-nhan-bac-va-bao-li-xi-5161827.html",
+  "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
+  "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+  "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+  "https://cafef.vn/tan-binh-18-ty-usd-chao-san-chung-khoan-vao-ngay-chot-so-nam-2026-co-gi-dac-biet-188261230173031045.chn",
+  "https://vnexpress.net/loat-ngan-hang-doi-mat-rui-ro-an-ninh-mang-5161243.html",
+  "https://vnexpress.net/indonesia-mo-rong-ha-tang-phuc-vu-xe-dien-cuoi-nam-5161944.html",
+  "https://vnexpress.net/sun-phuquoc-airways-mo-ban-ve-duong-bay-ha-noi-thanh-do-5161964.html",
+  "https://vnexpress.net/msb-trien-khai-chuoi-hoat-dong-gioi-thieu-the-m-wave-toi-chu-ho-kinh-doanh-5161850.html"
  ]
 }
