@@ -16,14 +16,13 @@
   "c:RIVER-USDT-SWAP:up": 1798578430,
   "c:SOXL-USDT-SWAP:down": 1798652914,
   "c:SOXS-USDT-SWAP:up": 1798650604,
-  "c:STRK-USDT-SWAP:up": 1798647356,
+  "c:STRK-USDT-SWAP:up": 1798663725,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:TRUST-USDT-SWAP:down": 1798522555,
   "c:TRUST-USDT-SWAP:up": 1798515280,
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/thi-truong-co-dang-phan-anh-dung-trien-vong-doanh-nghiep-830-1525801.htm",
   "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
   "https://cafef.vn/dau-tu-nam-2027-di-tim-nhung-co-hoi-lon-trong-chu-ky-moi-188261222110307502.chn",
   "https://cafef.vn/khong-phai-vang-day-moi-la-kenh-dau-tu-bien-100-trieu-dong-thanh-gan-700-trieu-dong-sau-15-nam-188261222105709195.chn",
@@ -622,6 +621,7 @@
   "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
   "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
   "https://decrypt.co/?p=385827",
-  "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout"
+  "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
+  "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn"
  ]
 }
