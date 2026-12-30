@@ -12,7 +12,6 @@
   "c:PIEVERSE-USDT-SWAP:up": 1798560977,
   "c:PUMP-USDT-SWAP:up": 1798493247,
   "c:RIVER-USDT-SWAP:up": 1798578430,
-  "c:SNDK-USDT-SWAP:up": 1798471551,
   "c:STRK-USDT-SWAP:up": 1798628013,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:TRUST-USDT-SWAP:down": 1798522555,
@@ -20,8 +19,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html",
-  "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027",
   "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
   "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
   "https://vnexpress.net/kinh-te-toan-cau-2026-co-nhung-dau-an-nao-dang-nho-5157930.html",
@@ -619,6 +616,8 @@
   "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
   "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
   "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
-  "https://vnexpress.net/ganh-nang-chi-phi-chuyen-doi-xanh-khong-nen-don-ve-mot-phia-5160333.html"
+  "https://vnexpress.net/ganh-nang-chi-phi-chuyen-doi-xanh-khong-nen-don-ve-mot-phia-5160333.html",
+  "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+  "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn"
  ]
 }
