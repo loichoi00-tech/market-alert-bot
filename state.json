@@ -9,6 +9,7 @@
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
   "c:INIT-USDT-SWAP:up": 1798555000,
+  "c:PIEVERSE-USDT-SWAP:down": 1798658721,
   "c:PIEVERSE-USDT-SWAP:up": 1798560977,
   "c:PUMP-USDT-SWAP:up": 1798493247,
   "c:RIVER-USDT-SWAP:down": 1798647360,
@@ -22,9 +23,6 @@
   "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://vnexpress.net/viet-nam-vuon-xa-den-dau-sau-40-nam-doi-moi-5158664.html",
-  "https://vnexpress.net/bao-hiem-pvi-phan-phoi-san-pham-suc-khoe-qua-he-thong-t-matsuoka-nura-5158612.html",
-  "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
   "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-1-582-1524319.htm",
   "http://vietstock.vn/2026/12/thi-truong-co-dang-phan-anh-dung-trien-vong-doanh-nghiep-830-1525801.htm",
   "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
@@ -621,6 +619,9 @@
   "https://decrypt.co/?p=385809",
   "https://decrypt.co/?p=385814",
   "https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html",
-  "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html"
+  "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html",
+  "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
+  "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+  "https://decrypt.co/?p=385827"
  ]
 }
