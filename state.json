@@ -5,7 +5,7 @@
   "c:HOME-USDT-SWAP:down": 1798585029,
   "c:HOME-USDT-SWAP:up": 1798572656,
   "c:HYPE-USDT-SWAP:down": 1798566730,
-  "c:INIT-USDT-SWAP:down": 1798572660,
+  "c:INIT-USDT-SWAP:down": 1798590663,
   "c:INIT-USDT-SWAP:up": 1798555000,
   "c:MINIMAX-USDT-SWAP:down": 1798445032,
   "c:PIEVERSE-USDT-SWAP:up": 1798560977,
@@ -19,9 +19,6 @@
   "c:ZEC-USDT-SWAP:up": 1798560966
  },
  "seen_news": [
-  "https://cafef.vn/dau-tu-gi-nam-2027-chon-co-phieu-gui-tiet-kiem-hay-chot-loi-vang-188261221095617556.chn",
-  "https://cafef.vn/gia-vang-bat-dong-co-nen-mua-vao-188261221103059303.chn",
-  "https://cafef.vn/gia-vang-hom-nay-21-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-duy-tri-da-di-ngang-188261221103730994.chn",
   "http://vietstock.vn/2026/12/tuan-21-25122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525571.htm",
   "https://cafef.vn/chu-tich-tgdd-nguyen-duc-tai-o-tap-doan-toi-cung-lam-quan-ly-cua-hang-nhung-co-nguoi-nhan-15-trieu-nguoi-co-the-linh-60-trieu-dong-thang-188261221101500867.chn",
   "http://vietstock.vn/2026/12/cang-doan-xa-duoc-chap-thuan-niem-yet-gan-9-trieu-cp-thuong-mo-duong-phuong-an-huy-dong-200-ty-830-1525737.htm",
@@ -618,6 +615,9 @@
   "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
   "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
   "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
-  "http://vietstock.vn/2026/12/3012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1529183.htm"
+  "http://vietstock.vn/2026/12/3012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1529183.htm",
+  "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html",
+  "https://vnexpress.net/van-phong-giam-nhan-su-cong-truong-tang-luong-van-thieu-tho-5159369.html",
+  "https://vnexpress.net/hoi-y-kien-ai-thay-vi-google-truoc-khi-mua-sam-5161554.html"
  ]
 }
