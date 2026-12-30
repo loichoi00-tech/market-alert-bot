@@ -3,7 +3,7 @@
   "c:BTW-USDT-SWAP:down": 1798560971,
   "c:BTW-USDT-SWAP:up": 1798585031,
   "c:HOME-USDT-SWAP:down": 1798585029,
-  "c:HOME-USDT-SWAP:up": 1798572656,
+  "c:HOME-USDT-SWAP:up": 1798595078,
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798590663,
   "c:INIT-USDT-SWAP:up": 1798555000,
@@ -12,14 +12,12 @@
   "c:PUMP-USDT-SWAP:up": 1798493247,
   "c:RIVER-USDT-SWAP:up": 1798578430,
   "c:SNDK-USDT-SWAP:up": 1798471551,
-  "c:SOXL-USDT-SWAP:down": 1798422210,
-  "c:STRK-USDT-SWAP:up": 1798569133,
+  "c:STRK-USDT-SWAP:up": 1798595080,
   "c:TRUST-USDT-SWAP:down": 1798522555,
   "c:TRUST-USDT-SWAP:up": 1798515280,
   "c:ZEC-USDT-SWAP:up": 1798560966
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/tuan-21-25122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525571.htm",
   "https://cafef.vn/chu-tich-tgdd-nguyen-duc-tai-o-tap-doan-toi-cung-lam-quan-ly-cua-hang-nhung-co-nguoi-nhan-15-trieu-nguoi-co-the-linh-60-trieu-dong-thang-188261221101500867.chn",
   "http://vietstock.vn/2026/12/cang-doan-xa-duoc-chap-thuan-niem-yet-gan-9-trieu-cp-thuong-mo-duong-phuong-an-huy-dong-200-ty-830-1525737.htm",
   "https://vnexpress.net/pho-thu-tuong-yeu-cau-evn-phan-dau-giam-gia-dien-5158360.html",
@@ -618,6 +616,7 @@
   "http://vietstock.vn/2026/12/3012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1529183.htm",
   "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html",
   "https://vnexpress.net/van-phong-giam-nhan-su-cong-truong-tang-luong-van-thieu-tho-5159369.html",
-  "https://vnexpress.net/hoi-y-kien-ai-thay-vi-google-truoc-khi-mua-sam-5161554.html"
+  "https://vnexpress.net/hoi-y-kien-ai-thay-vi-google-truoc-khi-mua-sam-5161554.html",
+  "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-3012-830-1529190.htm"
  ]
 }
