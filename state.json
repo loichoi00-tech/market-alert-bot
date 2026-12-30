@@ -1,8 +1,8 @@
 {
  "alerts": {
-  "c:BTW-USDT-SWAP:down": 1798560971,
+  "c:BTW-USDT-SWAP:down": 1798608693,
   "c:BTW-USDT-SWAP:up": 1798585031,
-  "c:HOME-USDT-SWAP:down": 1798585029,
+  "c:HOME-USDT-SWAP:down": 1798608689,
   "c:HOME-USDT-SWAP:up": 1798595078,
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
@@ -15,11 +15,9 @@
   "c:STRK-USDT-SWAP:up": 1798595080,
   "c:TRUST-USDT-SWAP:down": 1798522555,
   "c:TRUST-USDT-SWAP:up": 1798515280,
-  "c:ZEC-USDT-SWAP:up": 1798560966
+  "c:ZEC-USDT-SWAP:up": 1798608688
  },
  "seen_news": [
-  "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
-  "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
   "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
   "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html",
   "https://vnexpress.net/xuat-nhap-khau-2026-uoc-dat-ky-luc-1-255-ty-usd-5158492.html",
@@ -617,6 +615,8 @@
   "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
   "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
   "https://vnexpress.net/usd-so-dang-lan-luot-bitcoin-5161685.html",
-  "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html"
+  "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-sac-do-lan-rong-tren-hose-vn-index-noi-da-giam-du-khoi-ngoai-dao-chieu-mua-rong-1636-1529266.htm",
+  "http://vietstock.vn/2026/12/cig-dcl-noi-gi-ve-chuoi-giam-san-lien-tiep-830-1529283.htm"
  ]
 }
