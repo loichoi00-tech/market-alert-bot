@@ -4,7 +4,7 @@
   "c:ACU-USDT-SWAP:up": 1798712110,
   "c:BTW-USDT-SWAP:down": 1798702859,
   "c:BTW-USDT-SWAP:up": 1798622821,
-  "c:ENJ-USDT-SWAP:down": 1798702859,
+  "c:ENJ-USDT-SWAP:down": 1798719810,
   "c:ENJ-USDT-SWAP:up": 1798697765,
   "c:HOME-USDT-SWAP:down": 1798709343,
   "c:HOME-USDT-SWAP:up": 1798650597,
@@ -14,7 +14,7 @@
   "c:PEPE-USDT-SWAP:up": 1798676913,
   "c:PIEVERSE-USDT-SWAP:down": 1798658721,
   "c:PIEVERSE-USDT-SWAP:up": 1798560977,
-  "c:PUMP-USDT-SWAP:up": 1798687096,
+  "c:PUMP-USDT-SWAP:up": 1798719807,
   "c:RIVER-USDT-SWAP:down": 1798697763,
   "c:RIVER-USDT-SWAP:up": 1798578430,
   "c:SOXL-USDT-SWAP:down": 1798652914,
@@ -25,9 +25,6 @@
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cafef.vn/co-phieu-thaiholdings-thd-tang-dung-dung-gan-81-chi-sau-hon-mot-tuan-188261222213530508.chn",
-  "https://decrypt.co/?p=385608",
-  "https://decrypt.co/?p=385607",
   "https://cafef.vn/manchester-united-chim-xuong-day-bang-xep-hang-co-phieu-van-tang-40-tu-dau-nam-188261222230236928.chn",
   "https://cafef.vn/duoc-hoi-lam-the-nao-de-thanh-cong-nhu-minh-ong-dang-le-nguyen-vu-dua-ra-mot-loi-khuyen-bat-ngo-18826122222181225.chn",
   "https://cafef.vn/bau-duc-toi-khong-biet-dau-tu-chung-khoan-188261222221716362.chn",
@@ -624,6 +621,9 @@
   "https://cafef.vn/chung-khoan-mat-hon-200-diem-trong-nam-2026-18826123117245521.chn",
   "https://cafef.vn/becamex-he-lo-ke-hoach-dau-tu-353000-ty-dong-tu-khu-cong-nghiep-metro-den-nha-o-xa-hoi-tinh-huy-dong-von-qua-ipo-ma-188261231175641872.chn",
   "http://vietstock.vn/2026/12/von-hoa-thi-truong-chung-khoan-viet-nam-nam-2026-dat-93-trieu-ty-dong-830-1530123.htm",
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-chot-nam-2026-o-gan-moc-1580-1636-1529808.htm"
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-chot-nam-2026-o-gan-moc-1580-1636-1529808.htm",
+  "http://vietstock.vn/2026/12/chung-khoan-tuan-28-31122026-khep-lai-mot-nam-day-thu-thach-1636-1530041.htm",
+  "https://vnexpress.net/san-bay-phu-quoc-vuot-moc-8-trieu-khach-sau-mot-nam-sun-group-tiep-quan-5162409.html",
+  "https://vnexpress.net/mo-hinh-dau-tu-toan-dien-chien-luoc-tang-truong-cua-hd-securities-5162390.html"
  ]
 }
