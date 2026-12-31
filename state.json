@@ -6,7 +6,7 @@
   "c:BTW-USDT-SWAP:up": 1798622821,
   "c:ENJ-USDT-SWAP:down": 1798702859,
   "c:ENJ-USDT-SWAP:up": 1798697765,
-  "c:HOME-USDT-SWAP:down": 1798694492,
+  "c:HOME-USDT-SWAP:down": 1798709343,
   "c:HOME-USDT-SWAP:up": 1798650597,
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
@@ -19,19 +19,12 @@
   "c:RIVER-USDT-SWAP:up": 1798578430,
   "c:SOXL-USDT-SWAP:down": 1798652914,
   "c:SOXS-USDT-SWAP:up": 1798650604,
+  "c:STRK-USDT-SWAP:down": 1798709340,
   "c:STRK-USDT-SWAP:up": 1798684030,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html",
-  "https://vnexpress.net/lan-song-vay-no-toan-cau-co-the-dat-22-000-ty-usd-vao-nam-sau-5158935.html",
-  "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
-  "https://cafef.vn/mot-doanh-nghiep-loc-dau-bat-ngo-tuyen-bo-san-xuat-nuoc-ngot-dong-chai-18826122214384393.chn",
-  "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
-  "https://cafef.vn/chan-dong-thai-lan-tung-cung-ung-linh-kien-cho-sony-panasonic-toyota-mot-doanh-nghiep-tuyen-bo-dong-cua-sau-39-nam-du-van-co-lai-188261222183720661.chn",
-  "http://vietstock.vn/2026/12/vietstock-daily-23122026-no-luc-giu-moc-1600-diem-1636-1526354.htm",
-  "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
   "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats",
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2212-tu-doanh-manh-tay-mua-rong-hcm-frt-mwg-tcb-830-1526467.htm",
   "https://vnexpress.net/mua-sam-duoc-tang-ve-concert-o-tp-hcm-5158927.html",
@@ -623,6 +616,14 @@
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-nhom-von-hoa-lon-tao-luc-nang-vn-index-lien-tuc-cai-thien-diem-so-1636-1529808.htm",
   "https://vnexpress.net/gan-4-200-ty-dong-dau-tu-luoi-truyen-tai-du-phong-nhap-dien-tu-lao-5162139.html",
   "https://vnexpress.net/nha-dau-tu-tim-duong-ve-bo-sau-mot-nam-song-gio-5161810.html",
-  "https://vnexpress.net/ceo-cong-ty-me-gucci-goi-khach-vip-la-ke-dien-5162076.html"
+  "https://vnexpress.net/ceo-cong-ty-me-gucci-goi-khach-vip-la-ke-dien-5162076.html",
+  "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+  "https://cafef.vn/vinamilk-chinh-thuc-chot-ngay-mien-nhiem-tong-giam-doc-mai-kieu-lien-188261231153621998.chn",
+  "https://cafef.vn/novaland-lai-roi-188261231155542336.chn",
+  "https://cafef.vn/sau-27-phien-khong-biet-giam-mot-co-phieu-ngan-hang-bat-ngo-nam-san-dung-ngay-cuoi-nam-188261231155428884.chn",
+  "https://cafef.vn/hd-securities-ngay-chao-san-thanh-khoan-vo-dich-thi-truong-von-hoa-vuot-nguong-2-ty-usd-18826123115311759.chn",
+  "https://cafef.vn/khoi-ngoai-tung-hang-tram-ty-dong-gom-manh-loat-co-phieu-ngan-hang-trong-phien-cuoi-nam-188261231151914842.chn",
+  "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-31-12-5162120.html",
+  "https://vnexpress.net/xang-dau-chiu-thue-vat-10-tu-ngay-1-1-2027-5162303.html"
  ]
 }
