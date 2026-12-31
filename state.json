@@ -20,14 +20,11 @@
   "c:SOXL-USDT-SWAP:down": 1798652914,
   "c:SOXS-USDT-SWAP:up": 1798650604,
   "c:STRK-USDT-SWAP:down": 1798709340,
-  "c:STRK-USDT-SWAP:up": 1798684030,
+  "c:STRK-USDT-SWAP:up": 1798723608,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cafef.vn/manchester-united-chim-xuong-day-bang-xep-hang-co-phieu-van-tang-40-tu-dau-nam-188261222230236928.chn",
-  "https://cafef.vn/duoc-hoi-lam-the-nao-de-thanh-cong-nhu-minh-ong-dang-le-nguyen-vu-dua-ra-mot-loi-khuyen-bat-ngo-18826122222181225.chn",
-  "https://cafef.vn/bau-duc-toi-khong-biet-dau-tu-chung-khoan-188261222221716362.chn",
   "https://cafef.vn/co-phieu-vua-tang-hon-700-bat-ngo-roi-thang-dung-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261222220708367.chn",
   "https://cafef.vn/phien-giao-dich-cuoi-cung-cua-gan-300-doanh-nghiep-niem-yet-truoc-gio-g-188261222220605046.chn",
   "https://cafef.vn/bat-ngo-bo-doi-co-phieu-tang-tran-dat-nhau-len-dinh-lich-su-giua-luc-vn-index-rung-lac-du-doi-1882612222203129.chn",
@@ -624,6 +621,9 @@
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-chot-nam-2026-o-gan-moc-1580-1636-1529808.htm",
   "http://vietstock.vn/2026/12/chung-khoan-tuan-28-31122026-khep-lai-mot-nam-day-thu-thach-1636-1530041.htm",
   "https://vnexpress.net/san-bay-phu-quoc-vuot-moc-8-trieu-khach-sau-mot-nam-sun-group-tiep-quan-5162409.html",
-  "https://vnexpress.net/mo-hinh-dau-tu-toan-dien-chien-luoc-tang-truong-cua-hd-securities-5162390.html"
+  "https://vnexpress.net/mo-hinh-dau-tu-toan-dien-chien-luoc-tang-truong-cua-hd-securities-5162390.html",
+  "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
+  "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock",
+  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-3112-co-phieu-ngan-hang-hut-tien-phien-cuoi-nam-830-1530240.htm"
  ]
 }
