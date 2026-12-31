@@ -1,7 +1,7 @@
 {
  "alerts": {
   "c:ACU-USDT-SWAP:down": 1798694494,
-  "c:ACU-USDT-SWAP:up": 1798635529,
+  "c:ACU-USDT-SWAP:up": 1798712110,
   "c:BTW-USDT-SWAP:down": 1798702859,
   "c:BTW-USDT-SWAP:up": 1798622821,
   "c:ENJ-USDT-SWAP:down": 1798702859,
@@ -25,14 +25,6 @@
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats",
-  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2212-tu-doanh-manh-tay-mua-rong-hcm-frt-mwg-tcb-830-1526467.htm",
-  "https://vnexpress.net/mua-sam-duoc-tang-ve-concert-o-tp-hcm-5158927.html",
-  "https://vnexpress.net/du-thuyen-cua-ba-truong-my-lan-sap-dau-gia-lan-thu-8-5158992.html",
-  "https://vnexpress.net/ba-chu-th-true-milk-va-nguoi-nha-nam-gan-19-von-ngan-hang-bac-a-5158954.html",
-  "https://cointelegraph.com/news/what-happened-in-crypto-today",
-  "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
-  "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
   "http://vietstock.vn/2026/12/goc-nhin-2312-thi-truong-da-tao-day-830-1526485.htm",
   "https://decrypt.co/?p=385603",
   "https://decrypt.co/?p=385602",
@@ -624,6 +616,14 @@
   "https://cafef.vn/hd-securities-ngay-chao-san-thanh-khoan-vo-dich-thi-truong-von-hoa-vuot-nguong-2-ty-usd-18826123115311759.chn",
   "https://cafef.vn/khoi-ngoai-tung-hang-tram-ty-dong-gom-manh-loat-co-phieu-ngan-hang-trong-phien-cuoi-nam-188261231151914842.chn",
   "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-31-12-5162120.html",
-  "https://vnexpress.net/xang-dau-chiu-thue-vat-10-tu-ngay-1-1-2027-5162303.html"
+  "https://vnexpress.net/xang-dau-chiu-thue-vat-10-tu-ngay-1-1-2027-5162303.html",
+  "http://vietstock.vn/2026/12/nhin-lai-thi-truong-chung-khoan-2026-thu-thach-suc-ben-truoc-vi-the-moi-830-1529964.htm",
+  "http://vietstock.vn/2026/12/vua-giai-trinh-co-phieu-ctp-tiep-tuc-nam-san-830-1529919.htm",
+  "http://vietstock.vn/2026/12/nang-hang-thi-truong-chung-khoan-viet-nam-mot-trong-cac-dau-an-noi-bat-cua-nganh-tai-chinh-nam-2026-830-1529949.htm",
+  "https://vnexpress.net/ong-trump-ky-luat-cam-oto-trung-quoc-5162348.html",
+  "https://vnexpress.net/xuat-khau-muc-bach-tuoc-thu-ve-hon-20-000-ty-dong-5162317.html",
+  "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html",
+  "https://vnexpress.net/con-trai-ong-pham-nhat-vuong-lam-tong-giam-doc-doanh-nghiep-bat-dong-san-5162331.html",
+  "https://vnexpress.net/cdimex-doi-nhan-dien-thuong-hieu-sau-30-nam-hoat-dong-5162371.html"
  ]
 }
