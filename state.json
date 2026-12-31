@@ -5,26 +5,25 @@
   "c:ANTHROPIC-USDT-SWAP:down": 1798729976,
   "c:BTW-USDT-SWAP:down": 1798702859,
   "c:BTW-USDT-SWAP:up": 1798732534,
-  "c:ENJ-USDT-SWAP:down": 1798719810,
+  "c:ENJ-USDT-SWAP:down": 1798745515,
   "c:ENJ-USDT-SWAP:up": 1798697765,
   "c:HOME-USDT-SWAP:down": 1798726796,
-  "c:HOME-USDT-SWAP:up": 1798729979,
+  "c:HOME-USDT-SWAP:up": 1798745510,
   "c:INIT-USDT-SWAP:down": 1798605238,
   "c:PEPE-USDT-SWAP:up": 1798676913,
   "c:PIEVERSE-USDT-SWAP:down": 1798658721,
   "c:PUMP-USDT-SWAP:up": 1798719807,
   "c:RIVER-USDT-SWAP:down": 1798732533,
-  "c:RIVER-USDT-SWAP:up": 1798578430,
+  "c:RIVER-USDT-SWAP:up": 1798745514,
   "c:SOXL-USDT-SWAP:down": 1798652914,
   "c:SOXS-USDT-SWAP:up": 1798650604,
-  "c:STRK-USDT-SWAP:down": 1798729976,
+  "c:STRK-USDT-SWAP:down": 1798745509,
   "c:STRK-USDT-SWAP:up": 1798723608,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:WLD-USDT-SWAP:down": 1798729982,
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
   "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
   "https://cafef.vn/chung-khoan-kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-cho-sinh-vien-188261222143949105.chn",
   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2312-830-1526508.htm",
@@ -623,6 +622,7 @@
   "https://cafef.vn/dai-gia-pho-nui-bi-phat-tien-188261231225745322.chn",
   "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
   "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027",
-  "https://decrypt.co/?p=385830"
+  "https://decrypt.co/?p=385830",
+  "http://vietstock.vn/2027/01/hose-ban-hanh-chi-so-cho-bang-prime-va-standard-830-1530305.htm"
  ]
 }
