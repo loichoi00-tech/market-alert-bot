@@ -2,8 +2,9 @@
  "alerts": {
   "c:ACU-USDT-SWAP:down": 1798694494,
   "c:ACU-USDT-SWAP:up": 1798635529,
-  "c:BTW-USDT-SWAP:down": 1798650601,
+  "c:BTW-USDT-SWAP:down": 1798702859,
   "c:BTW-USDT-SWAP:up": 1798622821,
+  "c:ENJ-USDT-SWAP:down": 1798702859,
   "c:ENJ-USDT-SWAP:up": 1798697765,
   "c:HOME-USDT-SWAP:down": 1798694492,
   "c:HOME-USDT-SWAP:up": 1798650597,
@@ -23,12 +24,6 @@
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
-  "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
-  "https://decrypt.co/?p=385599",
-  "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
-  "https://cafef.vn/chung-khoan-thoat-hiem-phut-chot-188261222164459969.chn",
-  "https://cafef.vn/doanh-nhan-gay-chu-y-nam-2026-ong-trinh-van-quyet-ba-nguyen-thi-nhu-loan-tai-xuat-gia-dinh-ong-pham-nhat-vuong-co-them-ty-phu-usd-188261222155347131.chn",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2212-loi-nguoc-dong-trong-phien-chieu-vn-index-giu-lai-moc-1600-1636-1526169.htm",
   "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html",
   "https://vnexpress.net/lan-song-vay-no-toan-cau-co-the-dat-22-000-ty-usd-vao-nam-sau-5158935.html",
@@ -622,6 +617,12 @@
   "https://cafef.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-xuat-hien-rung-lac-nhung-vn-index-kip-bat-lai-tu-tham-chieu-1636-1529808.htm",
   "https://vnexpress.net/tp-hcm-nhan-gan-10-ty-usd-kieu-hoi-du-bien-dong-toan-cau-5162109.html",
-  "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html"
+  "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html",
+  "https://cafef.vn/nha-dau-tu-chung-khoan-viet-nam-co-the-duoc-giao-dich-xuyen-trua-va-t0-ngay-trong-nam-2027-188261231141659115.chn",
+  "https://cafef.vn/san-tai-san-ma-hoa-scex-cua-bau-thuy-mo-cua-tu-ngay-5-1-mua-bao-hiem-rui-ro-tai-san-so-188261231135925702.chn",
+  "https://cafef.vn/hoa-phat-cua-ty-phu-tran-dinh-long-che-tao-thanh-cong-loai-thep-dac-chung-dung-cho-o-to-lan-dau-tien-tai-viet-nam-188261231132028486.chn",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-nhom-von-hoa-lon-tao-luc-nang-vn-index-lien-tuc-cai-thien-diem-so-1636-1529808.htm",
+  "https://vnexpress.net/gan-4-200-ty-dong-dau-tu-luoi-truyen-tai-du-phong-nhap-dien-tu-lao-5162139.html",
+  "https://vnexpress.net/nha-dau-tu-tim-duong-ve-bo-sau-mot-nam-song-gio-5161810.html"
  ]
 }
