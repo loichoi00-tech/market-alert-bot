@@ -13,7 +13,6 @@
   "c:INIT-USDT-SWAP:down": 1798605238,
   "c:PEPE-USDT-SWAP:up": 1798676913,
   "c:PIEVERSE-USDT-SWAP:down": 1798658721,
-  "c:PIEVERSE-USDT-SWAP:up": 1798560977,
   "c:PUMP-USDT-SWAP:up": 1798719807,
   "c:RIVER-USDT-SWAP:down": 1798732533,
   "c:RIVER-USDT-SWAP:up": 1798578430,
@@ -26,7 +25,6 @@
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
   "https://cafef.vn/ong-to-hai-tam-lo-hon-160-ty-dong-sau-4-thang-bat-day-31-trieu-co-phieu-vietcap-188261223001545584.chn",
   "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
   "https://decrypt.co/?p=385506",
@@ -625,6 +623,7 @@
   "http://vietstock.vn/2026/12/10-co-phieu-giam-manh-nhat-nam-2026-830-1528154.htm",
   "https://decrypt.co/?p=385228",
   "https://vnexpress.net/chi-gai-cuu-giam-doc-pnj-lab-roi-cong-ty-vang-bac-da-quy-phu-nhuan-5162448.html",
-  "https://vnexpress.net/msb-ho-tro-ho-kinh-doanh-quan-ly-dong-tien-thue-tren-nen-tang-so-5162451.html"
+  "https://vnexpress.net/msb-ho-tro-ho-kinh-doanh-quan-ly-dong-tien-thue-tren-nen-tang-so-5162451.html",
+  "https://decrypt.co/?p=385788"
  ]
 }
