@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "c:ACU-USDT-SWAP:down": 1798655339,
+  "c:ACU-USDT-SWAP:down": 1798694494,
   "c:ACU-USDT-SWAP:up": 1798635529,
   "c:BTW-USDT-SWAP:down": 1798650601,
   "c:BTW-USDT-SWAP:up": 1798622821,
-  "c:HOME-USDT-SWAP:down": 1798655336,
+  "c:HOME-USDT-SWAP:down": 1798694492,
   "c:HOME-USDT-SWAP:up": 1798650597,
   "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
@@ -20,15 +20,9 @@
   "c:STRK-USDT-SWAP:up": 1798684030,
   "c:TAO-USDT-SWAP:down": 1798616492,
   "c:TRUST-USDT-SWAP:down": 1798522555,
-  "c:ZEC-USDT-SWAP:up": 1798608688
+  "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cafef.vn/quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2212-luc-ban-tiep-tuc-de-nang-1636-1526169.htm",
-  "https://vnexpress.net/vinatex-lai-cao-nhat-trong-31-nam-5158721.html",
-  "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
-  "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
-  "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
   "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
   "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
   "https://decrypt.co/?p=385599",
@@ -622,6 +616,12 @@
   "https://cafef.vn/gia-vang-ngay-cuoi-cung-nam-2026-tiep-tuc-giam-cap-nhat-moi-nhat-phu-quy-btmc-doji-sjc-btmh-188261231101438609.chn",
   "http://vietstock.vn/2026/12/ngay-31122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1529541.htm",
   "https://vnexpress.net/gia-vang-moi-nhat-hom-nay-ngay-31-12-5162132.html",
-  "https://vnexpress.net/nho-12-trai-hut-khach-nho-trao-luu-cau-may-nam-moi-5161858.html"
+  "https://vnexpress.net/nho-12-trai-hut-khach-nho-trao-luu-cau-may-nam-moi-5161858.html",
+  "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
+  "https://cafef.vn/mot-nghe-quen-thuoc-voi-hang-trieu-nguoi-viet-sap-co-doi-thu-dac-biet-lam-viec-24-24-khong-can-tra-luong-giao-hang-chi-trong-10-phut-188261231112502393.chn",
+  "https://cafef.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn",
+  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-xuat-hien-rung-lac-nhung-vn-index-kip-bat-lai-tu-tham-chieu-1636-1529808.htm",
+  "https://vnexpress.net/tp-hcm-nhan-gan-10-ty-usd-kieu-hoi-du-bien-dong-toan-cau-5162109.html",
+  "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html"
  ]
 }
