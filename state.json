@@ -9,7 +9,6 @@
   "c:ENJ-USDT-SWAP:up": 1798697765,
   "c:HOME-USDT-SWAP:down": 1798726796,
   "c:HOME-USDT-SWAP:up": 1798729979,
-  "c:HYPE-USDT-SWAP:down": 1798566730,
   "c:INIT-USDT-SWAP:down": 1798605238,
   "c:PEPE-USDT-SWAP:up": 1798676913,
   "c:PIEVERSE-USDT-SWAP:down": 1798658721,
@@ -25,7 +24,6 @@
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
   "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
   "http://vietstock.vn/2026/12/2312-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526494.htm",
   "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
@@ -624,6 +622,7 @@
   "https://cafef.vn/dien-may-xanh-uoc-lai-10500-ty-dong-nam-2026-tang-hon-70-so-voi-nam-truoc-188261231231126527.chn",
   "https://cafef.vn/tu-hom-nay-1-1-viet-nam-ap-dung-quy-dinh-moi-ve-tai-san-ma-hoa-lien-quan-truc-tiep-den-so-du-va-giao-dich-cua-nha-dau-tu-188261231235034004.chn",
   "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-bsr-sau-nam-but-toc-188261231225659195.chn",
-  "https://cafef.vn/dai-gia-pho-nui-bi-phat-tien-188261231225745322.chn"
+  "https://cafef.vn/dai-gia-pho-nui-bi-phat-tien-188261231225745322.chn",
+  "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
  ]
 }
