@@ -7,7 +7,7 @@
   "c:BTW-USDT-SWAP:up": 1798778271,
   "c:ENJ-USDT-SWAP:down": 1798745515,
   "c:ENJ-USDT-SWAP:up": 1798697765,
-  "c:HOME-USDT-SWAP:down": 1798774284,
+  "c:HOME-USDT-SWAP:down": 1798789897,
   "c:HOME-USDT-SWAP:up": 1798771246,
   "c:PEPE-USDT-SWAP:up": 1798676913,
   "c:PIEVERSE-USDT-SWAP:down": 1798658721,
@@ -18,13 +18,11 @@
   "c:SOXS-USDT-SWAP:up": 1798650604,
   "c:STRK-USDT-SWAP:down": 1798781732,
   "c:STRK-USDT-SWAP:up": 1798723608,
-  "c:TAO-USDT-SWAP:down": 1798616492,
   "c:TRIA-USDT-SWAP:down": 1798768204,
   "c:WLD-USDT-SWAP:down": 1798729982,
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://vnexpress.net/ceo-coinbase-thoi-ky-dau-co-token-tien-so-da-ket-thuc-5159179.html",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-ap-luc-tu-nhom-vingroup-keo-vn-index-lui-gan-9-diem-thanh-khoan-phien-sang-de-dat-1636-1526558.htm",
   "https://cafef.vn/viet-nam-don-thanh-cong-quai-vat-bien-dai-gan-400m-lon-bac-nhat-the-gioi-188261223134029097.chn",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-tiep-tuc-giam-diem-1636-1526558.htm",
@@ -623,6 +621,7 @@
   "https://vnexpress.net/ha-noi-de-xuat-thi-diem-gom-rac-thuc-pham-tu-cho-nha-hang-den-2035-5162568.html",
   "https://vnexpress.net/tom-hum-cua-hoang-de-dat-chua-tung-co-5162526.html",
   "https://vnexpress.net/san-bay-phu-quoc-don-chuyen-bay-quoc-te-dau-tien-cua-nam-2027-5162576.html",
-  "https://cafef.vn/tu-1-1-2027-viet-nam-chinh-thuc-thong-ke-tai-san-ma-hoa-188270101123731063.chn"
+  "https://cafef.vn/tu-1-1-2027-viet-nam-chinh-thuc-thong-ke-tai-san-ma-hoa-188270101123731063.chn",
+  "http://vietstock.vn/2027/01/nhin-lai-dong-von-ngoai-nam-2026-rut-rong-140-ngan-ty-vi-sao-nang-hang-roi-van-khong-the-giu-chan-830-1529755.htm"
  ]
 }
