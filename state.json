@@ -4,7 +4,7 @@
   "c:ACU-USDT-SWAP:up": 1798726801,
   "c:ANTHROPIC-USDT-SWAP:down": 1798729976,
   "c:BICO-USDT-SWAP:up": 1798798726,
-  "c:BTW-USDT-SWAP:down": 1798785103,
+  "c:BTW-USDT-SWAP:down": 1798801672,
   "c:BTW-USDT-SWAP:up": 1798778271,
   "c:ENJ-USDT-SWAP:down": 1798745515,
   "c:ENJ-USDT-SWAP:up": 1798697765,
@@ -24,7 +24,6 @@
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
   "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
   "https://cafef.vn/chung-khoan-ruc-lua-phien-23-12-vn-index-mat-14-diem-thanh-khoan-xuong-day-188261223155818837.chn",
   "https://cafef.vn/phien-23-12-khoi-ngoai-lai-ban-rong-xa-200-ty-dong-tai-hai-ma-ngan-hang-188261223153648305.chn",
@@ -623,6 +622,7 @@
   "https://cafef.vn/gia-vang-tang-manh-trong-ngay-dau-nam-moi-188270101141512157.chn",
   "https://cafef.vn/gia-bac-tang-tro-lai-nha-dau-tu-ky-vong-bac-phuc-hoi-trong-nam-2027-188270101141746469.chn",
   "https://vnexpress.net/khong-trong-hat-de-cuoi-viet-nam-van-thu-hon-nua-ty-usd-5162557.html",
-  "https://vnexpress.net/tasco-auto-chung-toi-phai-hoan-thanh-ca-he-sinh-thai-phuc-vu-nguoi-di-xe-5162596.html"
+  "https://vnexpress.net/tasco-auto-chung-toi-phai-hoan-thanh-ca-he-sinh-thai-phuc-vu-nguoi-di-xe-5162596.html",
+  "https://vnexpress.net/trung-quoc-se-dap-tra-luat-cam-nhap-khau-oto-cua-my-5162656.html"
  ]
 }
