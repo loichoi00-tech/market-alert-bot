@@ -14,10 +14,9 @@
   "c:PEPE-USDT-SWAP:up": 1798676913,
   "c:PIEVERSE-USDT-SWAP:down": 1798658721,
   "c:PUMP-USDT-SWAP:up": 1798753340,
-  "c:RIVER-USDT-SWAP:down": 1798748225,
+  "c:RIVER-USDT-SWAP:down": 1798824479,
   "c:RIVER-USDT-SWAP:up": 1798822264,
   "c:SOXL-USDT-SWAP:down": 1798652914,
-  "c:SOXS-USDT-SWAP:up": 1798650604,
   "c:STRK-USDT-SWAP:down": 1798813746,
   "c:STRK-USDT-SWAP:up": 1798723608,
   "c:TRIA-USDT-SWAP:down": 1798813753,
@@ -26,10 +25,6 @@
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-ve-sat-moc-1600-diem-1636-1526558.htm",
-  "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
-  "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
-  "http://vietstock.vn/2026/12/mot-doanh-nghiep-phan-mem-sap-dua-gan-837-trieu-cp-len-upcom-830-1526735.htm",
   "https://decrypt.co/?p=385624",
   "https://vnexpress.net/de-nghi-dong-nhanh-ma-so-thue-cho-nguoi-khong-con-no-5159406.html",
   "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html",
@@ -625,6 +620,10 @@
   "https://cafef.vn/chu-tich-hodeco-va-nguoi-than-bi-ban-giai-chap-hon-4-trieu-co-phieu-hdc-188270101185834057.chn",
   "https://decrypt.co/?p=385226",
   "https://decrypt.co/?p=385787",
-  "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry"
+  "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
+  "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+  "https://cafef.vn/bi-loai-khoi-ro-vn-diamond-mot-co-phieu-bat-dong-san-bat-ngo-duoc-cac-quy-gom-rong-gan-30-trieu-don-vi-188270101224701258.chn",
+  "https://cafef.vn/mot-ca-map-dinh-dam-tren-thi-truong-chung-khoan-viet-nam-bi-rut-rong-hon-19000-ty-dong-trong-3-nam-188270101224555908.chn",
+  "https://cafef.vn/gan-2-ty-usd-von-ngoai-dang-cho-giai-ngan-vao-chung-khoan-viet-nam-1882701012244391.chn"
  ]
 }
