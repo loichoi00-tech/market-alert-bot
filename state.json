@@ -9,7 +9,7 @@
   "c:BTW-USDT-SWAP:up": 1798778271,
   "c:ENJ-USDT-SWAP:down": 1798745515,
   "c:ENJ-USDT-SWAP:up": 1798697765,
-  "c:HOME-USDT-SWAP:down": 1798789897,
+  "c:HOME-USDT-SWAP:down": 1798813747,
   "c:HOME-USDT-SWAP:up": 1798771246,
   "c:PEPE-USDT-SWAP:up": 1798676913,
   "c:PIEVERSE-USDT-SWAP:down": 1798658721,
@@ -18,14 +18,13 @@
   "c:RIVER-USDT-SWAP:up": 1798745514,
   "c:SOXL-USDT-SWAP:down": 1798652914,
   "c:SOXS-USDT-SWAP:up": 1798650604,
-  "c:STRK-USDT-SWAP:down": 1798781732,
+  "c:STRK-USDT-SWAP:down": 1798813746,
   "c:STRK-USDT-SWAP:up": 1798723608,
-  "c:TRIA-USDT-SWAP:down": 1798792802,
+  "c:TRIA-USDT-SWAP:down": 1798813753,
   "c:WLD-USDT-SWAP:down": 1798729982,
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cafef.vn/ceo-son-kim-capital-nha-dau-tu-bat-dong-san-hien-muon-rut-ngan-thoi-gian-cap-von-tu-7-20-nam-xuong-con-3-5-nam-188261223153247416.chn",
   "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
   "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-ve-sat-moc-1600-diem-1636-1526558.htm",
@@ -624,6 +623,7 @@
   "https://cafef.vn/dabaco-dat-muc-tieu-lai-sau-thue-hon-1200-ty-dong-nam-2027-188270101185309912.chn",
   "https://cafef.vn/loi-nhuan-mobifone-len-dinh-lich-su-trong-nam-2026-dung-thu-2-toan-nganh-vien-thong-188270101185141192.chn",
   "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
-  "https://cafef.vn/chu-tich-hodeco-va-nguoi-than-bi-ban-giai-chap-hon-4-trieu-co-phieu-hdc-188270101185834057.chn"
+  "https://cafef.vn/chu-tich-hodeco-va-nguoi-than-bi-ban-giai-chap-hon-4-trieu-co-phieu-hdc-188270101185834057.chn",
+  "https://decrypt.co/?p=385226"
  ]
 }
