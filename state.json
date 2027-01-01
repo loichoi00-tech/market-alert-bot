@@ -3,7 +3,7 @@
   "c:ACU-USDT-SWAP:down": 1798694494,
   "c:ACU-USDT-SWAP:up": 1798726801,
   "c:ANTHROPIC-USDT-SWAP:down": 1798729976,
-  "c:BICO-USDT-SWAP:down": 1798806838,
+  "c:BICO-USDT-SWAP:down": 1798822262,
   "c:BICO-USDT-SWAP:up": 1798819728,
   "c:BTW-USDT-SWAP:down": 1798816619,
   "c:BTW-USDT-SWAP:up": 1798819729,
@@ -15,17 +15,17 @@
   "c:PIEVERSE-USDT-SWAP:down": 1798658721,
   "c:PUMP-USDT-SWAP:up": 1798753340,
   "c:RIVER-USDT-SWAP:down": 1798748225,
-  "c:RIVER-USDT-SWAP:up": 1798745514,
+  "c:RIVER-USDT-SWAP:up": 1798822264,
   "c:SOXL-USDT-SWAP:down": 1798652914,
   "c:SOXS-USDT-SWAP:up": 1798650604,
   "c:STRK-USDT-SWAP:down": 1798813746,
   "c:STRK-USDT-SWAP:up": 1798723608,
   "c:TRIA-USDT-SWAP:down": 1798813753,
+  "c:TURBO-USDT-SWAP:up": 1798822269,
   "c:WLD-USDT-SWAP:down": 1798729982,
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-ve-sat-moc-1600-diem-1636-1526558.htm",
   "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
   "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
@@ -624,6 +624,7 @@
   "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
   "https://cafef.vn/chu-tich-hodeco-va-nguoi-than-bi-ban-giai-chap-hon-4-trieu-co-phieu-hdc-188270101185834057.chn",
   "https://decrypt.co/?p=385226",
-  "https://decrypt.co/?p=385787"
+  "https://decrypt.co/?p=385787",
+  "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry"
  ]
 }
