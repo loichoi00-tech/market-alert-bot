@@ -20,11 +20,11 @@
   "c:STRK-USDT-SWAP:down": 1798745509,
   "c:STRK-USDT-SWAP:up": 1798723608,
   "c:TAO-USDT-SWAP:down": 1798616492,
+  "c:TRIA-USDT-SWAP:down": 1798768204,
   "c:WLD-USDT-SWAP:down": 1798729982,
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://vnexpress.net/h-fele-vao-top-10-bang-xep-hang-doanh-nghiep-tao-gia-tri-5159108.html",
   "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
   "https://cafef.vn/hoa-phat-sap-khoi-cong-2-toa-thap-cao-28-tang-tai-ha-noi-tong-von-dau-tu-4000-ty-188261223102827503.chn",
   "https://cafef.vn/chu-tich-luong-tri-thin-muon-gom-them-20-trieu-co-phieu-dxg-khi-thi-gia-roi-ve-muc-9000-dong-188261223102744881.chn",
@@ -623,6 +623,7 @@
   "https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html",
   "https://vnexpress.net/nam-nguoi-viet-ban-tam-ve-gia-ca-5162281.html",
   "https://vnexpress.net/nganh-tai-chinh-chau-a-doi-pho-tin-tac-bang-giao-dich-thu-cong-5162429.html",
-  "https://vnexpress.net/kinh-doanh-nha-hang-o-my-gap-kho-5162379.html"
+  "https://vnexpress.net/kinh-doanh-nha-hang-o-my-gap-kho-5162379.html",
+  "https://cafef.vn/du-bao-bat-ngo-ve-chung-khoan-188270101062044792.chn"
  ]
 }
