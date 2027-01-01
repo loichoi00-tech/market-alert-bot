@@ -4,9 +4,9 @@
   "c:ACU-USDT-SWAP:up": 1798726801,
   "c:ANTHROPIC-USDT-SWAP:down": 1798729976,
   "c:BICO-USDT-SWAP:down": 1798806838,
-  "c:BICO-USDT-SWAP:up": 1798798726,
+  "c:BICO-USDT-SWAP:up": 1798819728,
   "c:BTW-USDT-SWAP:down": 1798816619,
-  "c:BTW-USDT-SWAP:up": 1798778271,
+  "c:BTW-USDT-SWAP:up": 1798819729,
   "c:ENJ-USDT-SWAP:down": 1798745515,
   "c:ENJ-USDT-SWAP:up": 1798697765,
   "c:HOME-USDT-SWAP:down": 1798813747,
@@ -25,7 +25,6 @@
   "c:ZEC-USDT-SWAP:up": 1798694488
  },
  "seen_news": [
-  "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
   "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-ve-sat-moc-1600-diem-1636-1526558.htm",
   "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
@@ -624,6 +623,7 @@
   "https://cafef.vn/loi-nhuan-mobifone-len-dinh-lich-su-trong-nam-2026-dung-thu-2-toan-nganh-vien-thong-188270101185141192.chn",
   "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
   "https://cafef.vn/chu-tich-hodeco-va-nguoi-than-bi-ban-giai-chap-hon-4-trieu-co-phieu-hdc-188270101185834057.chn",
-  "https://decrypt.co/?p=385226"
+  "https://decrypt.co/?p=385226",
+  "https://decrypt.co/?p=385787"
  ]
 }
