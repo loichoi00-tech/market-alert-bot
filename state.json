@@ -5,7 +5,7 @@
   "c:BICO-USDT-SWAP:down": 1798880789,
   "c:BICO-USDT-SWAP:up": 1798902776,
   "c:BTW-USDT-SWAP:down": 1798904467,
-  "c:BTW-USDT-SWAP:up": 1798900839,
+  "c:BTW-USDT-SWAP:up": 1798915713,
   "c:ENA-USDT-SWAP:down": 1798878349,
   "c:ENJ-USDT-SWAP:down": 1798745515,
   "c:HOME-USDT-SWAP:down": 1798813747,
@@ -13,7 +13,7 @@
   "c:PUMP-USDT-SWAP:down": 1798847753,
   "c:PUMP-USDT-SWAP:up": 1798753340,
   "c:RIVER-USDT-SWAP:down": 1798856668,
-  "c:RIVER-USDT-SWAP:up": 1798822264,
+  "c:RIVER-USDT-SWAP:up": 1798915712,
   "c:STRK-USDT-SWAP:down": 1798910092,
   "c:TAO-USDT-SWAP:down": 1798840609,
   "c:TRIA-USDT-SWAP:down": 1798813753,
@@ -24,7 +24,6 @@
   "c:ZEC-USDT-SWAP:down": 1798869781
  },
  "seen_news": [
-  "https://vnexpress.net/ty-phu-tran-dinh-long-ong-tran-ba-duong-gop-von-lap-cong-ty-dien-5159363.html",
   "https://decrypt.co/?p=385031",
   "https://vnexpress.net/nguoi-my-bat-ngo-manh-tay-mua-sam-cuoi-nam-5159476.html",
   "https://decrypt.co/?p=385622",
@@ -623,6 +622,7 @@
   "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-4-8-1-ba-doanh-nghiep-sap-chi-gan-1600-ty-dong-tra-co-tuc-188270102231341226.chn",
   "https://cafef.vn/ty-phu-tran-dinh-long-muon-thu-ve-300-trieu-usd-tu-mot-thu-gan-nhu-nha-nao-cung-co-nguoi-my-dang-mua-toi-90-luong-xuat-khau-188270103001407851.chn",
   "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype",
-  "https://vnexpress.net/vi-sao-viet-nam-van-chi-gan-ty-usd-nhap-rau-cu-5162851.html"
+  "https://vnexpress.net/vi-sao-viet-nam-van-chi-gan-ty-usd-nhap-rau-cu-5162851.html",
+  "https://cafef.vn/gan-1600-ty-dong-sap-do-ve-tai-khoan-co-dong-truoc-tet-nguyen-dan-188270103003349824.chn"
  ]
 }
