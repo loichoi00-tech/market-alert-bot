@@ -14,7 +14,7 @@
   "c:PUMP-USDT-SWAP:up": 1798753340,
   "c:RIVER-USDT-SWAP:down": 1798856668,
   "c:RIVER-USDT-SWAP:up": 1798822264,
-  "c:STRK-USDT-SWAP:down": 1798840601,
+  "c:STRK-USDT-SWAP:down": 1798910092,
   "c:TAO-USDT-SWAP:down": 1798840609,
   "c:TRIA-USDT-SWAP:down": 1798813753,
   "c:TRIA-USDT-SWAP:up": 1798826299,
@@ -24,10 +24,6 @@
   "c:ZEC-USDT-SWAP:down": 1798869781
  },
  "seen_news": [
-  "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-  "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-  "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
-  "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
   "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
   "https://vnexpress.net/thue-nhap-khau-nhieu-linh-kien-xe-may-dien-ve-0-den-het-2029-5159495.html",
   "https://vnexpress.net/tham-vong-tai-su-dung-ten-lua-cua-elon-musk-5159309.html",
@@ -623,6 +619,10 @@
   "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction",
   "https://decrypt.co/?p=385849",
   "https://vnexpress.net/gia-dau-nguy-co-tro-lai-moc-100-usd-khi-chien-su-iran-nong-len-5162876.html",
-  "https://decrypt.co/?p=385851"
+  "https://decrypt.co/?p=385851",
+  "https://cafef.vn/du-no-margin-lap-ky-luc-vinacapital-nhac-lai-hai-lan-chung-khoan-viet-nam-giam-sau-25-va-40-188270102221901048.chn",
+  "https://cafef.vn/nghich-ly-tai-vinhomes-masan-hoa-phat-the-gioi-di-dong-vinamilk-188270102222039734.chn",
+  "https://cafef.vn/chu-tich-cung-4-nguoi-than-bi-ban-giai-chap-co-phieu-188270102221953811.chn",
+  "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-4-8-1-ba-doanh-nghiep-sap-chi-gan-1600-ty-dong-tra-co-tuc-188270102231341226.chn"
  ]
 }
