@@ -2,7 +2,7 @@
  "alerts": {
   "c:ACU-USDT-SWAP:up": 1798726801,
   "c:ANTHROPIC-USDT-SWAP:down": 1798729976,
-  "c:AVNT-USDT-SWAP:down": 1798878350,
+  "c:AVNT-USDT-SWAP:down": 1798895785,
   "c:AVNT-USDT-SWAP:up": 1798875839,
   "c:BICO-USDT-SWAP:down": 1798880789,
   "c:BICO-USDT-SWAP:up": 1798875834,
@@ -27,11 +27,6 @@
   "c:ZEC-USDT-SWAP:down": 1798869781
  },
  "seen_news": [
-  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2312-tu-doanh-mua-rong-phien-thu-tu-lien-tiep-don-luc-vao-gmd-830-1526868.htm",
-  "https://decrypt.co/?p=385630",
-  "https://decrypt.co/?p=385612",
-  "https://decrypt.co/?p=385634",
-  "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
   "https://vnexpress.net/viet-nam-huong-toi-kim-ngach-xuat-nhap-khau-1-450-ty-usd-nam-2027-5159485.html",
   "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
   "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
@@ -626,6 +621,11 @@
   "https://vnexpress.net/mobifone-lai-ky-luc-sau-khi-ve-voi-bo-cong-an-5162788.html",
   "http://vietstock.vn/2027/01/chung-khoan-toan-cau-nam-2026-indonesia-giam-hon-40-viet-nam-nam-trong-top-3-giam-manh-nhat-773-1530063.htm",
   "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control",
-  "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says"
+  "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says",
+  "https://cafef.vn/xu-phat-ngoc-thien-nova-thao-dien-188270102200738954.chn",
+  "https://cafef.vn/cong-ty-tai-chinh-phai-kiem-tra-rui-ro-thanh-khoan-6-thang-lan-188270102200627547.chn",
+  "https://vnexpress.net/bo-tai-chinh-muon-keo-dai-gio-quay-xo-so-nhanh-den-nua-dem-5162843.html",
+  "https://vnexpress.net/jackpot-dau-tien-nam-2027-co-chu-voi-hon-131-ty-dong-5162871.html",
+  "https://vnexpress.net/vcb-money-ra-mat-ung-dung-chuyen-tien-tu-my-ve-viet-nam-5162695.html"
  ]
 }
