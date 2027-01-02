@@ -2,12 +2,13 @@
  "alerts": {
   "c:ACU-USDT-SWAP:up": 1798726801,
   "c:ANTHROPIC-USDT-SWAP:down": 1798729976,
+  "c:AVNT-USDT-SWAP:down": 1798878350,
   "c:AVNT-USDT-SWAP:up": 1798875839,
   "c:BICO-USDT-SWAP:down": 1798856664,
   "c:BICO-USDT-SWAP:up": 1798875834,
   "c:BTW-USDT-SWAP:down": 1798867375,
   "c:BTW-USDT-SWAP:up": 1798819729,
-  "c:ENA-USDT-SWAP:down": 1798849646,
+  "c:ENA-USDT-SWAP:down": 1798878349,
   "c:ENJ-USDT-SWAP:down": 1798745515,
   "c:HOME-USDT-SWAP:down": 1798813747,
   "c:HOME-USDT-SWAP:up": 1798873059,
@@ -26,7 +27,6 @@
   "c:ZEC-USDT-SWAP:down": 1798869781
  },
  "seen_news": [
-  "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes",
   "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2312-tu-doanh-mua-rong-phien-thu-tu-lien-tiep-don-luc-vao-gmd-830-1526868.htm",
   "https://decrypt.co/?p=385630",
@@ -625,6 +625,7 @@
   "http://vietstock.vn/2027/01/nhung-cot-moc-giao-dich-an-tuong-nhat-nam-2026-830-1529965.htm",
   "https://vnexpress.net/canh-tranh-gay-gat-keo-tut-tang-truong-cua-byd-5162743.html",
   "https://vnexpress.net/mobifone-lai-ky-luc-sau-khi-ve-voi-bo-cong-an-5162788.html",
-  "http://vietstock.vn/2027/01/chung-khoan-toan-cau-nam-2026-indonesia-giam-hon-40-viet-nam-nam-trong-top-3-giam-manh-nhat-773-1530063.htm"
+  "http://vietstock.vn/2027/01/chung-khoan-toan-cau-nam-2026-indonesia-giam-hon-40-viet-nam-nam-trong-top-3-giam-manh-nhat-773-1530063.htm",
+  "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control"
  ]
 }
