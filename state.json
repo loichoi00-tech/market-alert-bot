@@ -1,13 +1,12 @@
 {
  "alerts": {
-  "c:ACU-USDT-SWAP:up": 1798726801,
   "c:ANTHROPIC-USDT-SWAP:down": 1798729976,
   "c:AVNT-USDT-SWAP:down": 1798895785,
   "c:AVNT-USDT-SWAP:up": 1798875839,
   "c:BICO-USDT-SWAP:down": 1798880789,
   "c:BICO-USDT-SWAP:up": 1798875834,
   "c:BTW-USDT-SWAP:down": 1798867375,
-  "c:BTW-USDT-SWAP:up": 1798882990,
+  "c:BTW-USDT-SWAP:up": 1798900839,
   "c:ENA-USDT-SWAP:down": 1798878349,
   "c:ENJ-USDT-SWAP:down": 1798745515,
   "c:HOME-USDT-SWAP:down": 1798813747,
@@ -26,8 +25,6 @@
   "c:ZEC-USDT-SWAP:down": 1798869781
  },
  "seen_news": [
-  "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
-  "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
   "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
   "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
   "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
@@ -625,6 +622,8 @@
   "https://vnexpress.net/bo-tai-chinh-muon-keo-dai-gio-quay-xo-so-nhanh-den-nua-dem-5162843.html",
   "https://vnexpress.net/jackpot-dau-tien-nam-2027-co-chu-voi-hon-131-ty-dong-5162871.html",
   "https://vnexpress.net/vcb-money-ra-mat-ung-dung-chuyen-tien-tu-my-ve-viet-nam-5162695.html",
-  "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction"
+  "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction",
+  "https://decrypt.co/?p=385849",
+  "https://vnexpress.net/gia-dau-nguy-co-tro-lai-moc-100-usd-khi-chien-su-iran-nong-len-5162876.html"
  ]
 }
