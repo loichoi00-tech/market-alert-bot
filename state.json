@@ -17,7 +17,6 @@
   "c:RIVER-USDT-SWAP:down": 1798856668,
   "c:RIVER-USDT-SWAP:up": 1798822264,
   "c:STRK-USDT-SWAP:down": 1798840601,
-  "c:STRK-USDT-SWAP:up": 1798723608,
   "c:TAO-USDT-SWAP:down": 1798840609,
   "c:TRIA-USDT-SWAP:down": 1798813753,
   "c:TRIA-USDT-SWAP:up": 1798826299,
@@ -27,7 +26,6 @@
   "c:ZEC-USDT-SWAP:down": 1798869781
  },
  "seen_news": [
-  "https://vnexpress.net/viet-nam-huong-toi-kim-ngach-xuat-nhap-khau-1-450-ty-usd-nam-2027-5159485.html",
   "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
   "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
   "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
@@ -626,6 +624,7 @@
   "https://cafef.vn/cong-ty-tai-chinh-phai-kiem-tra-rui-ro-thanh-khoan-6-thang-lan-188270102200627547.chn",
   "https://vnexpress.net/bo-tai-chinh-muon-keo-dai-gio-quay-xo-so-nhanh-den-nua-dem-5162843.html",
   "https://vnexpress.net/jackpot-dau-tien-nam-2027-co-chu-voi-hon-131-ty-dong-5162871.html",
-  "https://vnexpress.net/vcb-money-ra-mat-ung-dung-chuyen-tien-tu-my-ve-viet-nam-5162695.html"
+  "https://vnexpress.net/vcb-money-ra-mat-ung-dung-chuyen-tien-tu-my-ve-viet-nam-5162695.html",
+  "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction"
  ]
 }
